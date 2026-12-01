@@ -6,7 +6,7 @@ date: 2026-11-30
 description: "HubSpot Free, Pipedrive e Bigin a confronto per chi segue le trattative da solo o in due: prezzi verificati il 30 novembre 2026 e una scelta chiara per chi lavora."
 pillar: false
 ---
-Un CRM serve il giorno in cui ti accorgi di non aver più richiamato il cliente che aveva detto "risentiamoci dopo l'estate". Fino a quel giorno è un costo, in soldi o in ore di configurazione. Qui confrontiamo i tre strumenti che hanno senso per chi lavora da solo o in pochi, HubSpot con il piano gratuito, Pipedrive e Bigin di Zoho, più il foglio di calcolo che per molti resta la risposta giusta, con i prezzi letti sulle pagine ufficiali il 30 novembre 2026. Il quadro completo di sito, email e CRM è nella [guida della sezione](/vendere-e-farsi-trovare/vendere-farsi-trovare-guida/).
+Un CRM serve il giorno in cui ti accorgi di non aver più richiamato il cliente che aveva detto "risentiamoci dopo l'estate". Fino a quel giorno è un costo, in soldi o in ore di configurazione. Qui confrontiamo i tre strumenti che hanno senso per chi lavora da solo o in pochi, HubSpot con il piano gratuito, Pipedrive e Bigin di Zoho, più il foglio di calcolo che per molti resta la risposta giusta, con i prezzi letti sulle pagine ufficiali il 30 novembre 2026 e ricontrollati il 1° dicembre 2026. Il quadro completo di sito, email e CRM è nella [guida della sezione](/vendere-e-farsi-trovare/vendere-farsi-trovare-guida/).
 
 ## Di cosa hai bisogno davvero
 
@@ -17,14 +17,14 @@ Un CRM serve il giorno in cui ti accorgi di non aver più richiamato il cliente 
 
 ## Il confronto in una tabella
 
-| Strumento | Prezzo rilevato (30 novembre 2026) | Per chi | Attenzione a |
+| Strumento | Prezzo rilevato (30 novembre 2026, confermato il 1° dicembre) | Per chi | Attenzione a |
 | --- | --- | --- | --- |
 | Foglio di calcolo (Google Sheets, Excel) | 0 € | Chi ha meno di 30 trattative aperte e lavora da solo | Nessun promemoria, nessuna storia delle email |
 | HubSpot CRM Free | 0 $, fino a 2 utenti, 1.000 contatti, senza carta e senza scadenza | Chi vuole un CRM completo senza pagare | Lo Starter mostra 7 $/mese per postazione, ma è il prezzo promozionale per nuovi clienti del listino da 20 $ |
 | Bigin di Zoho | Free 0 $ per 1 utente e 500 record; Express 9 $/utente/mese, 7 $ con pagamento annuale | Chi vuole pagare poco e avere pipeline, email e WhatsApp in un posto solo | Il Free ha un solo utente e una sola pipeline; prezzi in dollari |
 | Pipedrive Lite | 14 $/postazione/mese con pagamento annuale; il prezzo mensile non è pubblicato | Chi vive di preventivi e vuole la pipeline più chiara | Solo prezzo annuale in pagina; prezzi in dollari, IVA esclusa |
 
-Zoho CRM, il fratello maggiore di Bigin, ha un piano gratuito per 3 utenti, ma la pagina dei prezzi il 30 novembre non mostrava le cifre dei piani a pagamento (si caricano in modo dinamico): prezzo non pubblicato, quindi resta fuori dalla tabella.
+Zoho CRM, il fratello maggiore di Bigin, ha un piano gratuito per 3 utenti, ma la pagina dei prezzi il 30 novembre e il 1° dicembre non mostrava le cifre dei piani a pagamento (si caricano in modo dinamico): prezzo non pubblicato, quindi resta fuori dalla tabella.
 
 ## Il foglio di calcolo: la soluzione giusta più spesso di quanto si ammetta
 
@@ -92,9 +92,9 @@ HubSpot, Pipedrive e Bigin pubblicano il listino in dollari e in alcuni casi ada
 
 ## Fonti e prezzi verificati
 
-Prezzi rilevati il 30 novembre 2026 sulle pagine ufficiali, in dollari come pubblicati, IVA esclusa dove indicato dal produttore. HubSpot mostrava lo Starter a 7 $ per postazione come prezzo promozionale per nuovi clienti, con il listino di 20 $ barrato; la pagina non rende esplicita la differenza tra prezzo mensile e annuale dello Starter e non riporta i prezzi del Professional. Pipedrive pubblica solo i prezzi con pagamento annuale. La pagina prezzi di Zoho CRM non mostrava le cifre dei piani a pagamento: prezzo non pubblicato.
+Prezzi rilevati il 1° dicembre 2026 sulle pagine ufficiali (prima rilevazione: 30 novembre 2026; tutte le cifre di HubSpot, Pipedrive e Bigin confermate), in dollari come pubblicati, IVA esclusa dove indicato dal produttore. HubSpot mostrava lo Starter a 7 $ per postazione come prezzo promozionale per nuovi clienti, con il listino di 20 $ barrato e senza scadenza indicata; le domande frequenti della pagina, lette il 1° dicembre, precisano che i 7 $ per postazione al mese valgono con pagamento annuale anticipato, mentre con fatturazione mensile lo Starter costa 10 $ per postazione al mese (listino 20 $). La pagina non riporta i prezzi del Professional. Pipedrive pubblica solo i prezzi con pagamento annuale. La pagina prezzi di Zoho CRM non mostrava le cifre dei piani a pagamento né il 30 novembre né il 1° dicembre: prezzo non pubblicato.
 
 - HubSpot → https://www.hubspot.com/pricing/crm
 - Pipedrive → https://www.pipedrive.com/en/pricing
 - Bigin di Zoho → https://www.bigin.com/pricing.html
-- Zoho CRM → https://www.zoho.com/crm/pricing.html (prezzi non leggibili il 30 novembre 2026)
+- Zoho CRM → https://www.zoho.com/crm/pricing.html (prezzi non leggibili il 30 novembre e il 1° dicembre 2026; il 1° dicembre l'indirizzo non era apribile e la pagina è stata letta su https://www.zoho.com/en-us/crm/zohocrm-pricing.html, anch'essa senza cifre)

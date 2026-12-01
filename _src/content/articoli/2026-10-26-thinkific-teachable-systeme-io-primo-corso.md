@@ -3,7 +3,7 @@ title: Thinkific, Teachable o systeme.io: dove vendere il primo corso
 slug: thinkific-teachable-systeme-io-primo-corso
 category: insegnare-quello-che-sai
 date: 2026-10-26
-updated: 2026-11-01
+updated: 2026-12-01
 description: Thinkific, Teachable e systeme.io a confronto per chi vende il primo corso online: prezzi verificati, commissioni e quanto ti resta su un corso da 149 €.
 pillar: false
 ---
@@ -17,10 +17,10 @@ Tutti i prezzi sono in dollari, perché i tre produttori li pubblicano così: in
 
 ## Il confronto in una tabella
 
-| Strumento | Prezzo rilevato (1° novembre 2026) | Commissione piattaforma | Piano gratuito | Attenzione a |
+| Strumento | Prezzo rilevato (1° dicembre 2026) | Commissione piattaforma | Piano gratuito | Attenzione a |
 | --- | --- | --- | --- | --- |
 | systeme.io | Free 0 $; Startup 17 $/mese; Webinar 47 $/mese; Unlimited 97 $/mese (annuale: 2 mesi gratis, importi non mostrati sulla pagina) | 0% su tutti i piani | Sì: 1 corso, 500 studenti, 2.000 contatti, 3 funnel | Interfaccia meno curata, player video essenziale |
-| Teachable | Starter 39 $/mese o 29 $/mese annuale; Builder 89 $/mese o 69 $/mese annuale; Growth 189 $/mese o 139 $/mese annuale | 7,5% sullo Starter; 0% da Builder in su (con Teachable Payments) | No; prova gratuita (la pagina indica 7 giorni in un punto e 30 in un altro) | Il 7,5% dello Starter, 5 prodotti al massimo |
+| Teachable | Starter 39 $/mese o 29 $/mese annuale; Builder 89 $/mese o 69 $/mese annuale; Growth 189 $/mese o 139 $/mese annuale | 7,5% sullo Starter; 0% da Builder in su (con Teachable Payments) | No; prova gratuita di 7 giorni (i 30 giorni in pagina sono la garanzia di rimborso) | Il 7,5% dello Starter, 5 prodotti al massimo |
 | Thinkific | Start 109 $/mese o 82 $/mese annuale; Grow 219 $/mese o 164 $/mese annuale; Expand 499 $/mese o 374 $/mese annuale | Nessuna sul canone; 2,9% di elaborazione con Thinkific Payments; con Stripe o PayPal una commissione di gateway "variabile per piano" non pubblicata | No; prova gratuita di 30 giorni | Il piano di ingresso costa 82-109 $ al mese |
 
 ## systeme.io: parti senza spendere
@@ -33,7 +33,7 @@ Il prezzo lo paghi altrove: pagine dall'aspetto datato, player video senza fronz
 
 [Teachable](https://teachable.com/) è la piattaforma che gli studenti conoscono: flusso di acquisto pulito, app per iOS e Android, upsell e recupero del carrello già nello Starter. Lo Starter costa 39 $ al mese, 29 $ con pagamento annuale, e permette 5 prodotti con un solo amministratore. Il problema è la commissione: 7,5% su ogni vendita, oltre a quella della carta. Il Builder (89 $ al mese, 69 $ annuale) la azzera se usi Teachable Payments, porta i prodotti a 10 e aggiunge il programma di affiliazione e l'assistenza in tempo reale. Il Growth (189 $, 139 $ annuale) serve a chi ha un team: 5 amministratori, 50 prodotti, certificati, niente logo Teachable.
 
-Non esiste un piano gratuito; la prova gratuita è indicata come 7 giorni nelle schede dei piani e come 30 in un avviso sulla stessa pagina: controlla al momento dell'iscrizione.
+Non esiste un piano gratuito; la prova gratuita dura 7 giorni, e i 30 giorni citati sulla stessa pagina sono la garanzia soddisfatti o rimborsati, non la prova.
 
 ## Thinkific: il più completo, e da oggi il più caro
 
@@ -45,7 +45,7 @@ Per il primo corso, 82-109 $ al mese sono tanti: Thinkific ha senso se hai già 
 
 ## E un'opzione italiana: BusinessinCloud
 
-Se preferisci una piattaforma con assistenza, contratto e fatturazione italiani, esiste **[BusinessinCloud](https://businessincloud.co/it/)**, nata nel 2019 e pensata per coach, formatori e professionisti. Fa le stesse cose delle tre sopra (corsi, funnel, email, pagamenti) e in più integra la fatturazione elettronica italiana, cosa che le piattaforme americane non fanno. I piani, IVA esclusa, partono da 29 € al mese con pagamento annuale, 49 € con pagamento mensile (Basic: 10 prodotti, 200 studenti, 1.000 contatti), poi 99 € al mese o 82,50 € annuale (Pro: 30 prodotti, 1.000 studenti, 7.500 contatti) e 199 € al mese o 165,83 € annuale (Advanced: prodotti illimitati, 5.000 studenti, 25.000 contatti). Non è senza commissioni: la pagina prezzi indica una commissione del 4% sul Basic, 3% sul Pro e 2% sull'Advanced, più 0,25 € fissi per transazione. Prova gratuita di 7 giorni senza carta. Prezzi rilevati il 1° novembre 2026 sulla pagina prezzi ufficiale (la prima versione di questo paragrafo, del 28 ottobre, veniva da una fonte secondaria e riportava un piano "Startup" senza commissioni e una prova di 14 giorni: non corrisponde al listino attuale). Rispetto a systeme.io costa di più a parità di piano; il vantaggio è tutto in lingua, supporto e fattura italiana.
+Se preferisci una piattaforma con assistenza, contratto e fatturazione italiani, esiste **[BusinessinCloud](https://businessincloud.co/it/)**, nata nel 2019 e pensata per coach, formatori e professionisti. Fa le stesse cose delle tre sopra (corsi, funnel, email, pagamenti) e in più integra la fatturazione elettronica italiana, cosa che le piattaforme americane non fanno. I piani, IVA esclusa, partono da 29 € al mese con pagamento annuale, 49 € con pagamento mensile (Basic: 10 prodotti, 200 studenti, 1.000 contatti), poi 99 € al mese o 82,50 € annuale (Pro: 30 prodotti, 1.000 studenti, 7.500 contatti) e 199 € al mese o 165,83 € annuale (Advanced: prodotti illimitati, 5.000 studenti, 25.000 contatti). Non è senza commissioni: la pagina prezzi indica una commissione del 4% sul Basic, 3% sul Pro e 2% sull'Advanced, più 0,25 € fissi per transazione. Prova gratuita senza carta, ma la durata non è più indicata in pagina (il 1° novembre 2026 erano 7 giorni). Prezzi rilevati il 1° dicembre 2026 sulla pagina prezzi ufficiale (la prima versione di questo paragrafo, del 28 ottobre, veniva da una fonte secondaria e riportava un piano "Startup" senza commissioni e una prova di 14 giorni: non corrisponde al listino attuale). Rispetto a systeme.io costa di più a parità di piano; il vantaggio è tutto in lingua, supporto e fattura italiana.
 
 ## Quanto ti resta: i conti su un corso da 149 €
 
@@ -109,11 +109,11 @@ Se vendi in modo continuativo, sì. Un corso in catalogo che chiunque può compr
 
 ## Fonti e prezzi verificati
 
-Prezzi, limiti e commissioni letti il 26 ottobre 2026 e ricontrollati il 1° novembre 2026 sulle pagine ufficiali (prezzi rilevati il 1° novembre 2026).
+Prezzi, limiti e commissioni letti il 26 ottobre 2026 e ricontrollati il 1° novembre e il 1° dicembre 2026 sulle pagine ufficiali (prezzi rilevati il 1° dicembre 2026).
 
 - systeme.io → https://systeme.io/pricing (importi annuali non mostrati sulla pagina: "2 mesi gratis")
-- Teachable → https://teachable.com/pricing
+- Teachable → https://teachable.com/pricing (il 1° dicembre 2026, il giorno dopo il Cyber Monday, la pagina mostrava una promozione Black Friday a −40% per 6 mesi su Builder e Growth, senza scadenza indicata; i prezzi di listino restano quelli riportati e non abbiamo recepito la promozione)
 - Thinkific → https://www.thinkific.com/pricing/ (commissione di gateway per Stripe e PayPal non pubblicata sulla pagina)
-- BusinessinCloud → https://www.businessincloud.co/it/pricing (pagina prezzi ufficiale, letta il 1° novembre 2026; prezzi al netto dell'IVA)
+- BusinessinCloud → https://www.businessincloud.co/it/pricing (pagina prezzi ufficiale, letta il 1° novembre e il 1° dicembre 2026; prezzi al netto dell'IVA; la durata della prova gratuita non è più indicata in pagina)
 
 Come scegliamo e verifichiamo gli strumenti lo spieghiamo nella pagina [Trasparenza](/trasparenza/).

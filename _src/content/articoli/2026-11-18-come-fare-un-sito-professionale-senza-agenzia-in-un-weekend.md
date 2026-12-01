@@ -6,7 +6,7 @@ date: 2026-11-18
 description: Un sito professionale in due giorni, senza agenzia: testi il venerdì, strumento il sabato (Hostinger, Wix, Squarespace, Carrd, systeme.io), online domenica.
 pillar: false
 ---
-Un sito da agenzia costa da 1.500 € in su e arriva dopo settimane di email. Un sito che fa lo stesso lavoro per un freelance, un artigiano o uno studio piccolo lo fai da solo tra venerdì sera e domenica pomeriggio, spendendo tra 0 e 100 € il primo anno: una pagina che dice chi sei, cosa fai, quanto costi e come contattarti, trovabile su Google. Qui c'è il piano ora per ora, con i prezzi letti sulle pagine ufficiali il 18 novembre 2026. Se devi ancora capire se ti serve un sito, una newsletter o un CRM, parti dalla [guida della sezione](/vendere-e-farsi-trovare/vendere-farsi-trovare-guida/).
+Un sito da agenzia costa da 1.500 € in su e arriva dopo settimane di email. Un sito che fa lo stesso lavoro per un freelance, un artigiano o uno studio piccolo lo fai da solo tra venerdì sera e domenica pomeriggio, spendendo tra 0 e 100 € il primo anno: una pagina che dice chi sei, cosa fai, quanto costi e come contattarti, trovabile su Google. Qui c'è il piano ora per ora, con i prezzi letti sulle pagine ufficiali il 18 novembre 2026 e ricontrollati il 1° dicembre 2026. Se devi ancora capire se ti serve un sito, una newsletter o un CRM, parti dalla [guida della sezione](/vendere-e-farsi-trovare/vendere-farsi-trovare-guida/).
 
 ## Venerdì sera: i testi, prima di qualsiasi strumento
 
@@ -22,7 +22,7 @@ Due ore, non di più. Il sabato i testi vanno copiati e incollati, non scritti.
 
 ## Sabato mattina: scegli lo strumento con i numeri davanti
 
-Cinque strade coprono tutti i casi di chi parte. Prezzi letti il 18 novembre 2026; Hostinger pubblica il listino italiano in euro, gli altri in dollari.
+Cinque strade coprono tutti i casi di chi parte. Prezzi letti il 18 novembre 2026 e ricontrollati il 1° dicembre 2026; Hostinger pubblica il listino italiano in euro, gli altri in dollari.
 
 | Strumento | Prezzo rilevato | Cosa ottieni | Per chi |
 | --- | --- | --- | --- |
@@ -95,7 +95,7 @@ Wix, Squarespace, Carrd e systeme.io pubblicano i listini in dollari e in alcuni
 
 ## Fonti e prezzi verificati
 
-Tutte le pagine sono state aperte il 18 novembre 2026. Hostinger pubblica il listino italiano in euro; Wix, Squarespace, Carrd, systeme.io e SiteGround (versione americana) in dollari.
+Tutte le pagine sono state aperte il 18 novembre 2026 e ricontrollate il 1° dicembre 2026: prezzi confermati per Hostinger, Wix, Squarespace, Carrd e systeme.io. Hostinger pubblica il listino italiano in euro; Wix, Squarespace, Carrd, systeme.io e SiteGround (versione americana) in dollari. Il 1° dicembre il 1,99 €/mese di Hostinger era esposto come offerta Black Friday con countdown (listino barrato 12,99 €, rinnovo 9,99 €/mese): se la promozione finisce, il prezzo d'ingresso può cambiare. SiteGround: la pagina italiana in euro non era apribile neanche il 1° dicembre; la pagina americana mostrava le stesse cifre (campagna "Cyber Monday extended", senza scadenza indicata).
 
 - Hostinger (piani Premium, Unlimited, Cloud Startup) → https://www.hostinger.com/it/prezzi
 - Hostinger (dominio .it, listino in dollari) → https://www.hostinger.com/tld/it-domain
@@ -103,7 +103,7 @@ Tutte le pagine sono state aperte il 18 novembre 2026. Hostinger pubblica il lis
 - Squarespace (piani Basic, Core, Plus, Advanced) → https://www.squarespace.com/pricing
 - Carrd (piani Pro) → https://carrd.com/pro · piano Free, fino a 3 siti → https://carrd.com/
 - systeme.io (limiti dei piani letti nelle domande frequenti della pagina; i prezzi annuali non sono indicati in cifre) → https://systeme.io/pricing
-- SiteGround (pagina americana in dollari; il listino italiano in euro non era raggiungibile il 18 novembre 2026) → https://www.siteground.com/wordpress-hosting.htm
-- MailerLite (piano Free) → limiti verificati il 13 novembre 2026, vedi l'articolo sull'email marketing
+- SiteGround (pagina americana in dollari; il listino italiano in euro non era raggiungibile né il 18 novembre né il 1° dicembre 2026) → https://www.siteground.com/wordpress-hosting.htm
+- MailerLite (piano Free) → limiti verificati il 13 novembre 2026 e riconfermati il 1° dicembre 2026, vedi l'articolo sull'email marketing
 
 Come scegliamo e verifichiamo gli strumenti lo spieghiamo nella pagina [Trasparenza](/trasparenza/).

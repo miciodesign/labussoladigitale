@@ -3,10 +3,11 @@ title: Email marketing per chi parte: MailerLite, Brevo, GetResponse
 slug: email-marketing-mailerlite-brevo-getresponse
 category: vendere-e-farsi-trovare
 date: 2026-10-23
+updated: 2026-12-01
 description: MailerLite, Brevo e GetResponse a confronto per chi parte da zero: limiti dei piani gratuiti, prezzi verificati e quale scegliere in base alla tua lista.
 pillar: false
 ---
-Una newsletter non serve a "fare marketing": serve ad avere una lista di persone che hai scelto di tenere vicino e che puoi raggiungere senza dipendere da un algoritmo. Quando parti, la domanda utile non è quale strumento ha più funzioni, ma quale ti lascia cominciare senza pagare e non ti costringe a cambiare tutto quando la lista cresce. Qui confrontiamo MailerLite, Brevo e GetResponse sulle pagine ufficiali lette il 23 ottobre 2026, con una scelta netta per tipo di lettore. Il quadro più ampio, tra sito, email e CRM, è nella [guida della sezione](/vendere-e-farsi-trovare/vendere-farsi-trovare-guida/).
+Una newsletter non serve a "fare marketing": serve ad avere una lista di persone che hai scelto di tenere vicino e che puoi raggiungere senza dipendere da un algoritmo. Quando parti, la domanda utile non è quale strumento ha più funzioni, ma quale ti lascia cominciare senza pagare e non ti costringe a cambiare tutto quando la lista cresce. Qui confrontiamo MailerLite, Brevo e GetResponse sulle pagine ufficiali lette il 23 ottobre 2026 e ricontrollate il 1° dicembre 2026, con una scelta netta per tipo di lettore. Il quadro più ampio, tra sito, email e CRM, è nella [guida della sezione](/vendere-e-farsi-trovare/vendere-farsi-trovare-guida/).
 
 ## Di cosa hai bisogno davvero
 
@@ -17,13 +18,13 @@ Una newsletter non serve a "fare marketing": serve ad avere una lista di persone
 
 ## Il confronto in una tabella
 
-| Strumento | Prezzo rilevato (23 ottobre 2026) | Piano gratuito | Attenzione a |
+| Strumento | Prezzo rilevato (1° dicembre 2026) | Piano gratuito | Attenzione a |
 | --- | --- | --- | --- |
 | MailerLite | Comfort da 12 $/mese, Power da 25 $/mese (sconto 10% con pagamento annuale) | Sì: 250 iscritti, 2.500 email al mese | I prezzi salgono con il numero di iscritti; sulla pagina non compare la tabella per fascia |
-| Brevo | Prezzo non pubblicato sulla pagina ufficiale; l'annuale costa il 10% in meno | Sì: fino a 300 email al giorno | Il logo Brevo si toglie solo dal piano Standard |
+| Brevo | Starter 7 €/mese o 76 €/anno (5.000 email al mese); Standard 15 €/mese o 162 €/anno; l'annuale costa il 10% in meno | Sì: fino a 300 email al giorno | Il logo Brevo si toglie solo dal piano Standard (sullo Starter è un add-on da 9 €/mese) |
 | GetResponse | Starter 19 $/mese, 15,58 $/mese con pagamento annuale | Nessun piano gratuito indicato, solo prova | Prezzo in dollari; nello Starter 1 sola automazione |
 
-Prezzi IVA esclusa dove indicato; la pagina di MailerLite non specifica se includano l'IVA, quindi controlla il totale nel carrello. Per Brevo la pagina caricava gli importi in modo dinamico e, nelle nostre letture, il numero non era visibile: preferiamo scrivere "prezzo non pubblicato" che indicare una cifra non verificata.
+Prezzi IVA esclusa dove indicato; la pagina di MailerLite non specifica se includano l'IVA, quindi controlla il totale nel carrello. Per Brevo la pagina HTML dei prezzi carica gli importi in modo dinamico e nelle nostre letture il numero non era visibile: le cifre qui sopra vengono dalla versione testuale ufficiale della stessa pagina (brevo.com/pricing.md), letta il 1° dicembre 2026, che non indica se i prezzi includano l'IVA.
 
 ## MailerLite: il più semplice per cominciare
 
@@ -37,7 +38,7 @@ Il contro è che 12 e 25 sono prezzi di partenza: crescono con la lista, e la pa
 
 [Brevo](https://www.brevo.com/) ragiona al contrario degli altri due. Il piano gratuito ti dà fino a 300 email al giorno una volta approvato l'account, e nelle pagine che abbiamo letto non è indicato un tetto ai contatti. Con una lista da 1.000 persone, una newsletter ti richiede quattro giorni di invii: poco comodo se vuoi che arrivi a tutti insieme.
 
-Lo Starter parte da 5.000 email al mese e include editor, template, segmentazione e moduli; le email di supporto sono via posta elettronica. Lo Standard aggiunge automazioni illimitate, test A/B, una landing page e la rimozione del logo Brevo. Gli importi, come detto, non li abbiamo potuti verificare: sulla pagina ufficiale compariva solo "al mese". Controllali sul sito prima di decidere.
+Lo Starter parte da 5.000 email al mese e include editor, template, segmentazione e moduli; le email di supporto sono via posta elettronica. Lo Standard aggiunge automazioni illimitate, test A/B, una landing page e la rimozione del logo Brevo. Gli importi, letti il 1° dicembre 2026 sulla versione testuale ufficiale della pagina prezzi: Starter 7 €/mese o 76 €/anno (5.000 email al mese, fino a 500 contatti in questa fascia; togliere il logo costa 9 €/mese in più), Standard 15 €/mese o 162 €/anno (5.000 email al mese, rimozione del logo inclusa), Professional 499 €/mese. Oltre le 5.000 email al mese si comprano fasce di invii aggiuntive: controlla sul sito la cifra per i tuoi volumi prima di decidere.
 
 Ha senso se hai già una lista grande e scrivi poco: quando il costo dipende dalle email e non dagli iscritti, una rubrica da 5.000 contatti a cui scrivi una volta al mese può costare meno che altrove.
 
@@ -92,8 +93,8 @@ MailerLite permette di scegliere tra dollari ed euro; per GetResponse il numero 
 
 ## Fonti e prezzi verificati
 
-Prezzi e limiti letti il 23 ottobre 2026 e ricontrollati il 1° novembre 2026 sulle pagine ufficiali: confermati per GetResponse. Le pagine prezzi di MailerLite e Brevo non erano apribili il 1° novembre: per questi due le cifre restano quelle del 23 ottobre.
+Prezzi e limiti rilevati il 1° dicembre 2026 sulle pagine ufficiali (prima rilevazione: 23 ottobre 2026; ricontrollo intermedio il 1° novembre 2026, quando le pagine di MailerLite e Brevo non erano apribili). Il 1° dicembre: MailerLite confermato in prezzi di partenza e limiti del Free; la promozione LITEFRIDAY26 (-26% sui soli piani annuali Comfort e Power, valida fino al 18 dicembre 2026) non tocca i prezzi di partenza indicati. Brevo: la pagina HTML dei prezzi rispondeva con un errore, le cifre di Starter, Standard e Professional sono state lette sulla versione testuale ufficiale https://www.brevo.com/pricing.md; in quella versione il limite di 300 email al giorno del piano Free non compare, quindi quel dato resta quello letto il 23 ottobre 2026, non riconfermato. GetResponse: mensili 19/59/69 $ confermati; gli annuali erano esposti a 13,24/41,12/48,09 $ per la promozione Black Friday (codice BFCM26, fino al 3 dicembre 2026): non li recepiamo e lasciamo i prezzi annuali di listino 15,58/48,38/56,58 $.
 
 - MailerLite → https://www.mailerlite.com/pricing
-- Brevo → https://www.brevo.com/pricing/ (importi non visibili al momento della lettura: prezzo non pubblicato)
+- Brevo → https://www.brevo.com/pricing/ (pagina HTML con errore il 1° dicembre 2026; cifre lette su https://www.brevo.com/pricing.md)
 - GetResponse → https://www.getresponse.com/pricing

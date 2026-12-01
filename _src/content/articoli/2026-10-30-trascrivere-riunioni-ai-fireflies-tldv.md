@@ -94,10 +94,10 @@ Otter.ai lo dichiara in chiaro: 3 caricamenti in tutto nel Basic, 10 al mese nel
 
 ## Fonti e prezzi verificati
 
-Prezzi, limiti e funzioni letti il 30 ottobre 2026 e ricontrollati il 1° novembre 2026 sulle pagine ufficiali (prezzi rilevati il 1° novembre 2026; la pagina prezzi di tl;dv non era apribile neanche in questo controllo).
+Prezzi, limiti e funzioni letti il 30 ottobre 2026 e ricontrollati il 1° novembre e il 1° dicembre 2026 sulle pagine ufficiali (prezzi rilevati il 1° dicembre 2026 per Otter.ai e Fathom; il 1° dicembre le pagine di Fireflies e tl;dv non erano apribili: per questi due le cifre restano quelle del 1° novembre 2026).
 
-- Fireflies → https://fireflies.ai/pricing (prezzi mostrati con pagamento annuale; cifre mensili non visibili nel testo della pagina) e https://fireflies.ai/ (lingue: "100+", italiano non nominato)
-- tl;dv → https://tldv.io/pricing (pagina caricata in modo dinamico: prezzi e limiti dei piani a pagamento non leggibili, prezzo non pubblicato) e https://tldv.io/ (piano "Free Forever", "30+ lingue" con italiano, Meet, Zoom e Teams)
+- Fireflies → https://fireflies.ai/pricing (prezzi mostrati con pagamento annuale; cifre mensili non visibili nel testo della pagina; pagina non apribile il 1° dicembre 2026: secondo il centro assistenza del produttore, letto il 1° dicembre 2026, i canoni con pagamento mensile sono 18 $ a posto per il Pro e 29 $ per il Business, cifre che non abbiamo letto sulla pagina prezzi e che non inseriamo in tabella) e https://fireflies.ai/ (lingue: "100+", italiano non nominato)
+- tl;dv → https://tldv.io/pricing (pagina caricata in modo dinamico: prezzi e limiti dei piani a pagamento non leggibili, prezzo non pubblicato; non apribile neanche il 1° dicembre 2026) e https://tldv.io/ (piano "Free Forever", "30+ lingue" con italiano, Meet, Zoom e Teams)
 - Otter.ai → https://otter.ai/pricing (lingue della trascrizione AI elencate: inglese, spagnolo, francese, tedesco, giapponese, cinese)
 - Fathom → https://www.fathom.ai/pricing (lingue non elencate nella pagina)
 

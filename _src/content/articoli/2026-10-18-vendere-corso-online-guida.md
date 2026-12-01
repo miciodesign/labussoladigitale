@@ -3,7 +3,7 @@ title: Vendere un corso online: piattaforme, costi, margini
 slug: vendere-corso-online-guida
 category: insegnare-quello-che-sai
 date: 2026-10-18
-updated: 2026-11-01
+updated: 2026-12-01
 description: Corso registrato, community o webinar? Piattaforme a confronto con prezzi verificati e un conto economico reale su un corso da 149 €.
 pillar: true
 ---
@@ -46,11 +46,11 @@ Tutti i prezzi qui sotto sono in dollari, perché i produttori li pubblicano cos
 | **Podia** | Mover 42 $/mese (solo fatturazione annuale pubblicata), 5% di commissione; Shaker 84 $/mese con 0% | Chi vende anche ebook, download, coaching | Niente piano mensile pubblicato |
 | **LearnWorlds** | Starter 44 $/mese (annuale) o 49 $/mese, 5 $ fissi per ogni iscrizione a pagamento; Pro Trainer 79 $/mese (annuale) con 0% | Chi vuole video interattivi e quiz avanzati | Il costo fisso per iscrizione pesa sui corsi economici |
 
-Prezzi rilevati il 1° novembre 2026 sulle pagine ufficiali.
+Prezzi rilevati il 1° dicembre 2026 sulle pagine ufficiali.
 
 **systeme.io** è l'unica con un piano gratuito vero, senza scadenza e senza carta. Ci metti un corso, costruisci la pagina di vendita, mandi email ai contatti, incassi con Stripe senza commissioni della piattaforma. Startup a 17 $ al mese porta a 5 corsi e 5.000 contatti. I contro: pagine dall'aspetto datato, player video basilare, supporto in inglese o francese. Per chi deve dimostrare a sé stesso che il corso vende, è il punto di partenza.
 
-**Teachable** è la piattaforma che tutti conoscono, con un flusso di acquisto pulito. Il problema è lo Starter: 7,5% su ogni vendita, oltre al gestore pagamenti. Diventa conveniente solo con Builder (69 $ al mese annuale) allo 0%. Il calcolo lo trovi sotto. Prova gratuita di 7 giorni (la pagina a tratti promette 30: verifica al momento).
+**Teachable** è la piattaforma che tutti conoscono, con un flusso di acquisto pulito. Il problema è lo Starter: 7,5% su ogni vendita, oltre al gestore pagamenti. Diventa conveniente solo con Builder (69 $ al mese annuale) allo 0%. Il calcolo lo trovi sotto. Prova gratuita di 7 giorni; i 30 giorni citati sulla stessa pagina sono la garanzia di rimborso, non la prova.
 
 **Thinkific** ha il costruttore di corsi più flessibile dei cinque: moduli, quiz, compiti, community integrata. Niente piano gratuito, 30 giorni di prova, e lo Start a 82 $ al mese annuale (109 $ mensile) è di gran lunga il più caro tra i piani di ingresso: il vecchio Basic da 40 $ è sparito dal listino tra ottobre e novembre 2026. Sulle commissioni con Stripe la pagina rimanda a un articolo di supporto: chiedi prima di aprire l'account.
 
@@ -64,23 +64,23 @@ Prezzi rilevati il 1° novembre 2026 sulle pagine ufficiali.
 | --- | --- | --- | --- |
 | **Skool** | Hobby 9 $/mese con 10% di commissione; Pro 99 $/mese con 2,9% | Chi vuole partire con una community semplice e un corso dentro | Il 10% dell'Hobby diventa caro in fretta |
 | **Circle** | Professional 89 $/mese (fatturazione annuale) con 2% di commissione; Business 199 $/mese con 1% | Chi ha già un pubblico e vuole un'esperienza curata | Costo di ingresso alto, prezzi solo annuali |
-| **Mighty Networks** | Launch 79 $/mese (950 $/anno) con 2%; Scale 179 $/mese con 1% | Chi vuole community, corsi ed eventi in un unico posto | Il piano di ingresso è comunque 79 $ |
+| **Mighty Networks** | Starter 79 $/mese (solo fatturazione annuale) con 2%; Momentum 209 $/mese (annuale) con 1% | Chi vuole community, corsi ed eventi in un unico posto | Il piano di ingresso è comunque 79 $, e solo con pagamento annuale |
 
-Prezzi rilevati il 1° novembre 2026. Tutte offrono 14 giorni di prova.
+Prezzi rilevati il 1° dicembre 2026. Tutte offrono 14 giorni di prova.
 
 **Skool** ha un solo formato: feed, aule, classifica. Semplice per i membri e per te. L'Hobby a 9 $ con il 10% di commissione è pensato per chi incassa poco; superati i 1.000 $ al mese di abbonamenti, il Pro a 99 $ con il 2,9% costa meno.
 
 **Circle** è per chi vuole una community che sembri un prodotto: spazi, corsi, eventi dal vivo, pagamenti integrati. Il Professional a 89 $ al mese (fatturazione annuale) vale solo se hai già abbastanza persone da riempirlo.
 
-**Mighty Networks** sta nel mezzo: più completa di Skool, più accessibile di Circle. Il Launch a 950 $ l'anno trattiene il 2% sulle transazioni.
+**Mighty Networks** sta nel mezzo: più completa di Skool, più accessibile di Circle. Lo Starter a 79 $ al mese, pubblicato solo con fatturazione annuale, trattiene il 2% sulle transazioni (il listino è cambiato tra novembre e dicembre 2026: i piani Launch e Scale e il totale di 950 $ l'anno non sono più in pagina).
 
 ## Webinar e lezioni dal vivo
 
-**Zoom** basta nella maggior parte dei casi. Il piano Basic è gratuito, con riunioni fino a 40 minuti e 100 partecipanti. Il Pro costa 14,16 $ per utente al mese con fatturazione annuale (16,99 $ mensile) e porta la durata a 30 ore. Prezzi rilevati il 18 ottobre 2026. Per una lezione con 15 iscritti che hanno già pagato non ti serve altro: incassi con un link di pagamento e mandi l'invito.
+**Zoom** basta nella maggior parte dei casi. Il piano Basic è gratuito, con riunioni fino a 40 minuti e 100 partecipanti. Il Pro costa 14,16 $ per utente al mese con fatturazione annuale (16,99 $ mensile) e porta la durata a 30 ore. Prezzi rilevati il 1° dicembre 2026. Per una lezione con 15 iscritti che hanno già pagato non ti serve altro: incassi con un link di pagamento e mandi l'invito.
 
-**Livestorm** è pensato per i webinar di vendita: iscrizione, promemoria email, replay, statistiche. Il piano Pro costa 2,50 € per partecipante, in pacchetti annuali di crediti (prezzo rilevato il 18 ottobre 2026): 400 crediti sono 1.000 € l'anno. Esiste un piano gratuito, ma la pagina prezzi non ne pubblica i limiti. Conviene a chi fa webinar ogni mese con decine di iscritti.
+**Livestorm** è pensato per i webinar di vendita: iscrizione, promemoria email, replay, statistiche. Il piano Pro costa 2,50 € per partecipante, in pacchetti annuali di crediti (prezzo rilevato il 1° dicembre 2026): 400 crediti fanno 1.000 € l'anno, un calcolo nostro, perché la pagina mostra solo il prezzo unitario e non il totale del pacchetto. Esiste un piano gratuito, ma la pagina prezzi non ne pubblica i limiti. Conviene a chi fa webinar ogni mese con decine di iscritti.
 
-**WebinarJam** è lo strumento classico dei webinar automatizzati con offerta a tempo. Starter 39 $/mese (annuale) o 49 $/mese per 100 partecipanti; Basic 79 $/mese (annuale) o 99 $/mese per 500 (prezzi rilevati il 18 ottobre 2026). La prova costa 1 $ per 14 giorni. Solo se il webinar è il tuo motore di vendita principale.
+**WebinarJam** è lo strumento classico dei webinar automatizzati con offerta a tempo. Starter 39 $/mese (annuale) o 49 $/mese per 100 partecipanti; Basic 79 $/mese (annuale) o 99 $/mese per 500 (prezzi rilevati il 1° dicembre 2026). La prova costa 1 $ per 14 giorni. Solo se il webinar è il tuo motore di vendita principale.
 
 ## Quanto ti resta: un esempio con i numeri
 
@@ -145,18 +145,18 @@ Dipende dal risultato che prometti, non dalle ore di video. Un corso da 29 € r
 
 ## Fonti e prezzi verificati
 
-Tutte le pagine sono state aperte il 18 ottobre 2026 e riaperte il 1° novembre 2026 (prezzi rilevati il 1° novembre 2026). I prezzi sono in dollari dove indicato dal produttore.
+Tutte le pagine sono state aperte il 18 ottobre 2026 e riaperte il 1° novembre e il 1° dicembre 2026 (prezzi rilevati il 1° dicembre 2026). I prezzi sono in dollari dove indicato dal produttore. Il 1° dicembre, il giorno dopo il Cyber Monday, alcune pagine mostravano promozioni a tempo che non abbiamo recepito perché il listino è rimasto invariato: le segnaliamo accanto allo strumento.
 
 - Thinkific → https://www.thinkific.com/pricing/
-- Teachable → https://teachable.com/pricing
+- Teachable → https://teachable.com/pricing (il 1° dicembre 2026 la pagina mostrava una promozione Black Friday a −40% per 6 mesi su Builder e Growth, senza scadenza indicata; i prezzi di listino restano quelli riportati)
 - systeme.io → https://systeme.io/pricing
 - Podia → https://www.podia.com/pricing
-- LearnWorlds → https://www.learnworlds.com/pricing/
+- LearnWorlds → https://www.learnworlds.com/pricing/ (il 1° dicembre 2026 era in corso una promozione Cyber Monday a −30% per 6 mesi su Pro Trainer e Learning Center, in scadenza lo stesso giorno; listino invariato)
 - Skool → https://www.skool.com/pricing
-- Circle → https://circle.so/pricing
-- Mighty Networks → https://www.mightynetworks.com/pricing
-- Livestorm → https://livestorm.co/pricing
-- WebinarJam → https://home.webinarjam.com/pricing
+- Circle → https://circle.so/pricing (il 1° dicembre 2026 un banner annunciava uno sconto Black Friday "fino al 30%" senza cifre né scadenza; i prezzi in pagina restano quelli di listino)
+- Mighty Networks → https://www.onmighty.com/pricing (l'indirizzo precedente, https://www.mightynetworks.com/pricing, reindirizza qui; il 1° dicembre 2026 il listino era cambiato: Starter 79 $/mese, Momentum 209 $/mese e Path to Pro 419 $/mese, tutti solo con fatturazione annuale, con commissioni 2%, 1% e 1%; i piani Launch e Scale e il totale di 950 $/anno non sono più in pagina)
+- Livestorm → https://livestorm.co/pricing (la pagina mostra il prezzo unitario di 2,50 € e il selettore dei crediti, non il totale del pacchetto: 1.000 € per 400 crediti è un calcolo nostro)
+- WebinarJam → https://home.webinarjam.com/pricing (il 1° dicembre 2026 era in corso una promozione Cyber Monday su pacchetti con EverWebinar, in scadenza il 3 dicembre; i prezzi dei piani singoli restano quelli riportati)
 - Zoom → https://zoom.us/pricing
 
 Come scegliamo e verifichiamo gli strumenti lo spieghiamo nella pagina [Trasparenza](/trasparenza/).

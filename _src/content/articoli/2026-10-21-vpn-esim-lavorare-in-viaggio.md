@@ -3,7 +3,7 @@ title: "Lavorare in viaggio senza rischi: VPN ed eSIM a confronto"
 slug: vpn-esim-lavorare-in-viaggio
 category: organizzare-il-lavoro
 date: 2026-10-21
-updated: 2026-11-01
+updated: 2026-12-01
 description: NordVPN, Surfshark e Proton VPN per il Wi-Fi degli hotel; Saily, Airalo e Holafly per i giga fuori dall'Europa. Prezzi verificati e una scelta netta.
 pillar: false
 ---
@@ -20,11 +20,11 @@ Una premessa: tutti e sei i siti ci hanno mostrato i prezzi in dollari, e così 
 
 ## VPN: il confronto in una tabella
 
-| Strumento | Prezzo rilevato (1° novembre 2026) | Rinnovo | Dispositivi | Attenzione a |
+| Strumento | Prezzo rilevato (1° dicembre 2026) | Rinnovo | Dispositivi | Attenzione a |
 | --- | --- | --- | --- | --- |
-| NordVPN Basic | 94,23 $ per 27 mesi (3,49 $/mese) · 74,85 $ per 15 mesi (4,99 $/mese, promozione in corso; il 21 ottobre l'annuale era 65,88 $ per 12 mesi) · 14,99 $/mese | 139,08 $/anno | 10 | Il rinnovo costa più del doppio della promozione |
+| NordVPN Basic | 80,73 $ per 27 mesi (2,99 $/mese, promozione fino al 9 dicembre 2026; listino barrato 312,93 $) · 74,85 $ per 15 mesi (4,99 $/mese, promozione in corso; il 21 ottobre l'annuale era 65,88 $ per 12 mesi) · 14,99 $/mese | 139,08 $/anno | 10 | Il rinnovo costa più del doppio della promozione |
 | Surfshark Starter | 67,23 $ per 27 mesi (2,49 $/mese) | Non indicato in pagina | Illimitati | Prezzi di 1 mese e 1 anno non mostrati nella pagina prezzi |
-| Proton VPN Plus | 83,76 $ per 24 mesi (3,49 $/mese) | 83,88 $/anno | 10 | Il piano Free esiste ma ha 1 solo dispositivo e server scelti a caso |
+| Proton VPN Plus | 35,88 $ per i primi 12 mesi (2,99 $/mese, listino barrato 9,99 $/mese; il piano da 24 mesi non è più in pagina) | 83,88 $/anno | 10 | Il piano Free esiste ma ha 1 solo dispositivo e server scelti a caso |
 
 Tutte e tre hanno 30 giorni di rimborso e app per Windows, Mac, iPhone e Android.
 
@@ -34,7 +34,7 @@ Tutte e tre hanno 30 giorni di rimborso e app per Windows, Mac, iPhone e Android
 **Offerta Black Friday NordVPN, letta il 13 novembre 2026.** Sulla pagina ufficiale la campagna va fino al 9 dicembre 2026: piano di 2 anni da 2,99 al mese, sconto fino al 78% e 3 mesi extra. Il prezzo più basso riguarda il piano Basic. Resta valida la regola di questa guida: guarda quanto costa il rinnovo e disattivalo subito dopo l'acquisto.
 </div>
 
-Il piano Basic di [NordVPN](https://nordvpn.com/it/pricing/) costa 3,49 dollari al mese per i primi 27 mesi (24 più 3 in regalo), cioè 94,23 dollari in un'unica soluzione. Il piano da un anno, al 1° novembre 2026, è in promozione a 74,85 dollari per 15 mesi (12 più 3 in regalo, 4,99 al mese); il 21 ottobre costava 65,88 dollari per 12 mesi, quindi se compri a promozione finita controlla di nuovo la cifra. Il mensile costa 14,99. Copre 10 dispositivi e fa quello che chiedi a una VPN in viaggio: cifra il traffico sul Wi-Fi dell'hotel, blocca i siti pericolosi, ti lascia aprire i servizi italiani dall'estero. I piani Completo e Prime aggiungono password manager, spazio cloud e protezione dell'identità: non sono il motivo per cui compri una VPN.
+Il piano Basic di [NordVPN](https://nordvpn.com/it/pricing/) costa, al 1° dicembre 2026, 2,99 dollari al mese per i primi 27 mesi (24 più 3 in regalo), cioè 80,73 dollari in un'unica soluzione: è il prezzo della promozione Black Friday/Cyber Monday dichiarata valida fino al 9 dicembre 2026, con un listino barrato di 312,93 dollari. Il piano da un anno, al 1° dicembre 2026, è in promozione a 74,85 dollari per 15 mesi (12 più 3 in regalo, 4,99 al mese); il 21 ottobre costava 65,88 dollari per 12 mesi, quindi se compri a promozione finita controlla di nuovo la cifra. Il mensile costa 14,99. Copre 10 dispositivi e fa quello che chiedi a una VPN in viaggio: cifra il traffico sul Wi-Fi dell'hotel, blocca i siti pericolosi, ti lascia aprire i servizi italiani dall'estero. I piani Completo e Prime aggiungono password manager, spazio cloud e protezione dell'identità: non sono il motivo per cui compri una VPN.
 
 Il contro è scritto in piccolo sotto il prezzo: alla scadenza il Basic si rinnova a 139,08 dollari l'anno. Segnati la data o paga la promozione e disattiva il rinnovo automatico il giorno stesso.
 
@@ -44,19 +44,19 @@ Il contro è scritto in piccolo sotto il prezzo: alla scadenza il Basic si rinno
 
 ### Proton VPN: il rinnovo più onesto e un piano gratuito vero
 
-[Proton VPN](https://protonvpn.com/pricing) Plus costa 3,49 dollari al mese sul piano da due anni, 83,76 dollari in totale, e si rinnova a 83,88 dollari l'anno: è l'unica delle tre in cui il prezzo pieno non è un salto. Dieci dispositivi, azienda svizzera, codice delle app pubblico. C'è anche un piano Free che non chiede la carta: un dispositivo alla volta, server in dieci paesi scelti dal sistema, velocità media. Per leggere la posta dal Wi-Fi di un aeroporto basta; per lavorare una settimana no.
+[Proton VPN](https://protonvpn.com/pricing) Plus costa, al 1° dicembre 2026, 2,99 dollari al mese sul piano annuale, 35,88 dollari per i primi 12 mesi (listino barrato 9,99 dollari al mese; il piano da due anni a 83,76 dollari non compare più nella pagina prezzi), e si rinnova a 83,88 dollari l'anno: delle tre è quella in cui il salto al prezzo pieno è più contenuto. Dieci dispositivi, azienda svizzera, codice delle app pubblico. C'è anche un piano Free che non chiede la carta: un dispositivo alla volta, server in dieci paesi scelti dal sistema, velocità media. Per leggere la posta dal Wi-Fi di un aeroporto basta; per lavorare una settimana no.
 
 <div class="box" markdown="1">
-Regola pratica: sulle VPN il prezzo che conta è quello del terzo anno. NordVPN passa da 3,49 a 11,59 dollari al mese, Proton resta a 6,99, Surfshark non lo scrive nella pagina prezzi.
+Regola pratica: sulle VPN il prezzo che conta è quello del terzo anno. NordVPN passa da 2,99 a 11,59 dollari al mese, Proton da 2,99 a 6,99, Surfshark non lo scrive nella pagina prezzi.
 </div>
 
 ## eSIM: il confronto in una tabella (destinazione Stati Uniti)
 
-| Strumento | Prezzo rilevato (1° novembre 2026) | Hotspot | Attenzione a |
+| Strumento | Prezzo rilevato (1° dicembre 2026) | Hotspot | Attenzione a |
 | --- | --- | --- | --- |
 | Saily | 1 GB / 7 gg 3,99 $ · 5 GB / 30 gg 13,99 $ · 10 GB / 30 gg 22,99 $ · illimitato 15 gg 45,99 $ | Sì, senza limiti dichiarati | L'illimitato è 5 GB al giorno a piena velocità, poi 1 Mbps |
-| Airalo | Da 4,00 $ (1 GB / 7 gg) · illimitato 7 gg 25 $, 15 gg 46 $, 30 gg 68 $ | Non indicato nella pagina | I tagli intermedi a GB fissi non erano leggibili: verificali in app |
-| Holafly | Illimitato 7 gg 27,50 $ · 15 gg 50,50 $ · 30 gg 73,90 $ | Sì, 1 GB al giorno | Solo dati: niente numero, chiamate e SMS |
+| Airalo | "Da 4,00 $" (cifra solo nel titolo della pagina; il taglio 1 GB / 7 gg non è più esposto con un prezzo) · illimitato 7 gg 25 $, 15 gg 46 $, 30 gg 68 $ | Non indicato nella pagina | I tagli a GB fissi non erano leggibili: verificali in app |
+| Holafly | Illimitato 7 gg 27,50 $ · 15 gg 50,50 $ · 30 gg 73,90 $ | Sì, 1 GB per ogni giorno acquistato (7 GB su 7 giorni), senza tetto giornaliero | Solo dati: niente numero, chiamate e SMS |
 
 Nessuna delle tre sostituisce il tuo numero italiano: la eSIM si aggiunge alla SIM principale, che resta attiva per ricevere chiamate e i codici di sicurezza della banca.
 
@@ -66,17 +66,17 @@ Nessuna delle tre sostituisce il tuo numero italiano: la eSIM si aggiunge alla S
 
 ### Airalo: il catalogo più grande, la pagina meno chiara
 
-[Airalo](https://www.airalo.com/united-states-esim/change-7days-1gb) copre più di 200 destinazioni e per gli Stati Uniti parte da 4,00 dollari con 1 GB per 7 giorni; l'illimitato costa 25 dollari per 7 giorni, 46 per 15, 68 per 30, su rete T-Mobile. Nella pagina che abbiamo aperto i tagli da 3, 5 o 10 GB non venivano mostrati e l'hotspot non era documentato: su quei due punti controlla in app prima di partire. Resta la scelta comoda se cambi paese spesso: un solo account e un pacchetto regionale.
+[Airalo](https://www.airalo.com/united-states-esim/change-7days-1gb) copre più di 200 destinazioni e per gli Stati Uniti "parte da 4,00 dollari" secondo il titolo della pagina, ma il 1° dicembre 2026 il taglio da 1 GB per 7 giorni non era esposto con un prezzo; l'illimitato costa 25 dollari per 7 giorni, 46 per 15, 68 per 30, su rete T-Mobile. Nella pagina che abbiamo aperto i tagli da 1, 3, 5 o 10 GB non venivano mostrati e l'hotspot non era documentato: su quei due punti controlla in app prima di partire. Resta la scelta comoda se cambi paese spesso: un solo account e un pacchetto regionale.
 
 ### Holafly: illimitato e basta
 
-[Holafly](https://esim.holafly.com/esim-usa/) vende una cosa sola: dati illimitati per il numero di giorni che scegli, 27,50 dollari per 7 giorni, 50,50 per 15, 73,90 per 30, su AT&T e T-Mobile. Niente conteggi, niente ricariche. Il limite è l'hotspot: 1 GB al giorno, poco per un computer collegato al telefono tutta la giornata. Se lavori dal telefono è la più tranquilla; se lavori dal computer, no.
+[Holafly](https://esim.holafly.com/esim-usa/) vende una cosa sola: dati illimitati per il numero di giorni che scegli, 27,50 dollari per 7 giorni, 50,50 per 15, 73,90 per 30, su AT&T e T-Mobile. Niente conteggi, niente ricariche. Il limite è l'hotspot: 1 GB di dati condivisibili per ogni giorno acquistato (7 GB su un piano da 7 giorni), senza tetto giornaliero ma comunque poco per un computer collegato al telefono tutta la giornata. Se lavori dal telefono è la più tranquilla; se lavori dal computer, no.
 
 ## Cosa sceglierei al tuo posto
 
-**Viaggi poche volte l'anno, quasi sempre in Europa.** Proton VPN Plus a 83,76 dollari per due anni, o il Free se ti serve solo per aprire la posta da un Wi-Fi pubblico. Niente eSIM: usi i giga del tuo piano italiano. Quando capita un viaggio fuori Europa, Saily da 5 o 10 GB a 13,99 o 22,99 dollari.
+**Viaggi poche volte l'anno, quasi sempre in Europa.** Proton VPN Plus a 35,88 dollari il primo anno, o il Free se ti serve solo per aprire la posta da un Wi-Fi pubblico. Niente eSIM: usi i giga del tuo piano italiano. Quando capita un viaggio fuori Europa, Saily da 5 o 10 GB a 13,99 o 22,99 dollari.
 
-**Lavori dal computer una o due settimane fuori Europa, più volte l'anno.** Surfshark Starter a 67,23 dollari per 27 mesi, perché copre tutti i dispositivi, e Saily da 10 o 20 GB con hotspot libero. L'illimitato di Holafly ti bloccherebbe sul giga al giorno di hotspot.
+**Lavori dal computer una o due settimane fuori Europa, più volte l'anno.** Surfshark Starter a 67,23 dollari per 27 mesi, perché copre tutti i dispositivi, e Saily da 10 o 20 GB con hotspot libero. L'illimitato di Holafly ti bloccherebbe sul giga per giorno acquistato di hotspot.
 
 **Vivi sul telefono: WhatsApp, mappe, videochiamate, social.** Holafly per i giorni che stai via e NordVPN Basic sull'offerta da 27 mesi, con il rinnovo disattivato subito. Se viaggi in più paesi di fila, Airalo con un pacchetto regionale.
 
@@ -88,7 +88,7 @@ In ogni caso prova tutto a casa: la eSIM va caricata sul telefono prima di parti
 
 - **Comprare la eSIM in aeroporto.** La installi a casa dal QR code che arriva via mail; all'arrivo basta accendere i dati. Farlo in coda al passaporto, senza rete, è il modo migliore per sbagliare.
 - **Dimenticare il roaming della SIM italiana.** Quando la eSIM è attiva, disattiva i dati sulla SIM principale: altrimenti il telefono usa quella e paghi il roaming che volevi evitare.
-- **Pagare la VPN un mese alla volta.** Tra 14,99 dollari al mese e 3,49 sul biennale c'è un fattore quattro: anche se la usi tre volte l'anno conviene il piano lungo, con il rinnovo spento.
+- **Pagare la VPN un mese alla volta.** Tra 14,99 dollari al mese e 2,99 sul biennale c'è un fattore cinque: anche se la usi tre volte l'anno conviene il piano lungo, con il rinnovo spento.
 - **Fidarti della parola "illimitato".** Leggi quanti GB al giorno vanno a piena velocità e quanti puoi condividere in hotspot: sono i due numeri che decidono se il computer lavora o no.
 
 ## Domande frequenti
@@ -107,13 +107,13 @@ Dipende dal tuo regime e da come usi questi strumenti. Conserva le ricevute, che
 
 ## Fonti e prezzi verificati
 
-Prezzi rilevati il 1° novembre 2026 sulle pagine ufficiali (prima rilevazione: 21 ottobre 2026), mostrati in dollari come apparivano al momento della lettura; al checkout dall'Italia l'importo viene mostrato in euro, imposte incluse. Il 1° novembre NordVPN e Surfshark mostravano promozioni "Black Friday" senza data di scadenza.
+Prezzi rilevati il 1° dicembre 2026 sulle pagine ufficiali (prima rilevazione: 21 ottobre 2026), mostrati in dollari come apparivano al momento della lettura; al checkout dall'Italia l'importo viene mostrato in euro, imposte incluse. Il 1° dicembre 2026 NordVPN mostrava la promozione Black Friday/Cyber Monday sul Basic biennale (80,73 $ per 27 mesi, listino barrato 312,93 $), con scadenza 9 dicembre 2026 dichiarata sulla pagina dedicata; Proton VPN mostrava solo il piano annuale in promozione (35,88 $ il primo anno, senza scadenza indicata) e il piano da 24 mesi a 83,76 $ non era più in pagina. La pagina prezzi di Surfshark non era apribile dai nostri sistemi il 1° dicembre: le sue cifre restano quelle della rilevazione del 1° novembre 2026.
 
-- NordVPN → https://nordvpn.com/it/pricing/ · offerta Black Friday: https://nordvpn.com/black-friday/ (letta il 13 novembre 2026)
+- NordVPN → https://nordvpn.com/it/pricing/ (il 1° dicembre 2026 letta la versione internazionale https://nordvpn.com/pricing/, in dollari) · offerta Black Friday: https://nordvpn.com/black-friday/
 - Surfshark → https://surfshark.com/pricing
 - Proton VPN → https://protonvpn.com/pricing
 - Saily (Stati Uniti) → https://saily.com/esim-united-states/
 - Airalo (Stati Uniti) → https://www.airalo.com/united-states-esim/change-7days-1gb
 - Holafly (Stati Uniti) → https://esim.holafly.com/esim-usa/
 
-Per Surfshark i prezzi mensile e annuale e il prezzo di rinnovo non compaiono nella pagina prezzi: non li abbiamo riportati. Per Airalo i pacchetti intermedi a GB fissi non erano visibili nella pagina letta: riportiamo solo il prezzo di partenza e i piani illimitati.
+Per Surfshark i prezzi mensile e annuale e il prezzo di rinnovo non compaiono nella pagina prezzi: non li abbiamo riportati. Per Airalo il 1° dicembre nessun pacchetto a GB fissi era visibile con un prezzo, nemmeno il taglio da 1 GB per 7 giorni: il "da 4,00 $" compare solo nel titolo della pagina, e riportiamo quello e i piani illimitati.

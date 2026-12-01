@@ -3,10 +3,11 @@ title: Miglior software di fatturazione elettronica per forfettari
 slug: software-fatturazione-elettronica-forfettari
 category: fatturare-e-incassare
 date: 2026-10-19
+updated: 2026-12-01
 description: Fatture in Cloud, Aruba, Fatturazione Italia e Fattura24 a confronto per il regime forfettario: prezzi verificati, bollo, tetto dei ricavi e una scelta netta.
 pillar: false
 ---
-Se sei forfettario, la fattura elettronica è un documento semplice: niente IVA, una dicitura fissa, il bollo da 2 euro quando l'importo supera i 77,47 euro. Non ti serve il software più completo, ti serve quello che sbaglia meno e costa il giusto anche al secondo anno. Qui confrontiamo i quattro programmi con un prezzo pensato per chi fattura poco, con i costi letti sulle pagine ufficiali il 19 ottobre 2026, e chiudiamo con una scelta secca in base a quante fatture fai. Per il quadro completo di software, conto e incassi c'è la [guida della sezione](/fatturare-e-incassare/fatturare-incassare-guida/).
+Se sei forfettario, la fattura elettronica è un documento semplice: niente IVA, una dicitura fissa, il bollo da 2 euro quando l'importo supera i 77,47 euro. Non ti serve il software più completo, ti serve quello che sbaglia meno e costa il giusto anche al secondo anno. Qui confrontiamo i quattro programmi con un prezzo pensato per chi fattura poco, con i costi letti sulle pagine ufficiali il 1° dicembre 2026, e chiudiamo con una scelta secca in base a quante fatture fai. Per il quadro completo di software, conto e incassi c'è la [guida della sezione](/fatturare-e-incassare/fatturare-incassare-guida/).
 
 Parliamo di strumenti, non di regime: se devi capire se il forfettario fa per te o come si calcolano i contributi, parla con un commercialista.
 
@@ -18,7 +19,7 @@ Parliamo di strumenti, non di regime: se devi capire se il forfettario fa per te
 
 ## Il confronto in una tabella
 
-| Strumento | Prezzo rilevato (19 ottobre 2026) | Documenti inclusi | Attenzione a |
+| Strumento | Prezzo rilevato (1° dicembre 2026) | Documenti inclusi | Attenzione a |
 | --- | --- | --- | --- |
 | Fatture in Cloud (Forfettari) | 48 € + IVA il primo anno, poi 96 € + IVA/anno | 100 l'anno, attive e passive | Prezzo che raddoppia al rinnovo, più 1 € di spese per pagamento |
 | Aruba Fatturazione Elettronica | 1 € + IVA per 3 mesi, poi 29,90 € + IVA/anno | Nessun limite indicato nel listino | Proforma e incassi sono moduli a parte, 19,90 €/anno l'uno |
@@ -49,7 +50,7 @@ Il contro: meno integrazioni e un'app meno curata di Fatture in Cloud.
 
 ## Fattura24: tanti documenti, ma il secondo anno pesa
 
-[Fattura24](https://www.fattura24.com/prezzi/) non ha un piano per forfettari: la pagina prezzi indica Professional come adatto a forfettari, professionisti e piccole aziende. Costa 48 euro + IVA il primo anno e 120 euro + IVA dal secondo, e include 3.000 fatture l'anno, 2 utenti, preventivi, ordini, DDT e invio al Sistema Tessera Sanitaria.
+[Fattura24](https://www.fattura24.com/prezzi/) non ha un piano per forfettari e la pagina prezzi non li nomina: Professional è il piano d'ingresso per tutti. Costa 48 euro + IVA il primo anno e 120 euro + IVA dal secondo, e include 3.000 fatture l'anno, 2 utenti, preventivi, ordini, DDT e invio al Sistema Tessera Sanitaria.
 
 Ha senso se fai moltissime fatture di importo piccolo, per esempio decine di documenti a settimana a privati: nessun altro piano in tabella regge quel volume a quel prezzo. Per un forfettario con poche fatture è sovradimensionato e dal secondo anno costa più di tutti. Senza rinnovo l'account torna alla versione Standard con 15 documenti e la fatturazione elettronica disattivata: non è un piano gratuito, è un parcheggio.
 
@@ -92,7 +93,7 @@ No: con Fatture in Cloud e Fatturazione Italia cambi piano e tieni l'archivio, c
 
 ## Fonti e prezzi verificati
 
-Prezzi rilevati il 1° novembre 2026 sulle pagine ufficiali (prima rilevazione: 19 ottobre 2026), IVA esclusa dove non indicato diversamente. In questo controllo la pagina prezzi di Fatturazione Italia non era apribile e il listino dei moduli aggiuntivi di Aruba non era leggibile: per questi le cifre restano quelle del 19 ottobre.
+Prezzi rilevati il 1° dicembre 2026 sulle pagine ufficiali (prima rilevazione: 19 ottobre 2026), IVA esclusa dove non indicato diversamente. La pagina prezzi di Fatturazione Italia e il listino dei moduli aggiuntivi di Aruba, non leggibili il 1° novembre, questa volta si sono aperti e confermano tutte le cifre del 19 ottobre.
 
 - Fatture in Cloud → https://www.fattureincloud.it/costo/ e https://www.fattureincloud.it/forfettari/
 - Aruba Fatturazione Elettronica → https://www.aruba.it/listino-fatturazione-elettronica.aspx e https://www.pec.it/fatturazione-elettronica-regime-forfettario.aspx

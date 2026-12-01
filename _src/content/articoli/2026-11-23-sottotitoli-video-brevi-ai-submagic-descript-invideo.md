@@ -3,22 +3,23 @@ title: "Sottotitoli e video brevi con l'AI: Submagic, Descript, InVideo"
 slug: sottotitoli-video-brevi-ai-submagic-descript-invideo
 category: lavorare-con-l-ai
 date: 2026-11-23
-description: "Submagic, Descript e InVideo per sottotitoli e video brevi: prezzi verificati il 23 novembre 2026, limiti dei piani e una scelta netta per chi pubblica da solo."
+updated: 2026-12-01
+description: "Submagic, Descript e InVideo per sottotitoli e video brevi: prezzi verificati il 23 novembre e ricontrollati il 1° dicembre 2026, limiti dei piani e una scelta netta per chi pubblica da solo."
 pillar: false
 ---
-Un video senza sottotitoli, sui social, lo guarda chi ha l'audio acceso: pochi. Metterli a mano vuol dire mezz'ora per un minuto di parlato, e dopo tre video smetti. Gli strumenti con l'AI fanno questo lavoro in pochi minuti, ma sono tre cose diverse che si vendono con lo stesso nome: Submagic mette i sottotitoli e taglia i video brevi, Descript monta audio e video partendo dalla trascrizione, InVideo genera un video da un testo. Qui li confrontiamo sulle pagine prezzi ufficiali lette il 23 novembre 2026, con un conto su un anno e una scelta netta per tipo di lettore. Il quadro completo degli strumenti AI che valgono il canone è nella [guida della sezione](/lavorare-con-l-ai/lavorare-con-ai-guida/).
+Un video senza sottotitoli, sui social, lo guarda chi ha l'audio acceso: pochi. Metterli a mano vuol dire mezz'ora per un minuto di parlato, e dopo tre video smetti. Gli strumenti con l'AI fanno questo lavoro in pochi minuti, ma sono tre cose diverse che si vendono con lo stesso nome: Submagic mette i sottotitoli e taglia i video brevi, Descript monta audio e video partendo dalla trascrizione, InVideo genera un video da un testo. Qui li confrontiamo sulle pagine prezzi ufficiali lette il 23 novembre 2026 e ricontrollate il 1° dicembre 2026, con un conto su un anno e una scelta netta per tipo di lettore. Il quadro completo degli strumenti AI che valgono il canone è nella [guida della sezione](/lavorare-con-l-ai/lavorare-con-ai-guida/).
 
 ## Le quattro cose che contano davvero
 
-**Da dove parti.** Se hai già un video girato con il telefono, ti servono sottotitoli e tagli: Submagic. Se hai un'ora di registrazione (una lezione, un podcast, un webinar) e devi tirarne fuori un video pulito e qualche clip: Descript. Se non hai nessun video e vuoi farne uno da un testo o da un'idea: InVideo. **Come contano.** Nessuno dei tre conta i minuti in modo semplice: Submagic conta video e crediti, Descript ore di media e crediti AI, InVideo solo crediti. Prima di pagare, fai il conto su quanti video pubblichi davvero in un mese. **La valuta.** Tutti e tre mostrano i prezzi in dollari, senza indicare l'IVA; Submagic a ottobre pubblicava un listino in euro, oggi la pagina mostra solo dollari. **Le promozioni.** InVideo in questi giorni espone sconti del 50-75% "a tempo limitato": il prezzo di rinnovo è più alto e lo scriviamo sotto.
+**Da dove parti.** Se hai già un video girato con il telefono, ti servono sottotitoli e tagli: Submagic. Se hai un'ora di registrazione (una lezione, un podcast, un webinar) e devi tirarne fuori un video pulito e qualche clip: Descript. Se non hai nessun video e vuoi farne uno da un testo o da un'idea: InVideo. **Come contano.** Nessuno dei tre conta i minuti in modo semplice: Submagic conta video e crediti, Descript ore di media e crediti AI, InVideo solo crediti. Prima di pagare, fai il conto su quanti video pubblichi davvero in un mese. **La valuta.** Tutti e tre mostrano i prezzi in dollari, senza indicare l'IVA; Submagic a ottobre pubblicava un listino in euro, oggi la pagina mostra solo dollari. **Le promozioni.** InVideo espone sconti del 50-60% sui piani annuali rispetto a un listino barrato: al 1° dicembre 2026 la pagina non dice più quanto costa il rinnovo, e lo scriviamo sotto.
 
 ## Il confronto in una tabella
 
-| Strumento | Prezzo rilevato (23 novembre 2026) | Cosa include il primo piano | Piano gratuito | Attenzione a |
+| Strumento | Prezzo rilevato (1° dicembre 2026; Submagic: 23 novembre 2026) | Cosa include il primo piano | Piano gratuito | Attenzione a |
 | --- | --- | --- | --- | --- |
 | Submagic | Starter 12 $/mese con pagamento annuale (144 $/anno), 19 $ barrati come riferimento mensile; Pro 23 $/mese annuale (276 $/anno), 39 $ mensile; Business 41 $/mese annuale (492 $/anno), 69 $ mensile | Starter: 45 crediti, 15 video sottotitolati al mese, 5 video lunghi da tagliare in clip, video fino a 2 minuti, export 1080p senza filigrana | No: prova gratuita senza carta, durata e limiti non indicati in pagina | Due minuti a video nello Starter; i modelli di sottotitoli "Pro" e la pulizia audio partono dal Pro |
 | Descript | Hobbyist 16 $ o 24 $ a persona al mese; Creator 24 $ o 35 $; Business 50 $ o 65 $. La pagina mostra le due cifre senza dire quale è l'annuale: dai link di acquisto, la più bassa | Hobbyist: 10 ore di media al mese, 400 crediti AI, export 1080p senza filigrana, clip automatiche, rimozione di silenzi e intercalari | Sì: 1 ora di media al mese, 100 crediti AI una tantum, strumenti AI limitati | È un programma di montaggio: chiede più tempo per imparare; il 4K solo dal Creator |
-| InVideo | Starter 10 $/posto/mese con pagamento annuale (120 $/anno), 20 $ di riferimento mensile; Plus 30 $/mese il primo anno (360 $), poi 720 $/anno; Max in promozione 1.500 $ per 2 anni, poi 3.000 $/anno | Starter: 400 crediti al mese (circa 15 video brevi generati), modelli base, 100 clip di repertorio, 200 GB | Nessuno indicato in pagina | I crediti non si accumulano; lo Starter non ha i modelli video più recenti; prezzi "limited offer" con rinnovo al doppio |
+| InVideo | Starter 10 $/posto/mese con pagamento annuale (120 $/anno), 20 $ di riferimento mensile; Plus 24 $/posto/mese annuale (288 $/anno), 60 $ barrati; Max 60 $/posto/mese annuale (720 $/anno), 150 $ barrati | Starter: 400 crediti al mese (circa 15 video brevi generati), modelli base, 100 clip di repertorio, 200 GB | Nessuno indicato in pagina | I crediti non si accumulano; lo Starter non ha i modelli video più recenti; prezzi scontati del 50-60% sul listino barrato, rinnovo non indicato in pagina |
 
 ## Submagic: sottotitoli e clip, e basta
 
@@ -40,7 +41,7 @@ Descript è lo strumento più potente dei tre e il meno immediato: la prima sett
 
 [InVideo](https://invideo.io/) parte da un testo: scrivi cosa vuoi dire, scegli stile e voce, e il programma mette insieme clip di repertorio o scene generate dall'AI, con voce fuori campo e sottotitoli. È lo strumento per chi vuole un video "spiegone" per il sito o i social senza mettersi davanti alla camera. Lo Starter costa 10 $ a posto al mese con pagamento annuale, 120 $ l'anno; la cifra barrata è 20 $, che la pagina non etichetta ma che corrisponde al risparmio dichiarato di 120 $ sul mensile. Include 400 crediti al mese, che secondo la pagina bastano per circa 15 video brevi generati con il modello veloce, 100 clip di repertorio premium e 200 GB di spazio. I modelli video più recenti non sono inclusi.
 
-Il Plus è dove la promozione confonde: 30 $ al mese "per il primo anno" (360 $ pagati subito) e poi 720 $ l'anno, cioè 60 $ al mese; include 2.000 crediti, i modelli completi e fino a 10 posti. Il Max è in offerta a 1.500 $ per due anni, poi 3.000 $ l'anno: numeri da agenzia, non da freelance. I crediti non usati non si accumulano. Un piano gratuito in pagina non c'è, e di filigrana, risoluzione di export e voci clonate la pagina prezzi non parla.
+Il Plus costa 24 $ a posto al mese con pagamento annuale (288 $ pagati subito), con 60 $ barrati come listino e uno sconto dichiarato del 60%; include 2.000 crediti, i modelli completi e fino a 10 posti. Il Max costa 60 $ a posto al mese annuale, 720 $ l'anno, con 150 $ barrati: numeri da agenzia, non da freelance. Al 23 novembre la pagina parlava di "primo anno" e di rinnovo a 720 $ per il Plus e 3.000 $ per il Max; al 1° dicembre 2026 queste diciture non ci sono più e il prezzo di rinnovo non è indicato: segnatelo prima di pagare. I crediti non usati non si accumulano. Un piano gratuito in pagina non c'è, e di filigrana, risoluzione di export e voci clonate la pagina prezzi non parla.
 
 ## Quanto spendi in un anno: tre situazioni
 
@@ -48,7 +49,7 @@ Il Plus è dove la promozione confonde: 30 $ al mese "per il primo anno" (360 $ 
 
 **Formatore con un webinar al mese da trasformare in clip e lezioni.** Descript Hobbyist, 192 $: 10 ore di media bastano per due registrazioni lunghe, le clip le estrae lui. Se poi vuoi i sottotitoli animati sulle clip, aggiungi Submagic Starter: 336 $ in tutto. Come preparare il webinar lo spieghiamo [qui](/insegnare-quello-che-sai/come-organizzare-un-webinar-che-vende/).
 
-**Piccola società che vuole un video di presentazione e qualche post al mese senza nessuno davanti alla camera.** InVideo Starter: 120 $ l'anno. Se i 400 crediti finiscono, il salto al Plus costa 360 $ il primo anno e 720 $ dal secondo: prima di farlo, conta i video che pubblichi davvero.
+**Piccola società che vuole un video di presentazione e qualche post al mese senza nessuno davanti alla camera.** InVideo Starter: 120 $ l'anno. Se i 400 crediti finiscono, il salto al Plus costa 288 $ l'anno al prezzo scontato di oggi, senza che la pagina dica quanto costerà il rinnovo: prima di farlo, conta i video che pubblichi davvero.
 
 <div class="box" markdown="1">
 Prima di aggiungere un abbonamento, somma quelli che hai già: gli strumenti di base per una partita IVA e il loro costo sono nel [Kit di partenza](/fatturare-e-incassare/kit-partita-iva/), e le date da non perdere nella pagina [Scadenze](/scadenze/). Se un canone in dollari è deducibile e come, chiedilo al commercialista.
@@ -67,7 +68,7 @@ Prima di aggiungere un abbonamento, somma quelli che hai già: gli strumenti di 
 ## Errori da evitare
 
 - **Pagare InVideo per sottotitolare un video che hai già.** È uno strumento per generare video, non per sistemarli: per i sottotitoli costa di più e fa meno.
-- **Scegliere dal prezzo barrato.** Submagic e InVideo mostrano cifre barrate senza etichetta e InVideo raddoppia al rinnovo: segnati quanto pagherai il secondo anno.
+- **Scegliere dal prezzo barrato.** Submagic e InVideo mostrano cifre barrate senza etichetta e InVideo non dice quanto costa il rinnovo: segnati quanto pagherai il secondo anno.
 - **Ignorare i limiti di durata.** Due minuti a video nello Starter di Submagic: una lezione di dieci minuti non entra.
 - **Comprare Descript per una cosa sola.** Se non monti, 16 $ al mese per i sottotitoli sono troppi: Submagic ne costa 12 e fa quello meglio.
 - **Contare sui crediti dell'anno.** In nessuno dei tre i crediti avanzati passano al mese dopo.
@@ -88,10 +89,10 @@ Submagic: carichi, aspetti, scarichi. InVideo è semplice ma il risultato dipend
 
 ## Fonti e prezzi verificati
 
-Prezzi, limiti e funzioni letti il 23 novembre 2026 sulle pagine ufficiali. Tutti i prezzi sono in dollari; nessuna delle tre pagine indica se includono l'IVA.
+Prezzi, limiti e funzioni letti il 23 novembre 2026 e ricontrollati il 1° dicembre 2026 sulle pagine ufficiali (prezzi rilevati il 1° dicembre 2026; la pagina prezzi di Submagic non era apribile in questo controllo: le sue cifre restano quelle del 23 novembre 2026). Tutti i prezzi sono in dollari; nessuna delle tre pagine indica se includono l'IVA.
 
-- Submagic → https://www.submagic.co/pricing (vista con pagamento annuale; le cifre barrate di 19, 39 e 69 $ sono quelle che leggiamo come canone mensile, non etichettate in pagina; il listino in euro visto a ottobre non è più mostrato; durata e limiti della prova gratuita non pubblicati)
-- Descript → https://www.descript.com/pricing (la pagina mostra due prezzi per piano senza etichettare quale è l'annuale: lo deduciamo dai link di acquisto, che impostano il pagamento annuale)
-- InVideo → https://invideo.io/pricing (prezzi con pagamento annuale in promozione "limited offer" al momento della lettura; il rinvio del Plus a 720 $/anno e del Max a 3.000 $/anno è scritto in pagina; i canoni mensili di 20 e 60 $ sono ricavati dal risparmio dichiarato)
+- Submagic → https://www.submagic.co/pricing (vista il 23 novembre 2026 con pagamento annuale; le cifre barrate di 19, 39 e 69 $ sono quelle che leggiamo come canone mensile, non etichettate in pagina; il listino in euro visto a ottobre non è più mostrato; durata e limiti della prova gratuita non pubblicati. Il 1° dicembre 2026 la pagina non era apribile: secondo il centro assistenza del produttore, letto il 1° dicembre 2026 e aggiornato il 15 novembre 2026, le cifre sono le stesse, con 19, 39 e 69 $ etichettati come canoni mensili, e la prova consiste in 15 crediti una tantum con export con filigrana)
+- Descript → https://www.descript.com/pricing (la pagina mostra due prezzi per piano senza etichettare quale è l'annuale: lo deduciamo dai link di acquisto, che impostano il pagamento annuale; il 1° dicembre 2026 esponeva una promozione di crediti AI bonus "solo oggi" sugli annuali Creator e Business, che non tocca i canoni)
+- InVideo → https://invideo.io/pricing (prezzi con pagamento annuale; al 1° dicembre 2026 la pagina mostra sconti del 50% sullo Starter e del 60% su Plus e Max rispetto ai listini barrati di 20, 60 e 150 $, senza scadenza e senza indicare il prezzo di rinnovo; il 23 novembre la stessa pagina indicava una promozione "limited offer" con il Plus a 30 $/mese il primo anno e poi 720 $/anno e il Max a 1.500 $ per due anni e poi 3.000 $/anno, diciture oggi scomparse)
 
 Come scegliamo e verifichiamo gli strumenti lo spieghiamo nella pagina [Trasparenza](/trasparenza/).

@@ -95,9 +95,9 @@ Per un forfettario con poche fatture Qonto può bastare: emetti la fattura dal c
 
 ## Fonti e prezzi verificati
 
-Prezzi rilevati il 16 novembre 2026 sulle pagine ufficiali, IVA esclusa dove indicato dal produttore. La pagina di Revolut Business non specifica il trattamento dell'IVA. Le pagine prezzi di Finom (listino, confronto piani e PDF tariffario) non erano raggiungibili dai nostri sistemi: le cifre citate per Finom sono quelle lette il 18 ottobre 2026 e vanno ricontrollate sul sito.
+Prezzi rilevati il 1° dicembre 2026 sulle pagine ufficiali (prima rilevazione: 16 novembre 2026), IVA esclusa dove indicato dal produttore. In questo controllo Qonto e Wise Business sono confermati (la pagina di Wise per i freelance non era apribile; le tariffe sono state lette sulla pagina prezzi). La pagina dei piani di Revolut Business non era apribile dai nostri sistemi: le cifre citate per Revolut restano quelle del 16 novembre, e la pagina non specifica il trattamento dell'IVA. La pagina prezzi italiana di Finom era di nuovo non raggiungibile; la versione per l'Italia in inglese (https://finom.co/en-it/pricing/) si apre ma non espone i canoni, elenca piani chiamati Basic, Smart e Pro e non mostra un piano "Solo": le cifre citate per Finom restano quelle lette il 18 ottobre 2026 e vanno ricontrollate sul sito.
 
 - Qonto → https://qonto.com/it/pricing
 - Wise Business → https://wise.com/it/pricing/business e https://wise.com/it/business/solutions/freelancers
-- Revolut Business → https://www.revolut.com/it-IT/business/business-account-plans/
-- Finom → https://finom.co/it-it/pricing/ (non raggiungibile il 16 novembre 2026)
+- Revolut Business → https://www.revolut.com/it-IT/business/business-account-plans/ (non apribile il 1° dicembre 2026)
+- Finom → https://finom.co/it-it/pricing/ (non raggiungibile il 16 novembre e il 1° dicembre 2026)

@@ -3,12 +3,13 @@ title: "POS per piccole attività: SumUp, Nexi, myPOS e Satispay a confronto"
 slug: pos-piccole-attivita-sumup-nexi-mypos-satispay
 category: fatturare-e-incassare
 date: 2026-11-27
+updated: 2026-12-01
 description: "SumUp, Nexi, myPOS e Satispay a confronto per chi incassa di persona: prezzi dei lettori e commissioni verificati il 27 novembre 2026, con una scelta netta."
 pillar: false
 ---
 Il POS è lo strumento che si compra male più spesso: si guarda il prezzo del lettore, che vale una cena, e si ignora la commissione, che su un anno di incassi vale uno stipendio. Qui confrontiamo i quattro modi più comuni di farsi pagare di persona senza passare dalla banca, SumUp, Nexi, myPOS e Satispay, con i prezzi letti sulle pagine ufficiali il 27 novembre 2026, e chiudiamo con una scelta per ogni tipo di lettore. Il quadro completo di software, conto e incassi è nella [guida della sezione](/fatturare-e-incassare/fatturare-incassare-guida/).
 
-Fine novembre è periodo di promozioni: tre produttori su quattro mostrano prezzi barrati con scadenza tra il 30 novembre e il 4 dicembre, e dove c'è riportiamo sia la promozione sia il listino. Su obblighi e crediti d'imposta legati al POS, invece, chiedi al commercialista.
+Fine novembre è periodo di promozioni: al 1° dicembre 2026 SumUp è tornata al listino, mentre Nexi e myPOS mostrano ancora prezzi barrati (con scadenza dichiarata, rispettivamente, 30 novembre e 4 dicembre), e dove c'è riportiamo sia la promozione sia il listino. Su obblighi e crediti d'imposta legati al POS, invece, chiedi al commercialista.
 
 ## Di cosa hai bisogno davvero
 
@@ -19,16 +20,16 @@ Fine novembre è periodo di promozioni: tre produttori su quattro mostrano prezz
 
 ## Il confronto in una tabella
 
-| Strumento | Prezzo rilevato (27 novembre 2026) | Commissione | Attenzione a |
+| Strumento | Prezzo rilevato (1° dicembre 2026) | Commissione | Attenzione a |
 | --- | --- | --- | --- |
-| SumUp | Tap to Pay 0 €; Solo Lite 17 € + IVA (listino 34 €); Solo 49 € + IVA (listino 79 €); nessun canone | 1,95 % su tutte le carte; con Pagamenti Plus (19 €/mese) 0,95 % sulle carte personali SEE | Prezzi dei lettori in promozione Black Friday; online e link 2,50 % |
-| Nexi | SoftPOS 15 € IVA inclusa (listino 19 €); Mobile POS 29 € + IVA; SmartPOS Mini 129 € IVA inclusa (listino 169 €); canone zero | 1,89 % unica su BANCOMAT, Visa e Mastercard (+0,50 % extra SEE) | Promozioni fino al 30 novembre; accredito in un giorno lavorativo |
+| SumUp | Tap to Pay 0 €; Solo Lite 34 € + IVA (41,48 € IVA inclusa); Solo 79 € + IVA; Terminal 169 € + IVA; nessun canone | 1,95 % su tutte le carte; con Pagamenti Plus (19 €/mese) 0,95 % sulle carte personali SEE | Promozione Black Friday sui lettori finita il 1° dicembre; online e link 2,50 % |
+| Nexi | SoftPOS 15 € IVA inclusa (listino 19 €); Mobile POS 29 € + IVA; SmartPOS Mini 129 € IVA inclusa (listino 169 €); canone zero | 1,89 % unica su BANCOMAT, Visa e Mastercard (+0,50 % extra SEE) | Promozioni ancora esposte il 1° dicembre con la dicitura "fino al 30 novembre"; accredito in un giorno lavorativo |
 | myPOS | Go 2 28,90 € + IVA (listino 39 €); nessun canone sotto 10.000 €/mese | "Da 1,20 %" per transazione più una commissione fissa non quantificata | Tabella commissioni non raggiungibile oggi: chiedi il dettaglio prima di firmare |
 | Satispay Business | Iscrizione, deposito e cancellazione gratis; nessun lettore | 0 € sotto i 10 €; 0,95 % da 10 € in su | Non accetta carte: paga solo chi ha l'app Satispay |
 
 ## SumUp: il più semplice da mettere in piedi, il più caro oltre una certa soglia
 
-La pagina tariffe di [SumUp](https://www.sumup.com/it-it/tariffe/) ha un solo piano a consumo: zero canone e 1,95 per cento su ogni transazione, "valido su tutte le carte e circuiti internazionali", quindi senza sorprese su carte aziendali o estere. I lettori il 27 novembre erano tutti in promozione: Solo Lite a 17 euro + IVA invece di 34 (20,74 IVA inclusa), Solo a 49 invece di 79, Terminal con stampante a 99 invece di 169; Tap to Pay sul telefono costa zero. Gli incassi arrivano sul Conto Aziendale SumUp, gratuito, entro le 7 del mattino del giorno dopo, weekend compresi.
+La pagina tariffe di [SumUp](https://www.sumup.com/it-it/tariffe/) ha un solo piano a consumo: zero canone e 1,95 per cento su ogni transazione, "valido su tutte le carte e circuiti internazionali", quindi senza sorprese su carte aziendali o estere. I lettori il 27 novembre erano tutti in promozione Black Friday; il 1° dicembre 2026 sono tornati al listino, senza prezzo barrato: Solo Lite a 34 euro + IVA (41,48 IVA inclusa), Solo a 79 euro + IVA, Terminal con stampante a 169 euro + IVA; Tap to Pay sul telefono costa zero. Gli incassi arrivano sul Conto Aziendale SumUp, gratuito, entro le 7 del mattino del giorno dopo, weekend compresi.
 
 Sopra i 2.000-2.250 euro al mese di incassi (le pagine usano entrambe le soglie) SumUp propone Pagamenti Plus: 19 euro al mese, o 189 all'anno, e la commissione scende allo 0,95 per cento, ma solo sui pagamenti in presenza con carte personali emesse nel SEE. Carte aziendali, premium, American Express ed extra SEE restano all'1,95; i pagamenti online al 2,50. La pagina del Solo Lite scrive "a partire da 16 euro al mese", ma il prezzo scritto per esteso è 19.
 
@@ -40,13 +41,13 @@ Nexi ha quattro prodotti per chi è piccolo, tutti a canone zero e con la stessa
 
 Chi deve stampare scontrini trova lo [SmartPOS Mini con stampante](https://www.nexi.it/it/pos/smartpos-mini-stampante), che cambia logica: 22,50 euro al mese + IVA, installazione da 79 euro azzerata fino al 30 novembre, e commissioni dallo 0,99 per cento su BANCOMAT e carte personali Visa e Mastercard, con il 2,49 sulle carte aziendali. Su tutti i prodotti c'è una riduzione dello 0,05 per cento sugli importi fino a 30 euro: è poco, e il "zero commissioni sotto i 10 euro" di qualche anno fa sulle pagine attuali non compare.
 
-I contro: le promozioni scadono tra tre giorni, poi i lettori potrebbero tornare a listino; e il canone della versione con stampante su un anno vale 270 euro + IVA, da confrontare con il risparmio di commissione.
+I contro: le promozioni erano dichiarate valide fino al 30 novembre e il 1° dicembre risultavano ancora esposte con quella data, quindi prima di ordinare controlla il prezzo al checkout perché i lettori potrebbero tornare a listino; e il canone della versione con stampante su un anno vale 270 euro + IVA, da confrontare con il risparmio di commissione.
 
 ## myPOS: accredito istantaneo e commissione bassa, ma oggi il listino completo non si legge
 
-[myPOS](https://www.mypos.com/it-it/acquisto-pos-mobile/mypos-go-2) è l'unico dei tre con accredito immediato: il pagamento finisce in pochi secondi sul conto aziendale myPOS, gratuito, con IBAN e carta Mastercard inclusi. Il lettore Go 2 il 27 novembre costava 28,90 euro + IVA, con uno sconto dichiarato del 25 per cento rispetto ai 39 euro di listino, valido fino al 4 dicembre 2026. Sotto i 10.000 euro di incassi mensili non c'è canone e la commissione è "da 1,20 per cento per ogni transazione" più "una piccola commissione fissa"; l'esempio sulla pagina dice che su 100 euro ne ricevi 98,80. L'app myPOS Glass per usare il telefono come POS su Android è gratuita.
+[myPOS](https://www.mypos.com/it-it/acquisto-pos-mobile/mypos-go-2) è l'unico dei tre con accredito immediato: il pagamento finisce in pochi secondi sul conto aziendale myPOS, gratuito, con IBAN e carta Mastercard inclusi. Il lettore Go 2 il 1° dicembre 2026 costava ancora 28,90 euro + IVA, con uno sconto dichiarato del 25 per cento rispetto ai 39 euro di listino, valido fino al 4 dicembre 2026. Sotto i 10.000 euro di incassi mensili non c'è canone e la commissione è "da 1,20 per cento per ogni transazione" più "una piccola commissione fissa"; l'esempio sulla pagina dice che su 100 euro ne ricevi 98,80. L'app myPOS Glass per usare il telefono come POS su Android è gratuita.
 
-Il limite di oggi: la tabella completa delle commissioni, quella che distingue carte personali, aziendali ed extra UE e dice quanto vale la parte fissa, il 27 novembre non si apriva dai nostri sistemi, e nemmeno le schede dei lettori Flex e Sigma. L'1,20 per cento è il gradino di partenza, non quello che pagherai su ogni carta: prima di ordinare, apri tu la pagina delle tariffe e guarda la riga delle carte aziendali.
+Il limite di oggi: la tabella completa delle commissioni, quella che distingue carte personali, aziendali ed extra UE e dice quanto vale la parte fissa, né il 27 novembre né il 1° dicembre si apriva dai nostri sistemi, e nemmeno le schede dei lettori Flex e Sigma. L'1,20 per cento è il gradino di partenza, non quello che pagherai su ogni carta: prima di ordinare, apri tu la pagina delle tariffe e guarda la riga delle carte aziendali.
 
 L'altro contro: i soldi arrivano su un conto myPOS, non sul tuo conto corrente. Se hai già un conto business, come quelli del [confronto tra Qonto, Wise, Revolut e Finom](/fatturare-e-incassare/conto-business-partita-iva-qonto-wise-revolut-finom/), è un conto in più da riconciliare.
 
@@ -62,7 +63,7 @@ Regola pratica: prendi gli incassi con carta di un mese tipico e moltiplicali pe
 
 ## Cosa sceglierei al tuo posto
 
-**Forfettario che riceve clienti in studio, pochi incassi con carta al mese.** SumUp Tap to Pay sul telefono, a zero euro, con l'1,95 per cento solo quando qualcuno paga; se preferisci un oggetto sul tavolo, Solo Lite finché resta a 17 euro. Gli incassi li giri sul tuo conto quando vuoi.
+**Forfettario che riceve clienti in studio, pochi incassi con carta al mese.** SumUp Tap to Pay sul telefono, a zero euro, con l'1,95 per cento solo quando qualcuno paga; se preferisci un oggetto sul tavolo, Solo Lite a 34 euro + IVA. Gli incassi li giri sul tuo conto quando vuoi.
 
 **Artigiano o consulente che va dal cliente, incassi tra 1.000 e 2.000 euro al mese con carta.** Nexi Mobile POS a 29 euro: commissione 1,89 per cento, accredito in un giorno lavorativo sul conto che hai già, nessun conto in più. Se hai solo Android e vuoi spendere zero in hardware, SoftPOS a 15 euro finché dura la promozione.
 
@@ -74,7 +75,7 @@ Qualunque cosa scegli, fai un pagamento di prova da 1 euro con la tua carta, gua
 
 ## Errori da evitare
 
-- **Scegliere sul prezzo del lettore.** Tra 17 e 29 euro ballano 12 euro una volta sola; tra 1,20 e 1,95 per cento ballano 90 euro all'anno ogni 1.000 euro al mese incassati.
+- **Scegliere sul prezzo del lettore.** Tra 29 e 34 euro ballano 5 euro una volta sola; tra 1,20 e 1,95 per cento ballano 90 euro all'anno ogni 1.000 euro al mese incassati.
 - **Comprare il canone prima di avere i volumi.** Pagamenti Plus e lo SmartPOS con stampante hanno senso sopra i 2.000-2.500 euro al mese di carte personali. Sotto, il "senza canone" vince sempre; e SumUp lo dice anche sulla propria pagina.
 - **Fidarsi del "da".** "Da 1,20 per cento" e "da 0,99 per cento" sono il gradino più basso. Carte aziendali, premium e straniere costano di più su tutti: se i tuoi clienti pagano con la carta dell'azienda, leggi quella riga.
 - **Dimenticare i soldi sul conto del POS.** SumUp e myPOS accreditano su un loro conto: se non lo svuoti, a fine mese la liquidità per gli F24 non è dove serve.
@@ -91,9 +92,9 @@ Per incassare sì: SumUp Tap to Pay, Nexi SoftPOS e myPOS Glass accettano le ste
 
 ## Fonti e prezzi verificati
 
-Prezzi rilevati il 27 novembre 2026 sulle pagine ufficiali, IVA esclusa dove indicato dal produttore. SumUp, Nexi e myPOS mostravano prezzi promozionali con scadenza tra il 30 novembre e il 4 dicembre 2026: i prezzi di listino sono quelli barrati nelle pagine. La pagina delle tariffe complete di myPOS e le schede dei lettori Flex e Sigma non erano raggiungibili dai nostri sistemi: per myPOS abbiamo riportato solo il prezzo del Go 2 e la commissione di partenza dichiarata sulla pagina del prodotto. La pagina di Satispay non indica i tempi di accredito né le commissioni per e-commerce e attività in movimento.
+Prezzi rilevati il 1° dicembre 2026 sulle pagine ufficiali (prima rilevazione: 27 novembre 2026), IVA esclusa dove indicato dal produttore. SumUp: la promozione Black Friday sui lettori è finita; le pagine dei lettori mostrano il listino (Solo Lite 34 € + IVA, Solo 79 € + IVA, Terminal 169 € + IVA) senza prezzo barrato. Nexi: cifre invariate, ma il 1° dicembre le promozioni (SoftPOS 15 €, SmartPOS Mini 129 €, installazione della versione con stampante azzerata) risultavano ancora esposte con la dicitura "fino al 30/11/2026"; le pagine Mobile POS e SoftPOS non erano apribili dai nostri sistemi e le loro cifre sono confermate sulla pagina ufficiale "vetrina e promo". myPOS: il Go 2 a 28,90 € (listino 39 €, promozione fino al 4 dicembre) è confermato sulla pagina ufficiale dei POS portatili; la pagina del Go 2, la tabella delle tariffe complete e le schede dei lettori Flex e Sigma non erano raggiungibili dai nostri sistemi né il 27 novembre né il 1° dicembre, e la soglia dei 10.000 €/mese senza canone non era visibile nelle pagine lette: resta quella del 27 novembre, non riconfermata. Per myPOS abbiamo riportato solo il prezzo del Go 2 e la commissione di partenza dichiarata. La pagina di Satispay non indica i tempi di accredito né le commissioni per e-commerce e attività in movimento.
 
 - SumUp → https://www.sumup.com/it-it/tariffe/ e https://www.sumup.com/it-it/panoramica-lettori/ e https://www.sumup.com/it-it/pagamenti-via-link/
-- Nexi → https://www.nexi.it/it/pos/mobile-pos e https://www.nexi.it/it/pos/softpos e https://www.nexi.it/it/pos/smartpos-mini e https://www.nexi.it/it/pos/smartpos-mini-stampante
-- myPOS → https://www.mypos.com/it-it/acquisto-pos-mobile/mypos-go-2 (tabella commissioni https://www.mypos.com/it-it/pricing-and-fees/fees non raggiungibile il 27 novembre 2026)
+- Nexi → https://www.nexi.it/it/pos/mobile-pos e https://www.nexi.it/it/pos/softpos (non apribili il 1° dicembre 2026; cifre confermate su https://www.nexi.it/it/pos/vetrina-e-promo) e https://www.nexi.it/it/pos/smartpos-mini e https://www.nexi.it/it/pos/smartpos-mini-stampante
+- myPOS → https://www.mypos.com/it-it/acquisto-pos-mobile/mypos-go-2 (non apribile il 1° dicembre 2026; prezzo del Go 2 confermato su https://www.mypos.com/it-it/acquisto-pos-mobile/pos-portatile; tabella commissioni https://www.mypos.com/it-it/pricing-and-fees/fees non raggiungibile né il 27 novembre né il 1° dicembre 2026)
 - Satispay Business → https://www.satispay.com/it-it/business

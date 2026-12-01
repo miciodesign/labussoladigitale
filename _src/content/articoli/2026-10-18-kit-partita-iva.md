@@ -3,11 +3,11 @@ title: Kit per chi apre partita IVA: gli strumenti da avere il primo mese
 slug: kit-partita-iva
 category: fatturare-e-incassare
 date: 2026-10-18
-updated: 2026-11-07
+updated: 2026-12-01
 description: Cosa serve davvero a chi apre partita IVA in Italia, in ordine di priorità: fatturazione elettronica, conto, POS, preventivi e firma. Prezzi verificati e scelte nette.
 pillar: true
 ---
-Hai appena aperto la partita IVA, o stai per farlo, e ti trovi davanti a una lista infinita di cose "indispensabili". In realtà le cose che servono davvero il primo mese sono cinque, e le puoi mettere in piedi in un pomeriggio. Questa pagina le elenca in ordine di priorità, con uno o due strumenti consigliati per voce e il prezzo rilevato sulle pagine ufficiali il 18 ottobre 2026. Per le guide di approfondimento su ciascun tema vai alla sezione [Fatturare e incassare](/fatturare-e-incassare/).
+Hai appena aperto la partita IVA, o stai per farlo, e ti trovi davanti a una lista infinita di cose "indispensabili". In realtà le cose che servono davvero il primo mese sono cinque, e le puoi mettere in piedi in un pomeriggio. Questa pagina le elenca in ordine di priorità, con uno o due strumenti consigliati per voce e il prezzo rilevato sulle pagine ufficiali il 1° dicembre 2026. Per le guide di approfondimento su ciascun tema vai alla sezione [Fatturare e incassare](/fatturare-e-incassare/).
 
 Una premessa che vale per tutto l'articolo: qui si parla di strumenti, non di fisco. Il regime da scegliere, il codice ATECO, l'INPS, le scadenze: per quello parla con un commercialista prima di aprire. PEC e SPID ti servono per dialogare con l'Agenzia delle Entrate e li attivi in un giorno; non li trattiamo qui.
 
@@ -25,7 +25,7 @@ I criteri per scegliere sono pochi: il costo annuo reale (non il prezzo promozio
 
 ## Il confronto in una tabella
 
-| Strumento | Prezzo rilevato (18 ottobre 2026) | Per chi | Attenzione a |
+| Strumento | Prezzo rilevato (1° dicembre 2026) | Per chi | Attenzione a |
 | --- | --- | --- | --- |
 | **Fatture in Cloud** (fatturazione) | Forfettari 4 €/mese il primo anno (48 € + IVA), poi 8 €/mese; Standard 12 €/mese (144 € + IVA/anno) | Forfettari e professionisti che vogliono un'app completa | Il prezzo raddoppia dal secondo anno sul piano Forfettari |
 | **Aruba Fatturazione Elettronica** | 1 € + IVA per i primi 3 mesi, poi 29,90 € + IVA/anno | Chi vuole spendere il minimo e fa poche fatture | Moduli extra (incassi, documenti) a pagamento |
@@ -35,14 +35,14 @@ I criteri per scegliere sono pochi: il costo annuo reale (non il prezzo promozio
 | **Revolut Business** | Basic 10 €/mese; Grow 35 €/mese | Chi vuole carte, cambio valuta e pagamenti online in un'app | La pagina non specifica se i prezzi includono l'IVA |
 | **SumUp** (incassi) | Solo Lite 34 € + IVA, Solo 79 € + IVA; 1,95% a transazione; link di pagamento 2,50%, senza canone | Chi incassa di persona o vuole un link da mandare su WhatsApp | Il 2,50% sui link pesa su importi alti |
 | **Stripe** | 1,5% + 0,25 € carte SEE; 3,15% + 0,25 € carte internazionali; nessun canone | Chi vende online o manda link a clienti anche esteri | Serve un minimo di dimestichezza con la dashboard |
-| **[Tally](https://tally.so/)** (moduli) | Gratis; Pro 24 USD/mese (in dollari) | Modulo di richiesta preventivo, questionari ai clienti | Branding Tally visibile sul piano gratuito |
+| **[Tally](https://tally.so/)** (moduli) | Gratis; Pro 29 USD/mese (in dollari) | Modulo di richiesta preventivo, questionari ai clienti | Branding Tally visibile sul piano gratuito |
 | **Youtrust (ex Yousign)** (firma) | Free con 2 richieste di firma al mese; One 9 €/mese + IVA | Far firmare preventivi e contratti | Il piano Free basta solo a chi firma poco |
 
 ## Gli strumenti uno per uno
 
 ### Fatturazione elettronica: Fatture in Cloud, Aruba, Fattura24
 
-**Fatture in Cloud** è il software che consiglierei alla maggior parte di chi parte. Il piano Forfettari costa 4 € al mese il primo anno (48 € + IVA), poi sale a 8 € al mese (96 € + IVA l'anno); il piano Standard, per chi è in regime ordinario e deve gestire l'IVA in fattura, costa 12 € al mese (144 € + IVA l'anno). Hai 30 giorni di prova senza carta. Il vero vantaggio è l'ecosistema: preventivi, note di credito, incassi, app mobile, e l'accesso per il commercialista. Lo svantaggio è che il prezzo del primo anno è un'esca: calcola sempre il costo a regime.
+**Fatture in Cloud** è il software che consiglierei alla maggior parte di chi parte. Il piano Forfettari costa 4 € al mese il primo anno (48 € + IVA), poi sale a 8 € al mese (96 € + IVA l'anno); il piano Standard, per chi è in regime ordinario e deve gestire l'IVA in fattura, costa 12 € al mese (144 € + IVA l'anno). Hai 31 giorni di prova senza carta. Il vero vantaggio è l'ecosistema: preventivi, note di credito, incassi, app mobile, e l'accesso per il commercialista. Lo svantaggio è che il prezzo del primo anno è un'esca: calcola sempre il costo a regime.
 
 **Aruba Fatturazione Elettronica** è la scelta minimalista: 1 € + IVA per i primi tre mesi, poi 29,90 € + IVA l'anno. Fa l'essenziale (invio, ricezione, conservazione a norma) e lo fa bene. Se fai dieci fatture l'anno a clienti fissi, è difficile spendere meglio. Se invece vuoi preventivi, solleciti e incassi integrati, i moduli aggiuntivi sono a pagamento e il risparmio si assottiglia.
 
@@ -66,7 +66,7 @@ Vale per tutti e tre: se sei forfettario, scegli il piano che non gestisce l'IVA
 
 ### Preventivi e firma: Tally, Typeform, Youtrust
 
-**Tally** è il modulo online che ti serve per raccogliere richieste di preventivo: moduli e risposte illimitati sul piano gratuito, con logica condizionale, calcoli e integrazione con Google Sheets. Il piano Pro, 24 USD al mese (prezzo in dollari), toglie il logo Tally e aggiunge dominio personalizzato. Per chi parte, il piano gratuito basta e avanza. **Typeform** fa la stessa cosa con un'esperienza più curata, ma il piano Basic parte da 28 USD al mese con pagamento annuale (39 USD mensile) e include solo 100 risposte al mese; ha senso solo se il modulo è parte dell'immagine che vendi.
+**Tally** è il modulo online che ti serve per raccogliere richieste di preventivo: moduli e risposte illimitati sul piano gratuito, con logica condizionale, calcoli e integrazione con Google Sheets. Il piano Pro, 29 USD al mese o 290 USD l'anno (prezzo in dollari), toglie il logo Tally e aggiunge dominio personalizzato. Per chi parte, il piano gratuito basta e avanza. **Typeform** fa la stessa cosa con un'esperienza più curata, ma il piano Basic parte da 28 USD al mese con pagamento annuale (39 USD mensile) e include solo 100 risposte al mese; ha senso solo se il modulo è parte dell'immagine che vendi.
 
 Per la firma, **Youtrust** (il sito di Yousign oggi rimanda qui) ha un piano Free con 2 richieste di firma al mese e autofirma illimitata, e un piano One a 9 € + IVA al mese con 10 richieste. Fai firmare il preventivo accettato o il contratto senza stampare, e tieni traccia di chi ha firmato quando. Se firmi meno di due documenti al mese, non spendere nulla.
 
@@ -121,7 +121,7 @@ Sì. Le fatture già inviate restano nel Sistema di Interscambio e i principali 
 
 ## Fonti e prezzi verificati
 
-Tutti i prezzi sono stati rilevati il 1° novembre 2026 sulle pagine ufficiali (prima rilevazione: 18 ottobre 2026). In questo controllo la pagina dei piani di Revolut Business non era apribile e la pagina tariffe completa di Wise non era leggibile: per questi due le cifre restano quelle del 18 ottobre.
+Tutti i prezzi sono stati rilevati il 1° dicembre 2026 sulle pagine ufficiali (prima rilevazione: 18 ottobre 2026). In questo controllo la pagina dei piani di Revolut Business non era apribile, come già il 1° novembre: per Revolut le cifre restano quelle del 18 ottobre. La pagina tariffe di Wise, non leggibile il 1° novembre, questa volta si è aperta e conferma le cifre. La pagina prezzi di Tally non era apribile: il nuovo prezzo del piano Pro (29 USD al mese, 290 USD l'anno) è stato letto sulle pagine di aiuto ufficiali di Tally. La pagina prezzi italiana di Youtrust non era apribile: le cifre sono confermate sulla pagina prezzi ufficiale in inglese, che le espone in euro. Le commissioni di Stripe sono state lette sul listino Italia in inglese (https://stripe.com/en-it/pricing), identico a quello italiano.
 
 - Fatture in Cloud → https://www.fattureincloud.it/costo/
 - Aruba Fatturazione Elettronica → https://www.pec.it/fatturazione-elettronica.aspx
@@ -132,6 +132,6 @@ Tutti i prezzi sono stati rilevati il 1° novembre 2026 sulle pagine ufficiali (
 - SumUp (lettori e commissioni) → https://www.sumup.com/it-it/panoramica-lettori/
 - SumUp (pagamenti via link) → https://www.sumup.com/it-it/pagamenti-via-link/
 - Stripe → https://stripe.com/it/pricing
-- Tally → https://tally.so/pricing
+- Tally → https://tally.so/pricing (il 1° dicembre non apribile; prezzi letti su https://tally.so/help/plans-and-pricing e https://tally.so/help/tally-pro)
 - Typeform → https://www.typeform.com/pricing/
-- Youtrust (Yousign) → https://youtrust.com/it-it/prezzi-app
+- Youtrust (Yousign) → https://youtrust.com/it-it/prezzi-app (il 1° dicembre non apribile; cifre confermate su https://youtrust.com/pricing-application)

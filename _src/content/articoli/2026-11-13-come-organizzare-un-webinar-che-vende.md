@@ -6,7 +6,7 @@ date: 2026-11-13
 description: Un webinar che vende si prepara in sei passi: argomento, strumento (Zoom, Livestorm, WebinarJam con prezzi verificati), iscrizioni, scaletta, offerta e replay.
 pillar: false
 ---
-Un webinar gratuito è il modo più veloce per vendere un corso o una consulenza senza avere ancora un pubblico grande: un'ora dal vivo, trenta persone collegate, un'offerta chiara alla fine. Il problema è che la maggior parte dei webinar non vende nulla, e quasi mai per colpa dello strumento. Qui trovi i sei passi nell'ordine giusto, i prezzi delle piattaforme letti sulle pagine ufficiali il 13 novembre 2026 e un conto realistico su quante iscrizioni servono per dieci vendite. Se devi ancora decidere cosa vendere, parti dalla [guida della sezione](/insegnare-quello-che-sai/vendere-corso-online-guida/): il webinar funziona meglio quando spinge un corso registrato o una community.
+Un webinar gratuito è il modo più veloce per vendere un corso o una consulenza senza avere ancora un pubblico grande: un'ora dal vivo, trenta persone collegate, un'offerta chiara alla fine. Il problema è che la maggior parte dei webinar non vende nulla, e quasi mai per colpa dello strumento. Qui trovi i sei passi nell'ordine giusto, i prezzi delle piattaforme letti sulle pagine ufficiali il 13 novembre 2026 e ricontrollati il 1° dicembre 2026, e un conto realistico su quante iscrizioni servono per dieci vendite. Se devi ancora decidere cosa vendere, parti dalla [guida della sezione](/insegnare-quello-che-sai/vendere-corso-online-guida/): il webinar funziona meglio quando spinge un corso registrato o una community.
 
 ## Passo 1. Decidi cosa vendi prima di decidere di cosa parli
 
@@ -16,13 +16,13 @@ Il titolo è una promessa concreta. "Come fare marketing" non iscrive nessuno; "
 
 ## Passo 2. Scegli lo strumento in base ai numeri
 
-Quattro opzioni coprono tutti i casi di chi parte. Prezzi rilevati il 13 novembre 2026; Zoom e WebinarJam li pubblicano in dollari, Livestorm in euro.
+Quattro opzioni coprono tutti i casi di chi parte. Prezzi rilevati il 1° dicembre 2026 (prima rilevazione: 13 novembre 2026); Zoom e WebinarJam li pubblicano in dollari, Livestorm in euro.
 
 | Strumento | Prezzo rilevato | Partecipanti e durata | Per chi |
 | --- | --- | --- | --- |
 | **Zoom Workplace Pro** | 14,16 $/utente al mese con fatturazione annuale, 16,99 $ mensile; piano Basic gratuito | 100 partecipanti; 30 ore per riunione (40 minuti sul Basic) | Chi fa i primi webinar con poche decine di iscritti |
 | **Zoom Webinars** | 66,67 $/mese con fatturazione annuale, 89 $ mensile | Fino a 500 partecipanti; iscrizione, domande scritte, pubblico senza video | Chi ha già un pubblico e vuole il formato webinar vero |
-| **Livestorm Pro** | 2,50 € per partecipante, in pacchetti annuali di crediti (400 crediti = 1.000 €); piano gratuito con limiti non pubblicati | Fino a 3.000 partecipanti dal vivo; 4 ore a sessione | Chi fa webinar ogni mese e vuole iscrizioni, promemoria e statistiche già pronti |
+| **Livestorm Pro** | 2,50 € per partecipante, in pacchetti annuali di crediti (400 crediti = 1.000 €, per calcolo: la pagina mostra solo il prezzo unitario); piano gratuito con limiti non pubblicati | Fino a 3.000 partecipanti dal vivo; 4 ore a sessione | Chi fa webinar ogni mese e vuole iscrizioni, promemoria e statistiche già pronti |
 | **WebinarJam** | Starter 39 $/mese annuale o 49 $ mensile; Basic 79 $/mese annuale o 99 $ mensile; prova 14 giorni a 1 $ | Starter: 100 partecipanti, 1 ora, 1 relatore; Basic: 500 partecipanti, 2 ore, webinar automatici inclusi | Chi usa il webinar come motore di vendita principale, con repliche automatiche |
 
 **Zoom Pro** basta per quasi tutte le prime volte: 100 persone, nessun limite pratico di durata, registrazione inclusa. Il piano gratuito si ferma a 40 minuti, troppo poco per un webinar di vendita. Quello che manca è la macchina delle iscrizioni, che costruisci con gli strumenti del passo 3. **Zoom Webinars** è il salto per quando gli iscritti superano il centinaio e vuoi solo spettatori, con domande scritte e nessuna webcam accesa per sbaglio. **Livestorm** include modulo di iscrizione, email di promemoria, replay e statistiche su chi resta fino alla fine; si paga per partecipante unico, quindi conviene solo se i webinar li riempi davvero e spesso. **WebinarJam** è lo strumento classico dell'offerta a tempo: contatore, pulsante di acquisto che appare al minuto giusto, repliche automatiche (EverWebinar) dal piano Basic. Lo scegli quando il webinar è il tuo canale principale e lo ripeti ogni settimana.
@@ -31,7 +31,7 @@ Quattro opzioni coprono tutti i casi di chi parte. Prezzi rilevati il 13 novembr
 
 Senza promemoria si presenta un terzo degli iscritti; con tre email ben fatte si arriva alla metà. Ti servono una pagina con modulo, una sequenza automatica di email e il link al webinar.
 
-**MailerLite** sul piano Free copre tutto: 250 contatti, 2.500 email al mese, una landing page e tre automazioni attive (limiti letti sulla pagina prezzi il 13 novembre 2026; il piano Comfort parte da 12 $ al mese). Il confronto con Brevo e GetResponse è nell'[articolo sull'email marketing](/vendere-e-farsi-trovare/email-marketing-mailerlite-brevo-getresponse/). Se preferisci tenere pagina, email e vendita del corso in un unico posto, systeme.io ha un piano gratuito che include tutto questo: i prezzi sono nel [confronto tra Thinkific, Teachable e systeme.io](/insegnare-quello-che-sai/thinkific-teachable-systeme-io-primo-corso/), perché oggi la sua pagina prezzi non era raggiungibile dai nostri sistemi.
+**MailerLite** sul piano Free copre tutto: 250 contatti, 2.500 email al mese, una landing page e tre automazioni attive (limiti letti sulla pagina prezzi il 1° dicembre 2026; il piano Comfort parte da 12 $ al mese). Il confronto con Brevo e GetResponse è nell'[articolo sull'email marketing](/vendere-e-farsi-trovare/email-marketing-mailerlite-brevo-getresponse/). Se preferisci tenere pagina, email e vendita del corso in un unico posto, systeme.io ha un piano gratuito che include tutto questo (Free e Startup a 17 $ al mese confermati sulla pagina prezzi il 1° dicembre 2026): i prezzi completi sono nel [confronto tra Thinkific, Teachable e systeme.io](/insegnare-quello-che-sai/thinkific-teachable-systeme-io-primo-corso/).
 
 La sequenza minima: conferma immediata con il link e l'invito a salvare la data; promemoria il giorno prima; un'ora prima; "stiamo iniziando" al minuto zero. Nel modulo chiedi nome, email e una domanda facoltativa ("qual è il tuo ostacolo principale?"): le risposte ti scrivono i primi dieci minuti del webinar. Per un modulo più curato, [Tally, Typeform e Jotform sono a confronto qui](/organizzare-il-lavoro/moduli-online-tally-typeform-jotform/).
 
@@ -47,7 +47,7 @@ Prova la scaletta ad alta voce con il timer e registrala: se un passaggio dura i
 
 ## Passo 5. L'offerta e il pagamento in un clic
 
-L'offerta si compra dal webinar, non "scrivendomi in privato". Con **Stripe** i Payment Links sono inclusi senza costi fissi e paghi 1,5% + 0,25 € sulle carte standard europee, 3,15% + 0,25 € sulle internazionali (listino italiano letto il 13 novembre 2026). Metti il link nella chat al minuto 40, nella pagina di ringraziamento e nelle email del giorno dopo. Se usi una piattaforma per corsi, il link lo genera lei e iscrive lo studente in automatico.
+L'offerta si compra dal webinar, non "scrivendomi in privato". Con **Stripe** i Payment Links sono inclusi senza costi fissi e paghi 1,5% + 0,25 € sulle carte standard europee, 3,15% + 0,25 € sulle internazionali (listino Italia letto il 13 novembre e ricontrollato il 1° dicembre 2026). Metti il link nella chat al minuto 40, nella pagina di ringraziamento e nelle email del giorno dopo. Se usi una piattaforma per corsi, il link lo genera lei e iscrive lo studente in automatico.
 
 La condizione a tempo deve essere vera: uno sconto fino a domenica, un bonus per i primi dieci, un prezzo di lancio che poi sale davvero. Un contatore che si azzera e riparte è il modo più sicuro per perdere la fiducia di chi ti ha dato un'ora.
 
@@ -97,14 +97,14 @@ Se lo ripeti e incassi con regolarità è un'attività abituale e serve la parti
 
 ## Fonti e prezzi verificati
 
-Tutte le pagine sono state aperte il 13 novembre 2026. Zoom e WebinarJam pubblicano i prezzi in dollari, Livestorm e Stripe in euro.
+Tutte le pagine sono state aperte il 13 novembre 2026 e riaperte il 1° dicembre 2026 (prezzi rilevati il 1° dicembre 2026, tutti invariati). Zoom e WebinarJam pubblicano i prezzi in dollari, Livestorm e Stripe in euro.
 
 - Zoom Workplace (piani Basic e Pro) → https://zoom.us/pricing
 - Zoom Webinars → https://zoom.us/pricing/events (capacità fino a 500 partecipanti indicata su https://www.zoom.com/en/products/webinars/)
-- Livestorm → https://livestorm.co/pricing
-- WebinarJam → https://home.webinarjam.com/pricing
-- MailerLite → https://mailerlite.com/pricing (limiti del piano Free e prezzo di partenza del piano Comfort; i prezzi per fascia di contatti sono in una pagina dinamica)
-- Stripe (listino Italia) → https://stripe.com/it/pricing
-- systeme.io → pagina prezzi non raggiungibile il 13 novembre 2026; prezzi verificati il 1° novembre 2026 nella guida della sezione
+- Livestorm → https://livestorm.co/pricing (la pagina mostra il prezzo unitario di 2,50 € e il selettore dei crediti, non il totale del pacchetto: 1.000 € per 400 crediti è un calcolo nostro)
+- WebinarJam → https://home.webinarjam.com/pricing (il 1° dicembre 2026, il giorno dopo il Cyber Monday, era in corso una promozione su pacchetti con EverWebinar in scadenza il 3 dicembre; i prezzi dei piani singoli restano quelli riportati e non l'abbiamo recepita)
+- MailerLite → https://mailerlite.com/pricing (limiti del piano Free e prezzo di partenza del piano Comfort; i prezzi per fascia di contatti sono in una pagina dinamica; il 1° dicembre 2026 era attiva una promozione con codice LITEFRIDAY26, −26% sui soli piani annuali fino al 18 dicembre 2026, che non tocca i prezzi di partenza citati)
+- Stripe (listino Italia) → https://stripe.com/it/pricing (il 1° dicembre 2026 verificato sulla versione in inglese del listino Italia, https://stripe.com/en-it/pricing, con le stesse cifre)
+- systeme.io → https://systeme.io/pricing (pagina non raggiungibile dai nostri sistemi il 13 novembre 2026; letta il 1° dicembre 2026: piano Free e Startup a 17 $/mese confermati)
 
 Come scegliamo e verifichiamo gli strumenti lo spieghiamo nella pagina [Trasparenza](/trasparenza/).

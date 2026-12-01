@@ -3,10 +3,11 @@ title: "Firma digitale dei contratti: PandaDoc, Yousign e alternative"
 slug: firma-digitale-contratti-pandadoc-yousign-alternative
 category: organizzare-il-lavoro
 date: 2026-11-20
-description: "Youtrust (ex Yousign), PandaDoc e DocuSign per far firmare preventivi e contratti: prezzi verificati il 20 novembre 2026, piani gratuiti e scelta netta."
+updated: 2026-12-01
+description: "Youtrust (ex Yousign), PandaDoc e DocuSign per far firmare preventivi e contratti: prezzi verificati il 1° dicembre 2026, piani gratuiti e scelta netta."
 pillar: false
 ---
-Un contratto che aspetta una firma è lavoro fermo: il cliente deve stamparlo, firmarlo, fotografarlo e rimandartelo, e nel frattempo ci ripensa. Con la firma elettronica lo firma dal telefono in due minuti e tu hai una copia tracciata, con data e ora. Youtrust (il nuovo nome di Yousign), PandaDoc e DocuSign costano da zero a qualche centinaio di euro l'anno, ma contano in modo diverso: uno le richieste al mese, uno i documenti, uno le "buste". Qui li confrontiamo sulle pagine prezzi ufficiali lette il 20 novembre 2026, con un conto su un anno e una scelta netta per tipo di lettore. Il quadro completo degli strumenti per organizzarsi (moduli, progetti, automazioni) è nella [guida della sezione](/organizzare-il-lavoro/organizzare-lavoro-guida/).
+Un contratto che aspetta una firma è lavoro fermo: il cliente deve stamparlo, firmarlo, fotografarlo e rimandartelo, e nel frattempo ci ripensa. Con la firma elettronica lo firma dal telefono in due minuti e tu hai una copia tracciata, con data e ora. Youtrust (il nuovo nome di Yousign), PandaDoc e DocuSign costano da zero a qualche centinaio di euro l'anno, ma contano in modo diverso: uno le richieste al mese, uno i documenti, uno le "buste". Qui li confrontiamo sulle pagine prezzi ufficiali lette il 20 novembre 2026 e ricontrollate il 1° dicembre 2026, con un conto su un anno e una scelta netta per tipo di lettore. Il quadro completo degli strumenti per organizzarsi (moduli, progetti, automazioni) è nella [guida della sezione](/organizzare-il-lavoro/organizzare-lavoro-guida/).
 
 ## Le quattro cose che contano davvero
 
@@ -16,11 +17,11 @@ Una riga sul tipo di firma, senza fare consulenza legale: tutti e tre offrono la
 
 ## Il confronto in una tabella
 
-| Strumento | Prezzo rilevato (20 novembre 2026) | Invii inclusi | Piano gratuito | Attenzione a |
+| Strumento | Prezzo rilevato (1° dicembre 2026) | Invii inclusi | Piano gratuito | Attenzione a |
 | --- | --- | --- | --- | --- |
 | Youtrust (ex Yousign) | One 9 €/mese IVA esclusa (108 €/anno con pagamento annuale); Plus 23 €/utente/mese (276 €/anno); Pro 38 €/utente/mese (456 €/anno) | One 10 richieste al mese; Plus e Pro illimitate | Sì: 2 richieste di firma al mese, 1 utente, autofirma illimitata | Modelli illimitati e autenticazione via SMS solo dal Plus; la firma avanzata è un extra annuale senza prezzo in pagina |
-| PandaDoc | Starter 19 $/utente/mese con pagamento annuale o 35 $ mensile; Business 49 $ annuale o 65 $ mensile; tasse escluse | Documenti illimitati dallo Starter | Sì: 5 documenti al mese, fino a 5 modelli | Lo Starter ha solo 5 modelli e niente marchio, tabelle prezzi o CRM: per i preventivi veri serve il Business |
-| DocuSign | Personal 9 £/mese (108 £/anno); Standard 24 £/utente/mese (288 £/anno); Business Pro 37 £/utente/mese (444 £/anno); prezzi annuali dalla pagina britannica | Personal 5 buste al mese; Standard e Business Pro 100 buste per utente all'anno | No (è indicata una prova gratuita, senza durata in pagina) | Cento buste l'anno sono poco più di otto al mese; pagina italiana non raggiungibile, IVA non specificata |
+| PandaDoc | Starter 25 $/utente/mese con pagamento annuale o 45 $ mensile (erano 19 e 35 $ al 20 novembre); Business 49 $ annuale o 65 $ mensile; tasse escluse | Documenti illimitati dallo Starter | Sì: 5 documenti al mese, fino a 5 modelli | Lo Starter ha solo 5 modelli e niente marchio, tabelle prezzi o CRM: per i preventivi veri serve il Business |
+| DocuSign | Personal 9 £/mese (108 £/anno); Standard 24 £/utente/mese (288 £/anno); Business Pro 37 £/utente/mese (444 £/anno); prezzi annuali dalla pagina britannica, letta il 20 novembre 2026 (non apribile il 1° dicembre) | Personal 5 buste al mese; Standard e Business Pro 100 buste per utente all'anno | No (è indicata una prova gratuita, senza durata in pagina) | Cento buste l'anno sono poco più di otto al mese; pagina italiana non raggiungibile, IVA non specificata |
 
 ## Youtrust: prezzi in euro e il piano da 9 € che basta a molti
 
@@ -32,7 +33,7 @@ Il limite di Youtrust è che fa una cosa sola: far firmare. Il preventivo lo scr
 
 ## PandaDoc: nasce per i preventivi, la firma è un pezzo
 
-[PandaDoc](https://www.pandadoc.com/) è un editor di documenti commerciali con la firma dentro: modelli, libreria di paragrafi riutilizzabili, tabelle di prezzo che calcolano il totale, avviso quando il cliente apre il documento. Il Free è pensato per firmare, non per scrivere: 5 documenti al mese, fino a 5 modelli, senza l'editor completo. Lo Starter costa 19 $ per utente al mese con pagamento annuale, 35 $ a canone mensile, e sblocca documenti illimitati, ma tiene i 5 modelli e lascia fuori marchio personalizzato, libreria, tabelle di prezzo, pagamenti e CRM. Tutto questo arriva con il Business, 49 $ per utente al mese annuale o 65 $ mensile, con in più i flussi di approvazione. L'Enterprise è a preventivo. Prezzi tasse escluse, prova gratuita di 14 giorni.
+[PandaDoc](https://www.pandadoc.com/) è un editor di documenti commerciali con la firma dentro: modelli, libreria di paragrafi riutilizzabili, tabelle di prezzo che calcolano il totale, avviso quando il cliente apre il documento. Il Free è pensato per firmare, non per scrivere: 5 documenti al mese, fino a 5 modelli, senza l'editor completo. Lo Starter costa 25 $ per utente al mese con pagamento annuale, 45 $ a canone mensile (prezzi rilevati il 1° dicembre 2026: al 20 novembre erano 19 e 35 $), e sblocca documenti illimitati, ma tiene i 5 modelli e lascia fuori marchio personalizzato, libreria, tabelle di prezzo, pagamenti e CRM. Tutto questo arriva con il Business, 49 $ per utente al mese annuale o 65 $ mensile, con in più i flussi di approvazione. L'Enterprise è a preventivo. Prezzi tasse escluse, prova gratuita di 14 giorni.
 
 Il punto debole è lo Starter: costa quanto il Plus di Youtrust, ma cinque modelli e nessuna tabella prezzi non fanno un sistema di preventivi. O ti basta il Free, o il piano giusto è il Business.
 
@@ -44,13 +45,13 @@ Per un freelance costa come Youtrust One, in una valuta che non è la tua, e con
 
 ## Le alternative che costano zero
 
-Se firmi un contratto ogni tanto, forse hai già lo strumento. Il piano gratuito di Tally include la firma dentro i moduli, senza limiti di invii, e Jotform ha una firma integrata con il marchio del produttore: li confrontiamo nell'articolo sui [moduli online](/organizzare-il-lavoro/moduli-online-tally-typeform-jotform/). Dropbox Sign (ex HelloSign) dichiara nella guida ufficiale 3 documenti gratuiti al mese; i prezzi dei piani a pagamento non li abbiamo potuti leggere su una pagina ufficiale: prezzo non pubblicato. E molti programmi di fatturazione includono preventivi con accettazione online: prima di pagare un secondo abbonamento, controlla il tuo (li trovi nel [Kit partita IVA](/fatturare-e-incassare/kit-partita-iva/)).
+Se firmi un contratto ogni tanto, forse hai già lo strumento. Il piano gratuito di Tally include la firma dentro i moduli, senza limiti di invii, e Jotform ha una firma integrata con il marchio del produttore: li confrontiamo nell'articolo sui [moduli online](/organizzare-il-lavoro/moduli-online-tally-typeform-jotform/). Dropbox Sign (ex HelloSign) dichiara nella guida ufficiale (letta il 20 novembre 2026) 3 documenti gratuiti al mese; la pagina prezzi ufficiale, letta il 1° dicembre 2026, espone Essentials a 15 $ al mese per un utente e Standard a 25 $ per utente al mese da 2 utenti, in dollari, con firme illimitate e prova gratuita di 30 giorni; con pagamento annuale c'è una promozione senza scadenza del 30% sul primo anno (10,05 $ al mese, 120,60 $ l'anno, e 17,50 $ per utente al mese, da 420 $ l'anno, con accanto i listini di 180 e 600 $). E molti programmi di fatturazione includono preventivi con accettazione online: prima di pagare un secondo abbonamento, controlla il tuo (li trovi nel [Kit partita IVA](/fatturare-e-incassare/kit-partita-iva/)).
 
 ## Quanto spendi in un anno: tre situazioni
 
 **Freelance, 3-8 contratti al mese.** Youtrust One: 108 € più IVA. PandaDoc Free: 0 $, finché stai sotto i 5 documenti al mese. DocuSign Personal: 108 £, con 5 buste.
 
-**Studio in due, una trentina di preventivi al mese e modelli diversi per servizio.** Youtrust Plus con un solo posto per chi invia: 276 € l'anno; con due posti 552 €. PandaDoc Starter, due posti: 456 $, ma con 5 modelli in tutto. DocuSign Standard, due utenti: 576 £ per 200 buste l'anno, che a trenta al mese finiscono a luglio.
+**Studio in due, una trentina di preventivi al mese e modelli diversi per servizio.** Youtrust Plus con un solo posto per chi invia: 276 € l'anno; con due posti 552 €. PandaDoc Starter, due posti: 600 $, ma con 5 modelli in tutto. DocuSign Standard, due utenti: 576 £ per 200 buste l'anno, che a trenta al mese finiscono a luglio.
 
 **Piccola società che manda preventivi ogni giorno.** PandaDoc Business, due posti: 1.176 $ l'anno, con tabelle prezzi, libreria e CRM collegato. L'alternativa è tenere i preventivi nel gestionale e usare Youtrust Plus solo per la firma: 276 €.
 
@@ -94,11 +95,11 @@ Sì: i documenti firmati si scaricano in PDF con il certificato di completamento
 
 ## Fonti e prezzi verificati
 
-Prezzi, limiti e funzioni letti il 20 novembre 2026 sulle pagine ufficiali.
+Prezzi, limiti e funzioni letti il 20 novembre 2026 e ricontrollati il 1° dicembre 2026 sulle pagine ufficiali (prezzi rilevati il 1° dicembre 2026). In questo controllo PandaDoc ha alzato lo Starter (da 19 a 25 $ annuale, da 35 a 45 $ mensile) e Dropbox Sign ha una pagina prezzi leggibile; non siamo riusciti ad aprire le pagine britannica e italiana di DocuSign, la pagina italiana di Youtrust e la guida di Dropbox Sign sul piano gratuito: per queste le cifre restano quelle del 20 novembre 2026.
 
-- Youtrust (ex Yousign) → https://youtrust.com/it-it/prezzi-app (prezzi in euro IVA esclusa; gli importi annuali 108, 276 e 456 € sono quelli mostrati accanto ai canoni; il costo della firma avanzata non è pubblicato)
-- PandaDoc → https://www.pandadoc.com/pricing/ (prezzi in dollari, tasse escluse; i canoni mensili di 35 e 65 $ sono dichiarati nelle domande frequenti della pagina)
-- DocuSign → https://ecom.docusign.com/en-GB/plans-and-pricing/esignature (pagina britannica in sterline, pagamento annuale; la pagina italiana non era raggiungibile; IVA non specificata)
-- Dropbox Sign → https://help.dropbox.com/plans/dropbox-sign-pay-per-doc-pricing (solo il limite del piano gratuito: 3 documenti al mese; prezzi dei piani a pagamento non pubblicati nelle pagine che abbiamo potuto leggere)
+- Youtrust (ex Yousign) → https://youtrust.com/it-it/prezzi-app (prezzi in euro IVA esclusa; gli importi annuali 108, 276 e 456 € sono quelli mostrati accanto ai canoni; il costo della firma avanzata non è pubblicato; il 1° dicembre 2026 la pagina italiana non era apribile e le cifre sono confermate sulla versione inglese https://youtrust.com/pricing-application, in euro)
+- PandaDoc → https://www.pandadoc.com/pricing/ (prezzi in dollari, tasse escluse; i canoni mensili di 45 e 65 $ sono dichiarati nelle domande frequenti della pagina)
+- DocuSign → https://ecom.docusign.com/en-GB/plans-and-pricing/esignature (pagina britannica in sterline, pagamento annuale; IVA non specificata; il 1° dicembre 2026 né la pagina britannica né quella italiana erano apribili, quindi le cifre in sterline restano quelle del 20 novembre 2026; la pagina statunitense https://ecom.docusign.com/plans-and-pricing/esignature, letta il 1° dicembre, conferma la struttura dei piani: 5 buste al mese per il Personal, 100 buste per utente all'anno, 10 al mese sulle versioni mensili, "fino al 33%" di risparmio con l'annuale)
+- Dropbox Sign → https://sign.dropbox.com/products/dropbox-sign/pricing (letta il 1° dicembre 2026: Essentials 15 $/mese, Standard 25 $/utente/mese, promozione annuale del 30% sul primo anno senza scadenza indicata; la pagina non espone il limite del piano gratuito) e https://help.dropbox.com/plans/dropbox-sign-pay-per-doc-pricing (limite del piano gratuito: 3 documenti al mese, letto il 20 novembre 2026; non apribile il 1° dicembre)
 
 Come scegliamo e verifichiamo gli strumenti lo spieghiamo nella pagina [Trasparenza](/trasparenza/).

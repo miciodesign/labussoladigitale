@@ -3,7 +3,7 @@ title: Lavorare con l'AI: quali strumenti servono davvero e quanto costano
 slug: lavorare-con-ai-guida
 category: lavorare-con-l-ai
 date: 2026-10-18
-updated: 2026-11-07
+updated: 2026-12-01
 description: Quale assistente AI scegliere per lavorare, quando serve uno strumento specializzato e quanto costa. Prezzi verificati, regole d'uso oneste e scelte nette per freelance e piccole aziende.
 pillar: true
 ---
@@ -25,9 +25,9 @@ Il consiglio di base: parti dal gratuito, usa lo strumento per due settimane sul
 
 | Strumento | Prezzo rilevato | Per chi | Attenzione a |
 | --- | --- | --- | --- |
-| ChatGPT | Free; Plus 20 $/mese (prezzo rilevato il 18 ottobre 2026 dal centro assistenza OpenAI) | Chi vuole lo strumento più diffuso, con immagini, voce e GPT personalizzati | La pagina prezzi non mostra le cifre dei piani Go e Pro: verificale al momento dell'acquisto |
-| Claude | Free; Pro 20 $/mese, oppure 17 $/mese con pagamento annuale di 200 $ (prezzo rilevato il 18 ottobre 2026) | Chi scrive molto, lavora su documenti lunghi e vuole Projects e Claude Code | I prezzi sono in dollari; piano Max da 100 $/mese per chi ha usi intensivi |
-| Gemini | Free; AI Plus 4,99 $/mese; AI Pro 19,99 $/mese (prezzo rilevato il 18 ottobre 2026) | Chi vive dentro Gmail, Drive e Documenti Google | I prezzi sono in dollari; parte del valore sono i servizi Google inclusi (spazio, YouTube Premium Lite), utili solo se li usi |
+| ChatGPT | Free; Plus 20 $/mese (prezzo rilevato il 1° dicembre 2026 dal centro assistenza OpenAI) | Chi vuole lo strumento più diffuso, con immagini, voce e GPT personalizzati | La pagina prezzi non mostra le cifre dei piani Go e Pro: verificale al momento dell'acquisto |
+| Claude | Free; Pro 20 $/mese, oppure 17 $/mese con pagamento annuale di 200 $ (prezzo rilevato il 1° dicembre 2026) | Chi scrive molto, lavora su documenti lunghi e vuole Projects e Claude Code | I prezzi sono in dollari; piano Max da 100 $/mese per chi ha usi intensivi |
+| Gemini | Free; AI Plus 4,99 $/mese; AI Pro 19,99 $/mese (prezzo rilevato il 1° dicembre 2026) | Chi vive dentro Gmail, Drive e Documenti Google | I prezzi sono in dollari; parte del valore sono i servizi Google inclusi (spazio, YouTube Premium Lite), utili solo se li usi |
 
 ### ChatGPT
 
@@ -54,7 +54,7 @@ Un assistente generale non registra le riunioni al posto tuo, non monta video e 
 | Strumento | Prezzo rilevato | Per chi | Attenzione a |
 | --- | --- | --- | --- |
 | [Fireflies](https://fireflies.ai/) | Free (400 minuti di archivio per team); Pro 10 $/utente/mese con pagamento annuale (prezzo rilevato il 18 ottobre 2026) | Chi fa molte call su Zoom, Meet o Teams e vuole trascrizioni e riepiloghi | Il prezzo mensile non era visibile nel testo della pagina; registrazioni fino a 2 ore su Free e Pro |
-| Otter.ai | Basic gratuito (300 minuti/mese, 30 minuti a conversazione); Pro 16,99 $/utente/mese, o 8,33 $/mese con pagamento annuale (prezzo rilevato il 18 ottobre 2026) | Chi vuole provare senza pagare e ha riunioni brevi | Il limite di 30 minuti del gratuito taglia le riunioni lunghe; la qualità in italiano va provata |
+| Otter.ai | Basic gratuito (300 minuti/mese, 30 minuti a conversazione); Pro 16,99 $/utente/mese, o 8,33 $/mese con pagamento annuale (prezzo rilevato il 1° dicembre 2026) | Chi vuole provare senza pagare e ha riunioni brevi | Il limite di 30 minuti del gratuito taglia le riunioni lunghe; la qualità in italiano va provata |
 | tl;dv | Piano "Free Forever" dichiarato sul sito; prezzi dei piani a pagamento non verificati | Chi usa soprattutto Meet e Zoom | La pagina prezzi non era accessibile al momento della verifica: controlla prima di iscriverti |
 
 **[Fireflies](https://fireflies.ai/)** è la scelta più equilibrata per chi lavora con clienti: il bot entra in call, trascrive e manda un riepilogo. **Otter.ai** ha il gratuito più generoso per iniziare, ma i 30 minuti per conversazione lo rendono poco pratico per le riunioni vere. Per tutti e tre vale la stessa regola: avvisa sempre i partecipanti che la riunione viene registrata.
@@ -63,9 +63,9 @@ Un assistente generale non registra le riunioni al posto tuo, non monta video e 
 
 | Strumento | Prezzo rilevato | Per chi | Attenzione a |
 | --- | --- | --- | --- |
-| Grammarly | Free; Pro 12 $/mese (prezzo rilevato il 18 ottobre 2026) | Chi scrive molto in inglese | Il valore vero è sull'inglese; per l'italiano un assistente generale fa lo stesso lavoro |
-| QuillBot | Free (parafrasi fino a 125 parole); Premium 8,33 $/mese con pagamento annuale (prezzo rilevato il 1° novembre 2026) | Studenti e chi deve riformulare testi in inglese | La pagina non mostra il prezzo con pagamento mensile |
-| Jasper | Nessun piano gratuito, prova di 7 giorni; Pro 69 $/mese, o 59 $/mese con pagamento annuale (prezzo rilevato il 18 ottobre 2026) | Team marketing con voce del brand e produzione costante | Caro per un singolo: ha senso solo se produci contenuti ogni giorno |
+| Grammarly | Free; Pro 12 $/mese (prezzo rilevato il 1° dicembre 2026) | Chi scrive molto in inglese | Il valore vero è sull'inglese; per l'italiano un assistente generale fa lo stesso lavoro |
+| QuillBot | Free (parafrasi fino a 125 parole); Premium 8,33 $/mese con pagamento annuale (prezzo rilevato il 1° dicembre 2026) | Studenti e chi deve riformulare testi in inglese | La pagina non mostra il prezzo con pagamento mensile |
+| Jasper | Nessun piano gratuito, prova di 7 giorni; Pro 69 $/mese, o 59 $/mese con pagamento annuale (prezzo rilevato il 1° dicembre 2026) | Team marketing con voce del brand e produzione costante | Caro per un singolo: ha senso solo se produci contenuti ogni giorno |
 | Writesonic | Nessun piano gratuito, solo prova; Starter 79 $/mese con pagamento annuale (prezzo rilevato il 18 ottobre 2026) | Chi vuole monitorare come il proprio brand compare nelle risposte AI | Oggi è una piattaforma di visibilità sui motori AI, non più un semplice generatore di testi |
 
 Qui la verità è scomoda: per scrivere e correggere in italiano, ChatGPT, Claude o Gemini bastano. **Grammarly** e **QuillBot** valgono la spesa se lavori in inglese ogni giorno. **Jasper** e **Writesonic** sono strumenti da azienda, con prezzi da azienda. Se ti serve produrre testi per vendere online, prima leggi la sezione [vendere e farsi trovare](/vendere-e-farsi-trovare/).
@@ -75,9 +75,9 @@ Qui la verità è scomoda: per scrivere e correggere in italiano, ChatGPT, Claud
 | Strumento | Prezzo rilevato | Per chi | Attenzione a |
 | --- | --- | --- | --- |
 | [Submagic](https://submagic.co/) | Prova gratuita; Starter 19 €/mese, o 12 €/mese con pagamento annuale (prezzo rilevato il 18 ottobre 2026, prezzo in euro mostrato sul sito) | Chi pubblica video brevi sui social e vuole sottotitoli animati | Starter copre 15 video al mese da massimo 2 minuti |
-| Descript | Free (1 ora di media al mese, export 720p con filigrana); Hobbyist 16 $/mese con pagamento annuale, o 24 $/mese (prezzo rilevato il 18 ottobre 2026) | Chi monta podcast e video tagliando il testo della trascrizione | La pagina non etichetta in modo esplicito quale dei due prezzi è il mensile |
-| InVideo | Nessun piano gratuito indicato; Starter 20 $/mese, o 10 $/mese con pagamento annuale (prezzo rilevato il 18 ottobre 2026) | Chi vuole generare video da un testo per social e presentazioni | I limiti sono in crediti, non in minuti: difficile prevedere quanti video farai |
-| Synthesia | Basic gratuito (10 minuti); Starter 19 $/mese con pagamento mensile, primo mese 9 $ (prezzo rilevato il 1° novembre 2026; al 18 ottobre la pagina mostrava 29 $) | Formazione interna e video con avatar parlante | Starter aggiunge circa 12 minuti al mese ai 10 del gratuito: poco per un uso frequente |
+| Descript | Free (1 ora di media al mese, export 720p con filigrana); Hobbyist 16 $/mese con pagamento annuale, o 24 $/mese (prezzo rilevato il 1° dicembre 2026) | Chi monta podcast e video tagliando il testo della trascrizione | La pagina non etichetta in modo esplicito quale dei due prezzi è il mensile |
+| InVideo | Nessun piano gratuito indicato; Starter 20 $/mese, o 10 $/mese con pagamento annuale (prezzo rilevato il 1° dicembre 2026) | Chi vuole generare video da un testo per social e presentazioni | I limiti sono in crediti, non in minuti: difficile prevedere quanti video farai |
+| Synthesia | Basic gratuito (500 crediti al mese, circa 10 minuti di video); Starter 19 $/mese con pagamento mensile, primo mese 9 $ in promozione fino al 7 dicembre 2026 (prezzo rilevato il 1° dicembre 2026; al 18 ottobre la pagina mostrava 29 $) | Formazione interna e video con avatar parlante | I piani ora contano in crediti, non in minuti: lo Starter ne dà 1.250 al mese, "fino a circa 150 minuti" secondo la pagina, ma quanto ottieni dipende da cosa generi |
 
 **Descript** è il più utile per chi lavora davvero con audio e video: tagli la registrazione come fosse un documento di testo. **[Submagic](https://submagic.co/)** fa una cosa sola, i sottotitoli per video brevi, e la fa in fretta. **Synthesia** serve a chi produce video formativi e non vuole mettersi davanti alla telecamera; se è il tuo caso, guarda anche la sezione [insegnare quello che sai](/insegnare-quello-che-sai/).
 
@@ -133,21 +133,21 @@ Gli assistenti generali sì, molto bene. Gli strumenti di trascrizione e correzi
 
 ## Fonti e prezzi verificati
 
-Pagine aperte il 18 ottobre 2026 e riaperte il 1° novembre 2026 (prezzi rilevati il 1° novembre 2026). In questo controllo non siamo riusciti ad aprire le pagine prezzi di Writesonic, Chatbase e tl;dv: per questi tre le cifre restano quelle del 18 ottobre; per ChatGPT e Fireflies i prezzi sono confermati dal centro assistenza e dalla pagina prezzi del produttore.
+Pagine aperte il 18 ottobre 2026 e riaperte il 1° novembre e il 1° dicembre 2026 (prezzi rilevati il 1° dicembre 2026). In questo controllo non siamo riusciti ad aprire le pagine prezzi di Fireflies, tl;dv, Writesonic, Submagic e Chatbase, e la pagina di Manychat ha restituito un listino anomalo: per questi sei le cifre restano quelle della rilevazione precedente indicata in tabella. Per ChatGPT il prezzo del Plus è confermato dal centro assistenza OpenAI, mentre la pagina prezzi continua a non mostrare cifre.
 
 - OpenAI, ChatGPT → https://chatgpt.com/pricing/ (le cifre non erano visibili nella pagina) e https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
 - Anthropic, Claude → https://claude.com/pricing
 - Google, Gemini → https://gemini.google/subscriptions/
-- Fireflies → https://fireflies.ai/pricing
+- Fireflies → https://fireflies.ai/pricing (pagina non apribile il 1° dicembre 2026: cifre della rilevazione precedente; secondo il centro assistenza del produttore, letto il 1° dicembre 2026, il Pro costa anche 18 $/utente/mese con pagamento mensile, cifra che non abbiamo letto sulla pagina prezzi)
 - Otter.ai → https://otter.ai/pricing
-- tl;dv → https://tldv.io/ (pagina prezzi non accessibile, prezzi non verificati)
+- tl;dv → https://tldv.io/ (pagina prezzi non accessibile neanche il 1° dicembre 2026, prezzi non verificati)
 - Grammarly → https://www.grammarly.com/plans
-- QuillBot → https://quillbot.com/premium
+- QuillBot → https://quillbot.com/premium (il 1° dicembre 2026 la pagina mostrava anche 5,00 $/mese con pagamento annuale accanto agli 8,33 $, senza etichetta: probabile promozione, non recepita)
 - Jasper → https://www.jasper.ai/pricing
-- Writesonic → https://writesonic.com/pricing
-- Submagic → https://www.submagic.co/pricing
+- Writesonic → https://writesonic.com/pricing (pagina non apribile né il 1° novembre né il 1° dicembre 2026: cifra del 18 ottobre 2026)
+- Submagic → https://www.submagic.co/pricing (pagina non apribile il 1° dicembre 2026: le cifre restano quelle del 18 ottobre 2026, ma il listino in euro visto allora non è più verificabile; il centro assistenza del produttore, letto il 1° dicembre 2026 e aggiornato il 15 novembre 2026, riporta Starter 19 $ al mese o 144 $ l'anno; il listino in dollari e i limiti dei piani sono nell'[articolo sui sottotitoli](/lavorare-con-l-ai/sottotitoli-video-brevi-ai-submagic-descript-invideo/))
 - Descript → https://www.descript.com/pricing
 - InVideo → https://invideo.io/pricing/
-- Synthesia → https://www.synthesia.io/pricing
-- Manychat → https://manychat.com/pricing
-- Chatbase → https://www.chatbase.co/pricing
+- Synthesia → https://www.synthesia.io/pricing (dal 1° dicembre 2026 i piani sono espressi in crediti; il primo mese a 9 $ è una promozione valida fino al 7 dicembre 2026, poi 19 $/mese)
+- Manychat → https://manychat.com/pricing (il 1° dicembre 2026 la pagina ha restituito un listino non coerente con quello corrente: cifre non verificate, restano quelle della rilevazione precedente)
+- Chatbase → https://www.chatbase.co/pricing (pagina non apribile né il 1° novembre né il 1° dicembre 2026: cifra del 18 ottobre 2026)

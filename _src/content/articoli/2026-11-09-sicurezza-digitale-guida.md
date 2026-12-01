@@ -3,6 +3,7 @@ title: "Sicurezza digitale per freelance: password, backup, VPN e antivirus"
 slug: sicurezza-digitale-guida
 category: sicurezza-digitale
 date: 2026-11-09
+updated: 2026-12-01
 description: La guida di partenza per proteggere il lavoro senza un reparto IT: password manager, due fattori, backup, VPN e antivirus in cinque passi, prezzi verificati.
 pillar: true
 ---
@@ -16,7 +17,7 @@ Quasi tutti i problemi di chi lavora in proprio nascono da tre cose: una passwor
 
 Il password manager genera e ricorda una password lunga e diversa per ogni sito; tu ne ricordi una sola. Ti toglie dal problema più comune: una password rubata a un servizio qualunque che viene provata sulla tua posta e sul tuo conto.
 
-| Strumento | Prezzo rilevato (9 novembre 2026) | Per chi | Attenzione a |
+| Strumento | Prezzo rilevato (1° dicembre 2026) | Per chi | Attenzione a |
 | --- | --- | --- | --- |
 | [Bitwarden](https://bitwarden.com/) | Free con dispositivi e password illimitati; Premium 1,65 $/mese (19,80 $/anno); Families 3,99 $/mese (47,88 $/anno, 6 utenti); Teams 4 $/utente/mese annuale | Chi vuole partire gratis e restare gratis | Interfaccia più spartana; prezzi in dollari |
 | [1Password](https://1password.com/) | Individual 2,99 $/mese annuale (listino 3,99 $, sconto primo anno); Families 4,49 $/mese (listino 5,99 $, 5 utenti); Teams Starter Pack 21,95 €/mese (263,40 €/anno, fino a 10 utenti) | Chi vuole l'esperienza più curata e un team piccolo con un prezzo fisso | Nessun piano gratuito, solo 14 giorni di prova |
@@ -24,7 +25,7 @@ Il password manager genera e ricorda una password lunga e diversa per ogni sito;
 
 **Bitwarden** è il caso raro in cui il piano gratuito basta davvero: password illimitate su tutti i dispositivi, generatore, passkey, condivisione con un'altra persona. Il Premium a 19,80 dollari l'anno aggiunge l'autenticatore integrato, gli allegati e l'accesso di emergenza per un familiare. Il Teams a 4 dollari per utente al mese è il modo più economico di dare a tre o quattro collaboratori un posto dove condividere gli accessi dei clienti senza mandarli su WhatsApp. Il codice è pubblico e verificato da terzi.
 
-**1Password** costa di più e si vede: app più piacevoli, la funzione Watchtower che ti avvisa delle password deboli o finite in una violazione, i "vault" separati per lavoro e vita privata. Lo Starter Pack per team costa 21,95 euro al mese per dieci posti: conviene dalla quarta persona in su rispetto a Bitwarden Teams. Prezzi rilevati il 9 novembre 2026; lo sconto sull'Individual vale il primo anno.
+**1Password** costa di più e si vede: app più piacevoli, la funzione Watchtower che ti avvisa delle password deboli o finite in una violazione, i "vault" separati per lavoro e vita privata. Lo Starter Pack per team costa 21,95 euro al mese per dieci posti: conviene dalla quarta persona in su rispetto a Bitwarden Teams. Prezzi rilevati il 1° dicembre 2026; lo sconto sull'Individual vale il primo anno.
 
 **NordPass** è il gestore della stessa azienda di NordVPN. Il Free è legato a un dispositivo alla volta, quindi senza sincronizzazione fra telefono e computer; i prezzi di Premium e Family non erano leggibili al momento della verifica. Ha senso soprattutto dentro il pacchetto NordVPN Completo, che include un password manager (vedi il passo 4).
 
@@ -38,14 +39,14 @@ Attivala in quest'ordine: la casella di posta principale (è la chiave di tutto,
 
 La regola che funziona è semplice: due copie oltre all'originale, su due supporti diversi, una delle quali fuori dall'ufficio. In pratica: un disco esterno che lasci collegato e fa la copia da solo (Time Machine su Mac, Cronologia file su Windows), più un servizio cloud che copia tutto in automatico. Le fatture, i contratti e i documenti che il commercialista ti chiede a ogni [scadenza](/scadenze/) stanno lì dentro: perderli costa più di qualsiasi abbonamento.
 
-| Strumento | Prezzo rilevato (9 novembre 2026) | Per chi | Attenzione a |
+| Strumento | Prezzo rilevato (1° dicembre 2026) | Per chi | Attenzione a |
 | --- | --- | --- | --- |
-| [Backblaze Computer Backup](https://www.backblaze.com/cloud-backup/personal) | 99 $/anno, spazio illimitato per il computer | Chi ha tanti file e non vuole scegliere cosa copiare | Prezzo in dollari; copia un computer, non il telefono |
+| [Backblaze Computer Backup](https://www.backblaze.com/cloud-backup/personal) | 99 $/anno (o 9 $/mese; 189 $ per 2 anni), spazio illimitato per il computer | Chi ha tanti file e non vuole scegliere cosa copiare | Prezzo in dollari; copia un computer, non il telefono |
 | [iCloud+](https://www.apple.com/icloud/) | 0,99 €/mese per 50 GB; 2,99 € per 200 GB; 9,99 € per 2 TB | Chi lavora su Mac e iPhone | Sincronizza, non è un vero backup: se cancelli, cancella anche lì |
 | [Proton Drive](https://proton.me/drive) | Drive Plus 200 GB 4,99 $/mese (fatturazione mensile) | Chi vuole cifratura completa e un'azienda europea | La pagina mostra solo il prezzo mensile; prezzi in dollari |
 | Google One | Prezzo non pubblicato (la pagina dei piani non mostrava le cifre al momento della verifica) | Chi lavora già dentro Gmail e Drive | Vale la stessa avvertenza di iCloud: è sincronizzazione |
 
-**Backblaze** fa una cosa sola: copia tutto il contenuto del computer, senza limiti di spazio, per 99 dollari l'anno (la pagina offre anche il pagamento mensile e biennale ma non ne espone la cifra). È il backup vero: se cancelli un file per sbaglio lo recuperi dalla cronologia delle versioni. Per un freelance con un solo computer è la risposta più semplice.
+**Backblaze** fa una cosa sola: copia tutto il contenuto del computer, senza limiti di spazio, per 99 dollari l'anno (la pagina del prodotto, letta il 1° dicembre 2026, espone anche il pagamento mensile a 9 dollari al mese e il biennale a 7,88 dollari al mese, cioè 189 dollari ogni due anni). È il backup vero: se cancelli un file per sbaglio lo recuperi dalla cronologia delle versioni. Per un freelance con un solo computer è la risposta più semplice.
 
 **iCloud+** e **Google One** sono spazio cloud che tiene i file allineati fra i dispositivi. Comodi, ma se un ransomware cifra i file sul computer, le copie nel cloud vengono cifrate pure. I prezzi di iCloud+ in euro sono sulla pagina di supporto Apple; per Google One la pagina dei piani non ci ha mostrato le cifre. Usali per la sincronizzazione quotidiana, non al posto del backup.
 
@@ -55,10 +56,10 @@ La regola che funziona è semplice: due copie oltre all'originale, su due suppor
 
 Una VPN cifra il traffico fra il tuo dispositivo e internet. Sul Wi-Fi di casa o dell'ufficio, con la connessione alla fibra, aggiunge poco. Serve quando lavori da hotel, treni, bar e coworking, cioè su reti che non controlli. Se viaggi spesso, il confronto completo con le eSIM è nell'articolo su [VPN ed eSIM per lavorare in viaggio](/organizzare-il-lavoro/vpn-esim-lavorare-in-viaggio/); qui le due scelte che reggono anche come abbonamento di casa.
 
-| Strumento | Prezzo rilevato (9 novembre 2026) | Rinnovo | Dispositivi |
+| Strumento | Prezzo rilevato (1° dicembre 2026) | Rinnovo | Dispositivi |
 | --- | --- | --- | --- |
-| [NordVPN Base](https://nordvpn.com/it/pricing/) | 94,23 $ per 27 mesi (3,49 $/mese); 74,85 $ per 15 mesi (4,99 $/mese); 14,99 $ mensile | 139,08 $/anno | 10 |
-| [Proton VPN Plus](https://protonvpn.com/pricing) | 83,76 $ per 24 mesi (3,49 $/mese) | 83,88 $/anno | 10 |
+| [NordVPN Base](https://nordvpn.com/it/pricing/) | 80,73 $ per 27 mesi (2,99 $/mese, promozione fino al 9 dicembre 2026; listino barrato 312,93 $); 74,85 $ per 15 mesi (4,99 $/mese); 14,99 $ mensile | 139,08 $/anno | 10 |
+| [Proton VPN Plus](https://protonvpn.com/pricing) | 35,88 $ per i primi 12 mesi (2,99 $/mese, listino barrato 9,99 $/mese; il piano da 24 mesi non è più in pagina) | 83,88 $/anno | 10 |
 
 **NordVPN** nel piano Completo (107,73 dollari per 27 mesi, 3,99 al mese, rinnovo a 219,48 dollari l'anno) aggiunge il password manager NordPass e lo spazio cifrato: è un modo per chiudere i passi 1 e 4 con un solo abbonamento, a patto di guardare il prezzo di rinnovo, che è più del doppio della promozione. **Proton VPN** ha il rinnovo più onesto delle due e un piano Free senza carta, limitato a un dispositivo: per leggere la posta da un aeroporto basta. Prezzi in dollari come mostrati dalle pagine; al pagamento dall'Italia vedi l'importo in euro.
 
@@ -111,16 +112,16 @@ I piani Family di Bitwarden, 1Password e Bitdefender sono pensati per un nucleo,
 
 ## Fonti e prezzi verificati
 
-Prezzi rilevati il 9 novembre 2026 aprendo le pagine ufficiali. Dove il listino non era leggibile lo abbiamo scritto nel testo (NordPass, Google One, Malwarebytes). Dollari e euro come mostrati dalle pagine; al pagamento dall'Italia l'importo in dollari viene convertito in euro con l'IVA.
+Prezzi rilevati il 1° dicembre 2026 aprendo le pagine ufficiali (prima rilevazione: 9 novembre 2026). Dove il listino non era leggibile lo abbiamo scritto nel testo (NordPass, Google One, Malwarebytes). Dollari e euro come mostrati dalle pagine; al pagamento dall'Italia l'importo in dollari viene convertito in euro con l'IVA. Il 1° dicembre 2026 NordVPN mostrava la promozione Black Friday/Cyber Monday sul Base biennale (80,73 $ per 27 mesi, listino barrato 312,93 $), con scadenza 9 dicembre 2026 dichiarata sulla pagina dedicata https://nordvpn.com/black-friday/; Proton VPN mostrava solo il piano annuale in promozione (35,88 $ il primo anno, senza scadenza indicata) e il piano da 24 mesi a 83,76 $ non era più in pagina. In questo controllo non siamo riusciti ad aprire la pagina italiana di Bitdefender: le cifre in euro restano quelle del 9 novembre 2026 (la pagina statunitense, in dollari, conferma la struttura dei piani, il numero di dispositivi e l'avvertenza sul rinnovo).
 
 - Bitwarden → https://bitwarden.com/pricing/
-- 1Password → https://1password.com/pricing e https://1password.com/business-pricing
+- 1Password → https://1password.com/pricing/personal e https://1password.com/pricing/business (la pagina https://1password.com/pricing non mostra più i prezzi)
 - NordPass → https://nordpass.com/plans/ (prezzi dei piani a pagamento non leggibili)
-- Backblaze → https://www.backblaze.com/cloud-backup/personal/pricing
+- Backblaze → https://www.backblaze.com/cloud-backup/pricing e https://www.backblaze.com/cloud-backup/personal (prezzi mensile e biennale sulla pagina del prodotto; la pagina personal/pricing citata in precedenza non era apribile il 1° dicembre 2026)
 - iCloud+ → https://support.apple.com/en-us/108047 (tabella dei prezzi in euro)
 - Proton Drive → https://proton.me/drive/pricing (solo prezzo con fatturazione mensile)
 - Google One → https://one.google.com/about/plans (cifre non leggibili)
-- NordVPN → https://nordvpn.com/it/pricing/
+- NordVPN → https://nordvpn.com/it/pricing/ (il 1° dicembre 2026 letta la versione internazionale https://nordvpn.com/pricing/, in dollari)
 - Proton VPN → https://protonvpn.com/pricing
-- Bitdefender → https://www.bitdefender.com/it-it/consumer/total-security
+- Bitdefender → https://www.bitdefender.com/it-it/consumer/total-security (non apribile il 1° dicembre 2026: cifre del 9 novembre 2026)
 - Malwarebytes → https://www.malwarebytes.com/pricing (cifre non leggibili)

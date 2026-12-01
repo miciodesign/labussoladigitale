@@ -3,10 +3,11 @@ title: Fatturare e incassare da partita IVA: software, conto, pagamenti
 slug: fatturare-incassare-guida
 category: fatturare-e-incassare
 date: 2026-10-18
+updated: 2026-12-01
 description: Software di fatturazione elettronica, conto business e strumenti per incassare a confronto, con prezzi verificati e una scelta netta per ogni partita IVA.
 pillar: false
 ---
-Hai aperto la partita IVA e ti servono tre cose: un modo per emettere fatture elettroniche senza sbagliare, un conto dove farle arrivare e un sistema per farti pagare da chi non vuole fare un bonifico. Ogni strumento si vende come indispensabile e i prezzi cambiano se sei forfettario, in regime ordinario o una piccola società. Qui trovi i tre blocchi a confronto, con i prezzi letti sulle pagine ufficiali il 18 ottobre 2026, e alla fine una scelta secca per ciascun profilo. La lista completa degli strumenti è nel [Kit partita IVA](/fatturare-e-incassare/kit-partita-iva/).
+Hai aperto la partita IVA e ti servono tre cose: un modo per emettere fatture elettroniche senza sbagliare, un conto dove farle arrivare e un sistema per farti pagare da chi non vuole fare un bonifico. Ogni strumento si vende come indispensabile e i prezzi cambiano se sei forfettario, in regime ordinario o una piccola società. Qui trovi i tre blocchi a confronto, con i prezzi letti sulle pagine ufficiali il 1° dicembre 2026, e alla fine una scelta secca per ciascun profilo. La lista completa degli strumenti è nel [Kit partita IVA](/fatturare-e-incassare/kit-partita-iva/).
 
 ## Di cosa hai bisogno davvero
 
@@ -27,9 +28,9 @@ Hai aperto la partita IVA e ti servono tre cose: un modo per emettere fatture el
 
 **Fatture in Cloud** è il software più diffuso in Italia ed è quello che quasi ogni commercialista sa usare. Il piano Forfettari costa 4 euro al mese il primo anno (48 euro + IVA), poi passa a 8 euro al mese; compila da solo regime, IVA a zero e bollo, e ti mostra quanto manca al tetto di fatturato. Il piano Standard, per chi è in ordinario, costa 144 euro + IVA all'anno. Entrambi si fermano a 100 documenti l'anno: oltre, serve Premium a 252 euro + IVA (400 documenti, con magazzino e Tessera Sanitaria). Ogni pagamento annuale aggiunge 1 euro + IVA di spese amministrative. Contro: tra i confrontati è il più caro a parità di documenti.
 
-**Aruba Fatturazione Elettronica** è il prezzo più basso tra i software commerciali: 1 euro + IVA per i primi tre mesi, poi 29,90 euro + IVA all'anno, conservazione inclusa. Fa quello che deve: crea, invia, riceve e conserva. Esiste una versione per forfettari, ma la pagina che abbiamo aperto non ne indica il prezzo. Contro: l'interfaccia è spartana e funzioni come incassi, ordini e multiutente sono moduli a parte, a pagamento.
+**Aruba Fatturazione Elettronica** è il prezzo più basso tra i software commerciali: 1 euro + IVA per i primi tre mesi, poi 29,90 euro + IVA all'anno, conservazione inclusa. Fa quello che deve: crea, invia, riceve e conserva. Esiste una versione per forfettari allo stesso prezzo: 1 euro + IVA per i primi tre mesi, poi 29,90 euro + IVA all'anno. Contro: l'interfaccia è spartana e funzioni come incassi, ordini e multiutente sono moduli a parte, a pagamento.
 
-**Fattura24** ha la politica di prezzo più aggressiva sul primo anno: Professional costa 48 euro + IVA e include 3.000 documenti, 2 utenti, fatture passive, DDT e invio al Sistema TS. Al rinnovo sale a 120 euro + IVA. Il piano Business (144 euro il primo anno, 192 al rinnovo) aggiunge magazzino, API e integrazione con e-commerce. Non c'è un piano dedicato ai forfettari: la pagina indica Professional come adatto anche a loro. Contro: senza abbonamento l'account scende a 15 documenti con fatturazione elettronica disattivata, quindi non è un piano gratuito vero.
+**Fattura24** ha la politica di prezzo più aggressiva sul primo anno: Professional costa 48 euro + IVA e include 3.000 documenti, 2 utenti, fatture passive, DDT e invio al Sistema TS. Al rinnovo sale a 120 euro + IVA. Il piano Business (144 euro il primo anno, 192 al rinnovo) aggiunge magazzino, API e integrazione con e-commerce. Non c'è un piano dedicato ai forfettari e la pagina prezzi non li nomina: Professional è il piano d'ingresso per tutti. Contro: senza abbonamento l'account scende a 15 documenti con fatturazione elettronica disattivata, quindi non è un piano gratuito vero.
 
 **Fatturazione Italia** di BeSmart è pensato per chi fattura poco e vuole un prezzo fisso: Start costa 49 euro + IVA all'anno per 150 fatture, con stima di imposte e contributi per forfettari e F24 del bollo precompilato. Pro, a 89 euro + IVA, aggiunge Sistema Tessera Sanitaria, autofatture estero, casse previdenziali e ritenute: è il piano giusto per medici, psicologi e professionisti ordinari con poche fatture. Se superi il tetto paghi 12 euro ogni 100 fatture in più. Contro: nessun piano gratuito e meno integrazioni rispetto ai concorrenti.
 
@@ -109,12 +110,12 @@ Se mandi link a privati e non vuoi configurare nulla, SumUp al 2,50 per cento. S
 
 ## Fonti e prezzi verificati
 
-Prezzi rilevati il 1° novembre 2026 sulle pagine ufficiali (prima rilevazione: 18 ottobre 2026). In questo controllo non siamo riusciti ad aprire le pagine prezzi di Fatturazione Italia, Revolut Business e Finom, né la pagina tariffe completa di Wise: per questi strumenti le cifre restano quelle del 18 ottobre.
+Prezzi rilevati il 1° dicembre 2026 sulle pagine ufficiali (prima rilevazione: 18 ottobre 2026). In questo controllo non siamo riusciti ad aprire la pagina dei piani di Revolut Business, come già il 1° novembre, né la pagina prezzi italiana di Finom: per questi due strumenti le cifre restano quelle del 18 ottobre. La versione per l'Italia in inglese della pagina prezzi di Finom si apre ma non espone i canoni, elenca piani chiamati Basic, Smart e Pro e non mostra un piano "Solo": da ricontrollare sul sito prima di aprire il conto. La pagina prezzi di Fatturazione Italia e la pagina tariffe di Wise, non apribili il 1° novembre, questa volta si sono aperte e confermano le cifre. Le commissioni di Stripe sono state lette sul listino Italia in inglese (https://stripe.com/en-it/pricing), identico a quello italiano; quelle di PayPal sulla tabella tariffaria ufficiale https://www.paypal.com/it/business/fees, perché la pagina merchant-fees mostrava solo un controllo di sicurezza.
 
 - Fatture in Cloud → https://www.fattureincloud.it/costo/
-- Aruba Fatturazione Elettronica → https://www.pec.it/fatturazione-elettronica.aspx
+- Aruba Fatturazione Elettronica → https://www.pec.it/fatturazione-elettronica.aspx e https://www.pec.it/fatturazione-elettronica-regime-forfettario.aspx
 - Fattura24 → https://www.fattura24.com/prezzi/
-- Fatturazione Italia (BeSmart) → https://www.fatturazioneitalia.it/
+- Fatturazione Italia (BeSmart) → https://fatturazioneitalia.it/prezzi
 - Qonto → https://qonto.com/it/pricing
 - Wise Business → https://wise.com/it/pricing/business
 - Revolut Business → https://www.revolut.com/it-IT/business/business-account-plans/
