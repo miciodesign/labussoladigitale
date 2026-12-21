@@ -68,7 +68,7 @@ Infine una riga sul calendario: tra tre mesi rileggi i testi e aggiorna prezzi e
 
 **Piccola azienda con due o tre persone.** WordPress su Hostinger o SiteGround, con l'assistenza come criterio di scelta: qualcuno dovrà metterci le mani e non sarà sempre la stessa persona. Email con dominio aziendale per tutti dal primo giorno. Un piano di un anno, non di quattro, se il sito lo rifarete quando crescete.
 
-**Chi vende un corso, un libro o un abbonamento.** systeme.io Free: pagina, modulo, email e pagamento nello stesso posto, zero euro finché non superi i 2.000 contatti. Il sito "istituzionale" lo fai dopo, se serve. Quanto ti costa l'insieme degli strumenti lo vedi nel [calcolatore del kit](/quanto-costa-il-tuo-kit-di-strumenti/).
+**Chi vende un corso, un libro o un abbonamento.** systeme.io Free: pagina, modulo, email e pagamento nello stesso posto, zero euro finché non superi i 2.000 contatti. Il sito "istituzionale" lo fai dopo, se serve. Per scegliere dove vendere, i confronti sono nella [guida su come vendere un corso online](/insegnare-quello-che-sai/vendere-corso-online-guida/); quanto ti costa l'insieme degli strumenti lo vedi nel [calcolatore del kit](/quanto-costa-il-tuo-kit-di-strumenti/).
 
 ## Errori da evitare
 

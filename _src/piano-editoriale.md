@@ -24,7 +24,7 @@ Stato: [ ] da scrivere · [x] pubblicato
 - [x] 1 I Fatturare e incassare da partita IVA: software, conto, pagamenti · fatturare-e-incassare
 - [x] 2 I Farsi trovare e vendere senza agenzia: sito, email, CRM · vendere-e-farsi-trovare (pillar)
 - [x] 3 I Organizzare il lavoro da soli o in pochi: firma, moduli, progetti, automazioni · organizzare-il-lavoro (pillar)
-- [x] 4 I Vendere un corso online: piattaforme, costi, margini · insegnare-quello-che-sai (pillar)
+- [x] 4 I Come vendere un corso online: la piattaforma giusta, costi e margini · insegnare-quello-che-sai (pillar)
 - [x] 5 I Lavorare con l'AI senza perdere tempo: gli strumenti che servono davvero · lavorare-con-l-ai (pillar)
 - [x] 6 I Imparare online nel 2026: piattaforme, lingue, certificazioni · imparare (pillar)
 
@@ -33,7 +33,7 @@ Stato: [ ] da scrivere · [x] pubblicato
 - [x] 7 A Miglior software di fatturazione elettronica per forfettari · fatturare-e-incassare · pubblicato 2026-10-19
 - [x] 7b A Lavorare in viaggio senza rischi: VPN ed eSIM a confronto (NordVPN, Surfshark o Proton VPN; Saily, Airalo, Holafly) · organizzare-il-lavoro · confronto onesto, non recensione di un solo prodotto; link ai produttori normali, i link affiliati li applica config.json · pubblicato 2026-10-21
 - [x] 8 A Email marketing per chi parte: MailerLite, Brevo, GetResponse a confronto · vendere-e-farsi-trovare · pubblicato 2026-10-23
-- [x] 10 A Thinkific, Teachable o systeme.io: dove vendere il primo corso · insegnare-quello-che-sai · pubblicato 2026-10-26
+- [x] 10 A Piattaforma per vendere corsi online: Thinkific, Teachable o systeme.io · insegnare-quello-che-sai · pubblicato 2026-10-26
 - [x] 9 A Moduli online: Tally, Typeform, Jotform a confronto · organizzare-il-lavoro · pubblicato 2026-10-28
 - [x] 11 A Trascrivere le riunioni con l'AI: Fireflies, tl;dv e alternative · lavorare-con-l-ai · pubblicato 2026-10-30 (prezzi tl;dv non verificabili: pagina dinamica)
 - [x] 12 A Imparare l'inglese online: Babbel, Preply, italki a confronto · imparare · pubblicato 2026-11-02 (Babbel: prezzo in euro non pubblicato, cifre dalla pagina USA)

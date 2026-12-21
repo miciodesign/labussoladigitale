@@ -23,8 +23,8 @@ Quanto ti resta davvero di un corso venduto online? Dipende dal canone della pia
 
 ## Per approfondire
 
-- [Vendere un corso online: piattaforme, costi, margini](/insegnare-quello-che-sai/vendere-corso-online-guida/): il confronto completo, con le community e i webinar.
-- [Thinkific, Teachable o systeme.io: dove vendere il primo corso](/insegnare-quello-che-sai/thinkific-teachable-systeme-io-primo-corso/): i tre nomi più cercati, con il conto su un corso da 149 €.
+- [Come vendere un corso online: la piattaforma giusta, costi e margini](/insegnare-quello-che-sai/vendere-corso-online-guida/): il confronto completo, con le community e i webinar.
+- [Piattaforma per vendere corsi online: Thinkific, Teachable o systeme.io](/insegnare-quello-che-sai/thinkific-teachable-systeme-io-primo-corso/): i tre nomi più cercati, con il conto su un corso da 149 €.
 - Come scegliamo e verifichiamo i prezzi: [Trasparenza](/trasparenza/).
 
 <script src="/assets/calcolatore-corsi.js" defer></script>

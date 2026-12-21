@@ -63,6 +63,8 @@ Se lavori in proprio, prima di aggiungere un abbonamento somma quelli che paghi 
 
 **Chi vuole imparare l'inglese.** Nessuna delle tre: i corsi di lingua su queste piattaforme sono video, e una lingua si impara parlando. Il confronto tra app e insegnanti online è nell'[articolo su Babbel, Preply e italki](/imparare/imparare-inglese-online-babbel-preply-italki/).
 
+**Chi vuole vendere un corso, non seguirlo.** Qui siamo dalla parte di chi studia. Se invece il corso lo fai tu, il percorso è un altro: la [guida su come vendere un corso online](/insegnare-quello-che-sai/vendere-corso-online-guida/) confronta piattaforme, commissioni e margini.
+
 ## Errori da evitare
 
 - **Pagare Coursera Plus mensile per un corso solo.** Se ti serve un corso, compralo singolo o seguilo in audit; il mensile ha senso solo se studi ogni giorno e finisci in un mese.

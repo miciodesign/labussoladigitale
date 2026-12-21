@@ -1,10 +1,10 @@
 ---
-title: Vendere un corso online: piattaforme, costi, margini
+title: Come vendere un corso online: la piattaforma giusta, costi e margini
 slug: vendere-corso-online-guida
 category: insegnare-quello-che-sai
 date: 2026-10-18
-updated: 2026-12-01
-description: Corso registrato, community o webinar? Piattaforme a confronto con prezzi verificati e un conto economico reale su un corso da 149 €.
+updated: 2026-12-21
+description: Quale piattaforma per vendere corsi online? Corso registrato, community o webinar a confronto, con prezzi verificati e il conto reale di un corso da 149 €.
 pillar: true
 ---
 Sai fare una cosa bene e vuoi insegnarla a pagamento. Il problema non è il contenuto: è capire dove metterlo, quanto ti costa la piattaforma e quanto ti resta in tasca dopo commissioni e abbonamento. Qui trovi i tre modi di vendere formazione online, le piattaforme più usate con i prezzi verificati oggi, e un calcolo concreto su un corso da 149 € con 20 iscritti al mese. Alla fine sai cosa scegliere.

@@ -1,9 +1,9 @@
 ---
-title: Thinkific, Teachable o systeme.io: dove vendere il primo corso
+title: Piattaforma per vendere corsi online: Thinkific, Teachable o systeme.io
 slug: thinkific-teachable-systeme-io-primo-corso
 category: insegnare-quello-che-sai
 date: 2026-10-26
-updated: 2026-12-01
+updated: 2026-12-21
 description: Thinkific, Teachable e systeme.io a confronto per chi vende il primo corso online: prezzi verificati, commissioni e quanto ti resta su un corso da 149 €.
 pillar: false
 ---

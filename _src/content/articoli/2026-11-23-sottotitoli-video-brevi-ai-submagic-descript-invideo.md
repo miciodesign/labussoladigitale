@@ -59,7 +59,7 @@ Prima di aggiungere un abbonamento, somma quelli che hai già: gli strumenti di 
 
 **Forfettario o freelance che pubblica sui social.** Submagic Starter, con pagamento annuale. Carichi il video dal telefono, dopo pochi minuti hai i sottotitoli e il taglio in clip. Se i video superano i 2 minuti o pubblichi più di 15 volte al mese, il Pro; se ti accorgi che il problema è il montaggio, passa a Descript.
 
-**Formatore, consulente, chi registra lezioni e riunioni lunghe.** Descript Hobbyist. Monti tagliando il testo, pulisci l'audio, estrai le clip e i sottotitoli dallo stesso file. Prova il Free per una settimana con una registrazione vera prima di pagare. Se registri le riunioni con un assistente, nell'[articolo sulle trascrizioni](/lavorare-con-l-ai/trascrivere-riunioni-ai-fireflies-tldv/) trovi come si incastrano.
+**Formatore, consulente, chi registra lezioni e riunioni lunghe.** Descript Hobbyist. Monti tagliando il testo, pulisci l'audio, estrai le clip e i sottotitoli dallo stesso file. Prova il Free per una settimana con una registrazione vera prima di pagare. Se le lezioni le vendi, la [guida su come vendere un corso online](/insegnare-quello-che-sai/vendere-corso-online-guida/) dice dove metterle. Se registri le riunioni con un assistente, nell'[articolo sulle trascrizioni](/lavorare-con-l-ai/trascrivere-riunioni-ai-fireflies-tldv/) trovi come si incastrano.
 
 **Piccola società senza nessuno che voglia apparire.** InVideo Starter per i video "spiegone" e di presentazione, sapendo che il risultato ha un'aria da repertorio e che i crediti vanno contati. Per i video con le persone del team, Descript.
 
