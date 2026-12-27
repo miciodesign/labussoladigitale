@@ -123,6 +123,16 @@ def human_date(d: str) -> str:
     return f"{date.day} {months[date.month - 1]} {date.year}"
 
 
+def _plain(htm: str) -> str:
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", htm))).strip()
+
+
+def search_entry(title: str, url: str, desc: str, kind: str, body_html: str) -> dict:
+    heads = [_plain(h) for h in re.findall(r"<h[23][^>]*>(.*?)</h[23]>", body_html, flags=re.S)]
+    intro = _plain(re.sub(r"<(table|h[1-6])[^>]*>.*?</\1>", " ", body_html, flags=re.S))[:400]
+    return {"t": title, "u": url, "d": desc, "k": kind, "h": " | ".join(heads), "x": intro}
+
+
 def write(path: Path, content: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(content, encoding="utf-8")
@@ -243,6 +253,13 @@ def build() -> None:
             **base_ctx, p=p, page_url=p["url"],
             title=f"{p['title']} · {CONFIG['name']}", description=p.get("description", "")))
 
+    # indice della ricerca interna
+    index = [search_entry(a["title"], a["url"], a["description"], a["category_obj"]["name"], a["body"]) for a in articles]
+    index += [search_entry(c["name"], c["url"], c["description"], "Sezione", "") for c in categories]
+    index += [search_entry(p["title"], p["url"], p.get("description", ""), "Pagina", p["body"])
+              for p in pages if p["slug"] not in ("privacy", "contatti")]
+    write(ROOT / "assets" / "ricerca-indice.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")))
+
     # 404
     write(ROOT / "404.html", env.get_template("404.html").render(
         **base_ctx, page_url="/404.html", title=f"Pagina non trovata · {CONFIG['name']}",
@@ -282,7 +299,7 @@ def build() -> None:
         "ErrorDocument 404 /404.html",
         "AddDefaultCharset UTF-8",
         "<IfModule mod_deflate.c>",
-        "  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/xml",
+        "  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml application/xml",
         "</IfModule>",
         "<IfModule mod_expires.c>",
         "  ExpiresActive On",
