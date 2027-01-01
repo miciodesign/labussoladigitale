@@ -17,7 +17,7 @@ Un CRM serve il giorno in cui ti accorgi di non aver più richiamato il cliente 
 
 ## Il confronto in una tabella
 
-| Strumento | Prezzo rilevato (30 novembre 2026, confermato il 1° dicembre) | Per chi | Attenzione a |
+| Strumento | Prezzo rilevato (1° gennaio 2027) | Per chi | Attenzione a |
 | --- | --- | --- | --- |
 | Foglio di calcolo (Google Sheets, Excel) | 0 € | Chi ha meno di 30 trattative aperte e lavora da solo | Nessun promemoria, nessuna storia delle email |
 | HubSpot CRM Free | 0 $, fino a 2 utenti, 1.000 contatti, senza carta e senza scadenza | Chi vuole un CRM completo senza pagare | Lo Starter mostra 7 $/mese per postazione, ma è il prezzo promozionale per nuovi clienti del listino da 20 $ |
@@ -92,7 +92,7 @@ HubSpot, Pipedrive e Bigin pubblicano il listino in dollari e in alcuni casi ada
 
 ## Fonti e prezzi verificati
 
-Prezzi rilevati il 1° dicembre 2026 sulle pagine ufficiali (prima rilevazione: 30 novembre 2026; tutte le cifre di HubSpot, Pipedrive e Bigin confermate), in dollari come pubblicati, IVA esclusa dove indicato dal produttore. HubSpot mostrava lo Starter a 7 $ per postazione come prezzo promozionale per nuovi clienti, con il listino di 20 $ barrato e senza scadenza indicata; le domande frequenti della pagina, lette il 1° dicembre, precisano che i 7 $ per postazione al mese valgono con pagamento annuale anticipato, mentre con fatturazione mensile lo Starter costa 10 $ per postazione al mese (listino 20 $). La pagina non riporta i prezzi del Professional. Pipedrive pubblica solo i prezzi con pagamento annuale. La pagina prezzi di Zoho CRM non mostrava le cifre dei piani a pagamento né il 30 novembre né il 1° dicembre: prezzo non pubblicato.
+Prezzi rilevati il 1° gennaio 2027 sulle pagine ufficiali (prima rilevazione: 30 novembre 2026; controllo precedente: 1° dicembre 2026; tutte le cifre di HubSpot, Pipedrive e Bigin confermate anche questa volta: HubSpot in una copia del 31 dicembre 2026, Pipedrive e Bigin dal vivo), in dollari come pubblicati, IVA esclusa dove indicato dal produttore. HubSpot mostra lo Starter a 7 $ per postazione come prezzo promozionale per nuovi clienti, con il listino di 20 $ barrato e senza scadenza indicata; le domande frequenti della pagina precisano che i 7 $ per postazione al mese valgono con pagamento annuale anticipato, mentre con fatturazione mensile lo Starter costa 10 $ per postazione al mese (listino 20 $). La pagina non riporta i prezzi del Professional. Pipedrive pubblica solo i prezzi con pagamento annuale. La pagina prezzi di Zoho CRM non mostra le cifre dei piani a pagamento (30 novembre, 1° dicembre 2026 e 1° gennaio 2027): prezzo non pubblicato.
 
 - HubSpot → https://www.hubspot.com/pricing/crm
 - Pipedrive → https://www.pipedrive.com/en/pricing

@@ -14,7 +14,7 @@ Le funzioni che contano sono quattro, e le hanno tutti e tre: una cassaforte cif
 
 ## Il confronto in una tabella
 
-| Strumento | Piano gratuito | Prezzo rilevato (25 dicembre 2026) | Team piccolo | Attenzione a |
+| Strumento | Piano gratuito | Prezzo rilevato (1° gennaio 2027) | Team piccolo | Attenzione a |
 | --- | --- | --- | --- | --- |
 | [Bitwarden](https://bitwarden.com/) | Sì: password e dispositivi illimitati, 1 utente; cassaforte condivisa gratuita per 2 persone | Premium 1,65 $/mese, fatturato 19,80 $/anno; Families 3,99 $/mese, 47,88 $/anno, 6 utenti | Teams 4 $/utente/mese annuale; Enterprise 6 $ | Prezzi in dollari, tasse escluse; interfaccia più essenziale |
 | [1Password](https://1password.com/) | No: 14 giorni di prova senza carta | Individual 2,99 $/mese (listino 3,99 $), Families 4,49 $/mese (listino 5,99 $), 5 utenti; fatturazione annuale, sconto del 25% per il primo anno ai nuovi clienti | Teams Starter Pack 21,95 €/mese = 263,40 €/anno fino a 10 persone; Business 7,99 €/utente/mese = 95,88 €/anno | Il prezzo personale sale al listino dal secondo anno; cifre personali solo in dollari |
@@ -81,7 +81,7 @@ Dal punto di vista tecnico è il posto giusto, meglio di un foglio condiviso o d
 
 ## Fonti e prezzi verificati
 
-Prezzi e limiti letti il 25 dicembre 2026 sulle pagine ufficiali. Bitwarden espone i prezzi in dollari con fatturazione annuale e dichiara che le tasse non sono incluse; la pagina prezzi ci è stata servita in una copia del 24 dicembre 2026. 1Password mostra i prezzi personali in dollari con lo sconto del primo anno e quelli per i team anche in euro; la pagina italiana rimandava alla versione inglese. NordPass non mostrava alcuna cifra né sulle pagine personali né su quelle business: dove serve, nel testo c'è scritto "prezzo non pubblicato".
+Prezzi e limiti letti il 25 dicembre 2026 e ricontrollati il 1° gennaio 2027 sulle pagine ufficiali (prezzi rilevati il 1° gennaio 2027, tutti invariati: Bitwarden e 1Password in copie del 31 dicembre 2026; NordPass ancora senza cifre, con la pagina business che ora indica una prova gratuita di 14 giorni). Bitwarden espone i prezzi in dollari con fatturazione annuale e dichiara che le tasse non sono incluse; la pagina prezzi ci è stata servita in una copia del 24 dicembre 2026. 1Password mostra i prezzi personali in dollari con lo sconto del primo anno e quelli per i team anche in euro; la pagina italiana rimandava alla versione inglese. NordPass non mostrava alcuna cifra né sulle pagine personali né su quelle business: dove serve, nel testo c'è scritto "prezzo non pubblicato".
 
 - Bitwarden → https://bitwarden.com/pricing/ (Free; Premium 1,65 $/mese fatturato 19,80 $/anno; Families 3,99 $/mese, 47,88 $/anno, 6 utenti; Teams 4 $ e Enterprise 6 $ per utente al mese con fatturazione annuale; "Pricing shown in USD and based on an annual subscription. Taxes not included"; 5 GB di allegati nei piani a pagamento)
 - Bitwarden, piani → https://bitwarden.com/help/password-manager-plans (limiti del Free e della cassaforte condivisa gratuita per 2 persone; la pagina dichiara di essere aggiornata al 4 giugno 2024)

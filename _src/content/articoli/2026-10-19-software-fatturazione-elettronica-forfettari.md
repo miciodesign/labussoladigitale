@@ -3,7 +3,7 @@ title: Miglior software di fatturazione elettronica per forfettari
 slug: software-fatturazione-elettronica-forfettari
 category: fatturare-e-incassare
 date: 2026-10-19
-updated: 2026-12-01
+updated: 2027-01-01
 description: Fatture in Cloud, Aruba, Fatturazione Italia e Fattura24 a confronto per il regime forfettario: prezzi verificati, bollo, tetto dei ricavi e una scelta netta.
 pillar: false
 ---
@@ -64,7 +64,7 @@ Regola pratica: fai il conto sul secondo anno. Fatture in Cloud e Fattura24 part
 
 **Fatturi tra 50 e 150 volte l'anno, ad aziende e privati.** Fatturazione Italia Start a 49 euro + IVA: bollo, F24 trimestrale, stima delle tasse e soglia sotto controllo, a un prezzo che non cambia. Se il tuo commercialista insiste per Fatture in Cloud perché lo usa con tutti, accontentalo: i 47 euro di differenza dal secondo anno costano meno delle ore che ti farebbe pagare per rincorrerti su un programma che non conosce.
 
-**Sei un professionista sanitario o hai una cassa di categoria.** Fatturazione Italia Pro a 89 euro + IVA, con Sistema TS, cassa e ritenute inclusi e 500 fatture. Con Fatture in Cloud il Sistema TS richiede il piano Premium a 252 euro + IVA.
+**Sei un professionista sanitario o hai una cassa di categoria.** Fatturazione Italia Pro a 89 euro + IVA, con Sistema TS, cassa e ritenute inclusi e 500 fatture. Con Fatture in Cloud il Sistema TS richiede il piano Premium a 300 euro + IVA (erano 252 fino a novembre 2026).
 
 **Fai centinaia di fatture piccole a privati.** Fattura24 Professional: 3.000 documenti e 2 utenti a 120 euro dal secondo anno. Se incassi anche con carta sul momento, guarda prima conto e POS nel [Kit partita IVA](/fatturare-e-incassare/kit-partita-iva/): in alcuni casi il conto business fa già le fatture.
 
@@ -93,7 +93,7 @@ No: con Fatture in Cloud e Fatturazione Italia cambi piano e tieni l'archivio, c
 
 ## Fonti e prezzi verificati
 
-Prezzi rilevati il 1° dicembre 2026 sulle pagine ufficiali (prima rilevazione: 19 ottobre 2026), IVA esclusa dove non indicato diversamente. La pagina prezzi di Fatturazione Italia e il listino dei moduli aggiuntivi di Aruba, non leggibili il 1° novembre, questa volta si sono aperti e confermano tutte le cifre del 19 ottobre.
+Prezzi rilevati il 1° gennaio 2027 sulle pagine ufficiali (prima rilevazione: 19 ottobre 2026; controlli precedenti: 1° novembre e 1° dicembre 2026), IVA esclusa dove non indicato diversamente. In questo controllo Fatture in Cloud ha alzato il piano Premium da 252 a 300 € + IVA l'anno (lo Standard, che qui non confrontiamo, da 144 a 168 €); Forfettari, Aruba, Fatturazione Italia e Fattura24 sono invariati. Le pagine di Fatture in Cloud e Fattura24 ci sono state servite in copie del 31 dicembre 2026; Aruba e Fatturazione Italia sono state lette dal vivo (la pagina Aruba dedicata ai forfettari in una copia del 19 ottobre 2026). Fatturazione Italia ha aggiunto piani per il regime ordinario (Start con IVA 89 €, Pro con IVA 129 € + IVA l'anno) che non riguardano i forfettari.
 
 - Fatture in Cloud → https://www.fattureincloud.it/costo/ e https://www.fattureincloud.it/forfettari/
 - Aruba Fatturazione Elettronica → https://www.aruba.it/listino-fatturazione-elettronica.aspx e https://www.pec.it/fatturazione-elettronica-regime-forfettario.aspx

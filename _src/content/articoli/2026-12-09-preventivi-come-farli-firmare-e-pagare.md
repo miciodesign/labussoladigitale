@@ -102,7 +102,7 @@ Sì, ed è l'uso migliore: con PandaDoc Business l'incasso è dentro il document
 
 ## Fonti e prezzi verificati
 
-Prezzi, limiti e commissioni letti il 9 dicembre 2026 sulle pagine ufficiali, IVA e tasse escluse dove indicato.
+Prezzi, limiti e commissioni letti il 9 dicembre 2026 e ricontrollati il 1° gennaio 2027 sulle pagine ufficiali (prezzi rilevati il 1° gennaio 2027), IVA e tasse escluse dove indicato. Nel controllo del 1° gennaio tutte le cifre sono confermate: Fatture in Cloud in una copia del 31 dicembre 2026, Youtrust in una copia del 31 dicembre 2026, PandaDoc e SumUp dal vivo (PandaDoc espone di nuovo lo Starter a 19 $ annuale e 35 $ mensile). Stripe è stato letto sul listino Italia in inglese (https://stripe.com/en-it/pricing), dove la voce sulle carte internazionali (3,15 % + 0,25 €, più 2 % di conversione) non compariva nel testo letto: la lasciamo come al 9 dicembre, non riconfermata.
 
 - Fatture in Cloud → https://www.fattureincloud.it/costo/ (prezzi + IVA, fatturati annualmente; Forfettari 48 € il primo anno e 96 € dal secondo; Standard 168 €/anno; limite di 100 documenti attivi e passivi l'anno per entrambi; preventivi elencati tra le funzioni; costi amministrativi 1 € + IVA con carta o PayPal, 2,50 € + IVA con bonifico, a ogni pagamento annuale; prova 31 giorni)
 - PandaDoc → https://www.pandadoc.com/pricing/ (prezzi in dollari, tasse escluse; Starter 19 $ e Business 49 $ per utente al mese con pagamento annuale nella tabella dei piani, 35 e 65 $ mensili nelle domande frequenti della pagina; il 1° dicembre 2026 la stessa pagina mostrava lo Starter a 25 $ annuale e 45 $ mensile; prova 14 giorni)

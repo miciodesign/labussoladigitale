@@ -17,7 +17,7 @@ Se ogni giorno rispondi alle stesse dieci domande nei messaggi di Instagram o su
 
 ## Il confronto in una tabella
 
-| Strumento | Prezzo rilevato (16 dicembre 2026) | Per chi | Attenzione a |
+| Strumento | Prezzo rilevato (1° gennaio 2027; respond.io: 16 dicembre 2026) | Per chi | Attenzione a |
 | --- | --- | --- | --- |
 | Manychat | Free (25 contatti attivi, 2 canali); Essential 17 $/mese o 14 $ con pagamento annuale (168 $), 250 contatti; Pro 39 $/mese o 29 $ annuale (348 $), 2.500 contatti, 3 canali; Business 99 $/69 $, 7.500 contatti | Chi vende da Instagram e vuole automatizzare commenti, storie e messaggi | WhatsApp solo dal Pro; oltre i contatti inclusi paghi 0,05 $ a contatto nel Pro mensile; tasse escluse; dollari |
 | Chatfuel | Business S 18 $/mese con pagamento annuale (216 $), prezzo mensile non pubblicato in pagina, 20 $ di crediti AI al mese; Business M 40,50 $ e L 81 $ nella stessa vista; nessun piano gratuito | Chi vuole un bot con l'AI che risponde su Instagram, WhatsApp, Facebook e TikTok pagando a consumo | Le risposte del bot consumano crediti (circa 0,0093 $ l'una); i modelli WhatsApp costano la tariffa Meta più il 10%; durata della prova non indicata; dollari |
@@ -90,10 +90,10 @@ Tutti e quattro gestiscono flussi in italiano, perché i testi li scrivi tu. Le 
 
 ## Fonti e prezzi verificati
 
-Prezzi rilevati il 16 dicembre 2026 sulle pagine ufficiali, tutti in dollari; nessuna pagina mostra il prezzo in euro. Manychat scrive che i prezzi non includono le tasse e che il prezzo finale dipende dal paese di fatturazione; Chatfuel, Tidio e respond.io non indicano l'IVA. Chatfuel: prezzo mensile del Business S non leggibile in pagina, durata della prova non indicata. Tidio: Instagram e WhatsApp confermati solo nel Growth. Le tariffe dei messaggi WhatsApp per l'Italia non sono state lette: la pagina Meta rimanda a un listino separato in euro. Wati non è in tabella perché la sua pagina prezzi non è stata verificata dal vivo.
+Prezzi rilevati il 16 dicembre 2026 e ricontrollati il 1° gennaio 2027 sulle pagine ufficiali (prezzi rilevati il 1° gennaio 2027), tutti in dollari; nessuna pagina mostra il prezzo in euro. Nel controllo del 1° gennaio Manychat e Chatfuel (dal vivo) e Tidio (copia del 31 dicembre 2026) sono invariati (Manychat ha in più un piano Advanced a 139 $/mese annuale, non citato); respond.io ci è stato servito solo in una copia del 27 ottobre 2026, con Starter 79 $ e Growth 159 $ ma senza i dettagli su utenti e contatti: le sue cifre restano quelle del 16 dicembre, non riconfermate. Manychat scrive che i prezzi non includono le tasse e che il prezzo finale dipende dal paese di fatturazione; Chatfuel, Tidio e respond.io non indicano l'IVA. Chatfuel: prezzo mensile del Business S non leggibile in pagina, durata della prova non indicata. Tidio: Instagram e WhatsApp confermati solo nel Growth. Le tariffe dei messaggi WhatsApp per l'Italia non sono state lette: la pagina Meta rimanda a un listino separato in euro. Wati non è in tabella perché la sua pagina prezzi non è stata verificata dal vivo.
 
 - Manychat → https://manychat.com/pricing
 - Chatfuel → https://chatfuel.com/pricing
 - Tidio → https://www.tidio.com/pricing
-- respond.io → https://respond.io/pricing
+- respond.io → https://respond.io/pricing (il 1° gennaio 2027 servita solo in una copia del 27 ottobre 2026)
 - Meta, prezzi della piattaforma WhatsApp Business → https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing (regole per messaggio; listino per paese non letto)

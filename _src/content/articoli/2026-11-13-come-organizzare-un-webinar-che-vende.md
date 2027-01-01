@@ -16,9 +16,9 @@ Il titolo è una promessa concreta. "Come fare marketing" non iscrive nessuno; "
 
 ## Passo 2. Scegli lo strumento in base ai numeri
 
-Quattro opzioni coprono tutti i casi di chi parte. Prezzi rilevati il 1° dicembre 2026 (prima rilevazione: 13 novembre 2026); Zoom e WebinarJam li pubblicano in dollari, Livestorm in euro.
+Quattro opzioni coprono tutti i casi di chi parte. Prezzi rilevati il 1° gennaio 2027 (prima rilevazione: 13 novembre 2026; Livestorm: 1° dicembre 2026); Zoom e WebinarJam li pubblicano in dollari, Livestorm in euro.
 
-| Strumento | Prezzo rilevato | Partecipanti e durata | Per chi |
+| Strumento | Prezzo rilevato (1° gennaio 2027) | Partecipanti e durata | Per chi |
 | --- | --- | --- | --- |
 | **Zoom Workplace Pro** | 14,16 $/utente al mese con fatturazione annuale, 16,99 $ mensile; piano Basic gratuito | 100 partecipanti; 30 ore per riunione (40 minuti sul Basic) | Chi fa i primi webinar con poche decine di iscritti |
 | **Zoom Webinars** | 66,67 $/mese con fatturazione annuale, 89 $ mensile | Fino a 500 partecipanti; iscrizione, domande scritte, pubblico senza video | Chi ha già un pubblico e vuole il formato webinar vero |
@@ -97,14 +97,14 @@ Se lo ripeti e incassi con regolarità è un'attività abituale e serve la parti
 
 ## Fonti e prezzi verificati
 
-Tutte le pagine sono state aperte il 13 novembre 2026 e riaperte il 1° dicembre 2026 (prezzi rilevati il 1° dicembre 2026, tutti invariati). Zoom e WebinarJam pubblicano i prezzi in dollari, Livestorm e Stripe in euro.
+Tutte le pagine sono state aperte il 13 novembre 2026 e riaperte il 1° dicembre 2026 e il 1° gennaio 2027 (prezzi rilevati il 1° gennaio 2027, tutti invariati; Livestorm non era apribile e resta alle cifre del 1° dicembre 2026; MailerLite letto in una copia del 31 dicembre 2026). Zoom e WebinarJam pubblicano i prezzi in dollari, Livestorm e Stripe in euro.
 
 - Zoom Workplace (piani Basic e Pro) → https://zoom.us/pricing
 - Zoom Webinars → https://zoom.us/pricing/events (capacità fino a 500 partecipanti indicata su https://www.zoom.com/en/products/webinars/)
-- Livestorm → https://livestorm.co/pricing (la pagina mostra il prezzo unitario di 2,50 € e il selettore dei crediti, non il totale del pacchetto: 1.000 € per 400 crediti è un calcolo nostro)
-- WebinarJam → https://home.webinarjam.com/pricing (il 1° dicembre 2026, il giorno dopo il Cyber Monday, era in corso una promozione su pacchetti con EverWebinar in scadenza il 3 dicembre; i prezzi dei piani singoli restano quelli riportati e non l'abbiamo recepita)
+- Livestorm → https://livestorm.co/pricing (non apribile il 1° gennaio 2027: cifre del 1° dicembre 2026; la pagina mostra il prezzo unitario di 2,50 € e il selettore dei crediti, non il totale del pacchetto: 1.000 € per 400 crediti è un calcolo nostro)
+- WebinarJam → https://webinarjam.com/pricing/ (il 1° gennaio 2027 letta su questo indirizzo, copia di quel giorno, perché https://home.webinarjam.com/pricing non era apribile; cifre invariate; la promozione Cyber Monday vista il 1° dicembre 2026 non c'è più)
 - MailerLite → https://mailerlite.com/pricing (limiti del piano Free e prezzo di partenza del piano Comfort; i prezzi per fascia di contatti sono in una pagina dinamica; il 1° dicembre 2026 era attiva una promozione con codice LITEFRIDAY26, −26% sui soli piani annuali fino al 18 dicembre 2026, che non tocca i prezzi di partenza citati)
 - Stripe (listino Italia) → https://stripe.com/it/pricing (il 1° dicembre 2026 verificato sulla versione in inglese del listino Italia, https://stripe.com/en-it/pricing, con le stesse cifre)
-- systeme.io → https://systeme.io/pricing (pagina non raggiungibile dai nostri sistemi il 13 novembre 2026; letta il 1° dicembre 2026: piano Free e Startup a 17 $/mese confermati)
+- systeme.io → https://systeme.io/pricing (pagina non raggiungibile dai nostri sistemi il 13 novembre 2026; letta il 1° dicembre 2026 e il 1° gennaio 2027, copia del 31 dicembre: piano Free e Startup a 17 $/mese confermati)
 
 Come scegliamo e verifichiamo gli strumenti lo spieghiamo nella pagina [Trasparenza](/trasparenza/).

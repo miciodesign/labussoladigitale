@@ -17,7 +17,7 @@ I prezzi sono in dollari perché i tre produttori li pubblicano così; in euro l
 
 ## Il confronto in una tabella
 
-| Strumento | Prezzo rilevato (1° dicembre 2026) | Commissione piattaforma | Prova gratuita | Attenzione a |
+| Strumento | Prezzo rilevato (1° gennaio 2027; Mighty Networks: 1° dicembre 2026) | Commissione piattaforma | Prova gratuita | Attenzione a |
 | --- | --- | --- | --- | --- |
 | Skool | Hobby 9 $/mese; Pro 99 $/mese (annuale: "2 mesi gratis", importi non mostrati) | 10% sull'Hobby; 2,9% sul Pro | Sì: la pagina indica 14 giorni | Il 10% dell'Hobby pesa più del canone già con poche decine di iscritti |
 | Circle | Professional 89 $/mese; Business 199 $/mese; Scale 419 $/mese; tutti con fatturazione annuale (prezzo mensile non pubblicato) | 2% sul Professional; 1% su Business e Scale; 0,5% sul piano Plus a preventivo | Sì: 14 giorni senza carta | Si paga l'anno in anticipo; email agli iscritti a parte (Email Hub, prezzo non pubblicato) |
@@ -100,10 +100,10 @@ Per i primi mesi può bastare, con un link di pagamento esterno e un po' di lavo
 
 ## Fonti e prezzi verificati
 
-Prezzi, limiti e commissioni letti l'11 novembre 2026 e ricontrollati il 1° dicembre 2026 sulle pagine prezzi ufficiali (prezzi rilevati il 1° dicembre 2026).
+Prezzi, limiti e commissioni letti l'11 novembre 2026 e ricontrollati il 1° dicembre 2026 e il 1° gennaio 2027 sulle pagine prezzi ufficiali (prezzi rilevati il 1° gennaio 2027). Nel controllo del 1° gennaio Circle è confermato (copia del 31 dicembre 2026, banner Black Friday sparito); Skool ci è stato servito solo in una copia del 27 ottobre 2026, con le stesse cifre, quindi non riconfermato; la pagina di Mighty Networks non era apribile: le sue cifre restano quelle del 1° dicembre 2026.
 
-- Skool → https://www.skool.com/pricing (importi annuali non mostrati sulla pagina: "2 mesi gratis"; durata della prova gratuita indicata nella descrizione della pagina)
-- Circle → https://circle.so/pricing (prezzi con fatturazione annuale, IVA esclusa; prezzo mensile non pubblicato; dal 1° dicembre 2026 l'Email Hub non ha più un prezzo pubblicato sopra i 100 contatti, dove l'11 novembre indicava 99 $/mese per 10.000 contatti; lo stesso giorno un banner annunciava uno sconto Black Friday "fino al 30%" senza cifre né scadenza, che non abbiamo recepito)
-- Mighty Networks → https://www.onmighty.com/pricing (l'indirizzo precedente, https://www.mightynetworks.com/pricing, reindirizza qui; il 1° dicembre 2026 il listino era cambiato rispetto all'11 novembre: i piani Launch 79 $/mese o 950 $/anno, Scale 179 $ e Growth 354 $ sono sostituiti da Starter 79 $, Momentum 209 $ e Path to Pro 419 $ al mese, tutti solo con fatturazione annuale; importi annuali totali non mostrati: "2 mesi gratis")
+- Skool → https://www.skool.com/pricing (il 1° gennaio 2027 servita solo in una copia del 27 ottobre 2026, con le stesse cifre; importi annuali non mostrati sulla pagina: "2 mesi gratis"; durata della prova gratuita indicata nella descrizione della pagina)
+- Circle → https://circle.so/pricing (copia del 31 dicembre 2026, cifre invariate; prezzi con fatturazione annuale, IVA esclusa; prezzo mensile non pubblicato; dal 1° dicembre 2026 l'Email Hub non ha più un prezzo pubblicato sopra i 100 contatti, dove l'11 novembre indicava 99 $/mese per 10.000 contatti; lo stesso giorno un banner annunciava uno sconto Black Friday "fino al 30%" senza cifre né scadenza, che non abbiamo recepito)
+- Mighty Networks → https://www.onmighty.com/pricing (non apribile il 1° gennaio 2027: cifre del 1° dicembre 2026; l'indirizzo precedente, https://www.mightynetworks.com/pricing, reindirizza qui; il 1° dicembre 2026 il listino era cambiato rispetto all'11 novembre: i piani Launch 79 $/mese o 950 $/anno, Scale 179 $ e Growth 354 $ sono sostituiti da Starter 79 $, Momentum 209 $ e Path to Pro 419 $ al mese, tutti solo con fatturazione annuale; importi annuali totali non mostrati: "2 mesi gratis")
 
 Come scegliamo e verifichiamo gli strumenti lo spieghiamo nella pagina [Trasparenza](/trasparenza/).

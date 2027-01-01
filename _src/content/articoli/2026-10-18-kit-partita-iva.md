@@ -3,7 +3,7 @@ title: Kit per chi apre partita IVA: gli strumenti da avere il primo mese
 slug: kit-partita-iva
 category: fatturare-e-incassare
 date: 2026-10-18
-updated: 2026-12-01
+updated: 2027-01-01
 description: Cosa serve davvero a chi apre partita IVA in Italia, in ordine di priorità: fatturazione elettronica, conto, POS, preventivi e firma. Prezzi verificati e scelte nette.
 pillar: true
 ---
@@ -27,7 +27,7 @@ I criteri per scegliere sono pochi: il costo annuo reale (non il prezzo promozio
 
 | Strumento | Prezzo rilevato (1° dicembre 2026) | Per chi | Attenzione a |
 | --- | --- | --- | --- |
-| **Fatture in Cloud** (fatturazione) | Forfettari 4 €/mese il primo anno (48 € + IVA), poi 8 €/mese; Standard 12 €/mese (144 € + IVA/anno) | Forfettari e professionisti che vogliono un'app completa | Il prezzo raddoppia dal secondo anno sul piano Forfettari |
+| **Fatture in Cloud** (fatturazione) | Forfettari 4 €/mese il primo anno (48 € + IVA), poi 8 €/mese; Standard 14 €/mese (168 € + IVA/anno) | Forfettari e professionisti che vogliono un'app completa | Il prezzo raddoppia dal secondo anno sul piano Forfettari |
 | **Aruba Fatturazione Elettronica** | 1 € + IVA per i primi 3 mesi, poi 29,90 € + IVA/anno | Chi vuole spendere il minimo e fa poche fatture | Moduli extra (incassi, documenti) a pagamento |
 | **Fattura24** | Professional 4 €/mese il primo anno (48 € + IVA), rinnovo 120 € + IVA/anno | Chi vuole preventivi, ordini e DDT nello stesso posto | Il rinnovo costa più del doppio del primo anno |
 | **Qonto** (conto) | Starter 0 €; Basic 9 €/mese + IVA (addebito annuale) | Chi vuole un conto business italiano con IBAN IT | Il piano gratuito ha 5 bonifici al mese e solo carta virtuale |
@@ -42,11 +42,11 @@ I criteri per scegliere sono pochi: il costo annuo reale (non il prezzo promozio
 
 ### Fatturazione elettronica: Fatture in Cloud, Aruba, Fattura24
 
-**Fatture in Cloud** è il software che consiglierei alla maggior parte di chi parte. Il piano Forfettari costa 4 € al mese il primo anno (48 € + IVA), poi sale a 8 € al mese (96 € + IVA l'anno); il piano Standard, per chi è in regime ordinario e deve gestire l'IVA in fattura, costa 12 € al mese (144 € + IVA l'anno). Hai 31 giorni di prova senza carta. Il vero vantaggio è l'ecosistema: preventivi, note di credito, incassi, app mobile, e l'accesso per il commercialista. Lo svantaggio è che il prezzo del primo anno è un'esca: calcola sempre il costo a regime.
+**Fatture in Cloud** è il software che consiglierei alla maggior parte di chi parte. Il piano Forfettari costa 4 € al mese il primo anno (48 € + IVA), poi sale a 8 € al mese (96 € + IVA l'anno); il piano Standard, per chi è in regime ordinario e deve gestire l'IVA in fattura, costa 14 € al mese (168 € + IVA l'anno; fino a novembre 2026 erano 12 € e 144 €). Hai 31 giorni di prova senza carta. Il vero vantaggio è l'ecosistema: preventivi, note di credito, incassi, app mobile, e l'accesso per il commercialista. Lo svantaggio è che il prezzo del primo anno è un'esca: calcola sempre il costo a regime.
 
 **Aruba Fatturazione Elettronica** è la scelta minimalista: 1 € + IVA per i primi tre mesi, poi 29,90 € + IVA l'anno. Fa l'essenziale (invio, ricezione, conservazione a norma) e lo fa bene. Se fai dieci fatture l'anno a clienti fissi, è difficile spendere meglio. Se invece vuoi preventivi, solleciti e incassi integrati, i moduli aggiuntivi sono a pagamento e il risparmio si assottiglia.
 
-**Fattura24** sta nel mezzo: il piano Professional costa 4 € al mese il primo anno (48 € + IVA) e include preventivi, ordini e DDT fino a 3.000 documenti l'anno. Attenzione al rinnovo: dal secondo anno sono 120 € + IVA, cioè più di Fatture in Cloud Standard. Ha senso se usi davvero le funzioni di ciclo attivo e passivo; altrimenti no.
+**Fattura24** sta nel mezzo: il piano Professional costa 4 € al mese il primo anno (48 € + IVA) e include preventivi, ordini e DDT fino a 3.000 documenti l'anno. Attenzione al rinnovo: dal secondo anno sono 120 € + IVA, cioè più del piano Forfettari di Fatture in Cloud e poco meno del suo Standard. Ha senso se usi davvero le funzioni di ciclo attivo e passivo; altrimenti no.
 
 Vale per tutti e tre: se sei forfettario, scegli il piano che non gestisce l'IVA (costa meno) e verifica che applichi in automatico il bollo da 2 € sopra i 77,47 €. Se sei in ordinario, ti serve il piano con IVA e il commercialista ti chiederà quasi certamente l'accesso diretto.
 
@@ -121,17 +121,17 @@ Sì. Le fatture già inviate restano nel Sistema di Interscambio e i principali 
 
 ## Fonti e prezzi verificati
 
-Tutti i prezzi sono stati rilevati il 1° dicembre 2026 sulle pagine ufficiali (prima rilevazione: 18 ottobre 2026). In questo controllo la pagina dei piani di Revolut Business non era apribile, come già il 1° novembre: per Revolut le cifre restano quelle del 18 ottobre. La pagina tariffe di Wise, non leggibile il 1° novembre, questa volta si è aperta e conferma le cifre. La pagina prezzi di Tally non era apribile: il nuovo prezzo del piano Pro (29 USD al mese, 290 USD l'anno) è stato letto sulle pagine di aiuto ufficiali di Tally. La pagina prezzi italiana di Youtrust non era apribile: le cifre sono confermate sulla pagina prezzi ufficiale in inglese, che le espone in euro. Le commissioni di Stripe sono state lette sul listino Italia in inglese (https://stripe.com/en-it/pricing), identico a quello italiano.
+Tutti i prezzi sono stati rilevati il 1° gennaio 2027 sulle pagine ufficiali (prima rilevazione: 18 ottobre 2026; controlli precedenti: 1° novembre e 1° dicembre 2026). In questo controllo Fatture in Cloud ha alzato il piano Standard da 12 a 14 € al mese (da 144 a 168 € + IVA l'anno). La pagina dei piani di Revolut Business, non apribile nei due controlli precedenti, questa volta si è aperta (copia del 31 dicembre 2026) e conferma le cifre. Le pagine di Fatture in Cloud, Fattura24, Qonto e Youtrust ci sono state servite in copie del 31 dicembre 2026; quella di Wise Business in una copia del 23 ottobre 2026, quindi le sue cifre non sono riconfermate al 1° gennaio. Typeform, PandaDoc e SumUp sono stati letti dal vivo. Le commissioni di Stripe sono state lette sul listino Italia in inglese (https://stripe.com/en-it/pricing), dove la voce sulle carte internazionali (3,15% + 0,25 €) non compariva nel testo letto: la lasciamo come al 1° dicembre, non riconfermata.
 
 - Fatture in Cloud → https://www.fattureincloud.it/costo/
 - Aruba Fatturazione Elettronica → https://www.pec.it/fatturazione-elettronica.aspx
 - Fattura24 → https://www.fattura24.com/prezzi/
 - Qonto → https://qonto.com/it/pricing
 - Wise Business → https://wise.com/it/pricing/business
-- Revolut Business → https://www.revolut.com/it-IT/business/business-account-plans/
+- Revolut Business → https://www.revolut.com/it-IT/business/business-account-plans/ (copia del 31 dicembre 2026)
 - SumUp (lettori e commissioni) → https://www.sumup.com/it-it/panoramica-lettori/
 - SumUp (pagamenti via link) → https://www.sumup.com/it-it/pagamenti-via-link/
 - Stripe → https://stripe.com/it/pricing
-- Tally → https://tally.so/pricing (il 1° dicembre non apribile; prezzi letti su https://tally.so/help/plans-and-pricing e https://tally.so/help/tally-pro)
+- Tally → https://tally.so/pricing (il 1° gennaio 2027 la pagina ci è stata servita in una copia del 31 dicembre 2026 che mostra ancora Pro a 24 $ e Business a 74 $, mentre le pagine di aiuto ufficiali https://tally.so/help/plans-and-pricing e https://tally.so/help/tally-pro indicano 29 $/mese e 290 $/anno: lasciamo 29 $ e lo ricontrolliamo al prossimo controllo)
 - Typeform → https://www.typeform.com/pricing/
 - Youtrust (Yousign) → https://youtrust.com/it-it/prezzi-app (il 1° dicembre non apribile; cifre confermate su https://youtrust.com/pricing-application)

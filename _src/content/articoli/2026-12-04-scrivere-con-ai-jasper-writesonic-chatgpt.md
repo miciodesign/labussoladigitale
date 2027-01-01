@@ -17,7 +17,7 @@ Scrivere è la cosa che l'AI fa meglio e quella per cui si spende peggio. Da una
 
 ## Il confronto in una tabella
 
-| Strumento | Prezzo rilevato (4 dicembre 2026) | Per chi | Attenzione a |
+| Strumento | Prezzo rilevato (1° gennaio 2027; Writesonic: 4 dicembre 2026) | Per chi | Attenzione a |
 | --- | --- | --- | --- |
 | ChatGPT | Free; Plus 20 $/mese secondo il centro assistenza OpenAI; la pagina prezzi non mostra cifre | Chi vuole un solo strumento per testo, immagini e voce | Prezzi di Go e Pro non pubblicati in pagina; dollari |
 | Claude | Free; Pro 20 $/mese, 17 $/mese con 200 $ anticipati l'anno; Max 100 $/mese | Chi scrive testi lunghi e lavora su documenti | Dollari, tasse escluse |
@@ -86,10 +86,10 @@ Un Project su Claude (fino a 5 nel piano Free) o un Gem su Gemini: carichi i tuo
 
 ## Fonti e prezzi verificati
 
-Prezzi rilevati il 4 dicembre 2026 sulle pagine ufficiali, tutti in dollari. Jasper applica il cambio Stripe al momento dell'acquisto; Claude scrive che i prezzi non includono le tasse; le altre pagine non indicano l'IVA. La pagina prezzi di ChatGPT non mostrava cifre: il prezzo del Plus viene dal centro assistenza OpenAI. Writesonic: prima verifica riuscita dopo le pagine non apribili del 1° novembre e del 1° dicembre; il prezzo mensile non è stampato e i circa 99 dollari sono ricavati dal risparmio annuale dichiarato e dalla descrizione della pagina.
+Prezzi rilevati il 4 dicembre 2026 e ricontrollati il 1° gennaio 2027 sulle pagine ufficiali (prezzi rilevati il 1° gennaio 2027), tutti in dollari. Nel controllo del 1° gennaio Claude (copia di quel giorno), Gemini (copia del 4 dicembre 2026) e Jasper (copia del 1° gennaio 2027) sono invariati; Claude ha aggiunto un piano Ultra a 200 $/mese, non citato; la pagina prezzi di ChatGPT continua a non mostrare cifre; la pagina prezzi di Writesonic non era apribile, quindi le sue cifre restano quelle del 4 dicembre 2026. Jasper applica il cambio Stripe al momento dell'acquisto; Claude scrive che i prezzi non includono le tasse; le altre pagine non indicano l'IVA. La pagina prezzi di ChatGPT non mostrava cifre: il prezzo del Plus viene dal centro assistenza OpenAI. Writesonic: prima verifica riuscita dopo le pagine non apribili del 1° novembre e del 1° dicembre; il prezzo mensile non è stampato e i circa 99 dollari sono ricavati dal risparmio annuale dichiarato e dalla descrizione della pagina.
 
 - OpenAI, ChatGPT → https://chatgpt.com/pricing/ (nessuna cifra visibile) e https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
 - Anthropic, Claude → https://claude.com/pricing
 - Google, Gemini → https://gemini.google/subscriptions/
 - Jasper → https://www.jasper.ai/pricing (tabella crediti delle funzioni a consumo non verificata)
-- Writesonic → https://writesonic.com/pricing
+- Writesonic → https://writesonic.com/pricing (non apribile il 1° gennaio 2027)

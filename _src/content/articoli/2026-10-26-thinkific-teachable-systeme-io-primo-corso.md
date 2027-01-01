@@ -17,7 +17,7 @@ Tutti i prezzi sono in dollari, perché i tre produttori li pubblicano così: in
 
 ## Il confronto in una tabella
 
-| Strumento | Prezzo rilevato (1° dicembre 2026) | Commissione piattaforma | Piano gratuito | Attenzione a |
+| Strumento | Prezzo rilevato (1° gennaio 2027) | Commissione piattaforma | Piano gratuito | Attenzione a |
 | --- | --- | --- | --- | --- |
 | systeme.io | Free 0 $; Startup 17 $/mese; Webinar 47 $/mese; Unlimited 97 $/mese (annuale: 2 mesi gratis, importi non mostrati sulla pagina) | 0% su tutti i piani | Sì: 1 corso, 500 studenti, 2.000 contatti, 3 funnel | Interfaccia meno curata, player video essenziale |
 | Teachable | Starter 39 $/mese o 29 $/mese annuale; Builder 89 $/mese o 69 $/mese annuale; Growth 189 $/mese o 139 $/mese annuale | 7,5% sullo Starter; 0% da Builder in su (con Teachable Payments) | No; prova gratuita di 7 giorni (i 30 giorni in pagina sono la garanzia di rimborso) | Il 7,5% dello Starter, 5 prodotti al massimo |
@@ -109,11 +109,11 @@ Se vendi in modo continuativo, sì. Un corso in catalogo che chiunque può compr
 
 ## Fonti e prezzi verificati
 
-Prezzi, limiti e commissioni letti il 26 ottobre 2026 e ricontrollati il 1° novembre e il 1° dicembre 2026 sulle pagine ufficiali (prezzi rilevati il 1° dicembre 2026).
+Prezzi, limiti e commissioni letti il 26 ottobre 2026 e ricontrollati il 1° novembre, il 1° dicembre 2026 e il 1° gennaio 2027 sulle pagine ufficiali (prezzi rilevati il 1° gennaio 2027, tutti invariati: systeme.io, Teachable e Thinkific su copie del 31 dicembre 2026, BusinessinCloud dal vivo).
 
 - systeme.io → https://systeme.io/pricing (importi annuali non mostrati sulla pagina: "2 mesi gratis")
-- Teachable → https://teachable.com/pricing (il 1° dicembre 2026, il giorno dopo il Cyber Monday, la pagina mostrava una promozione Black Friday a −40% per 6 mesi su Builder e Growth, senza scadenza indicata; i prezzi di listino restano quelli riportati e non abbiamo recepito la promozione)
+- Teachable → https://teachable.com/pricing (il 1° dicembre 2026 la pagina mostrava una promozione Black Friday a −40% per 6 mesi su Builder e Growth; il 1° gennaio 2027, copia del 31 dicembre, al suo posto c'è "3 mesi al prezzo di 1" sulla prova mensile, senza scadenza; i prezzi di listino restano quelli riportati)
 - Thinkific → https://www.thinkific.com/pricing/ (commissione di gateway per Stripe e PayPal non pubblicata sulla pagina)
-- BusinessinCloud → https://www.businessincloud.co/it/pricing (pagina prezzi ufficiale, letta il 1° novembre e il 1° dicembre 2026; prezzi al netto dell'IVA; la durata della prova gratuita non è più indicata in pagina)
+- BusinessinCloud → https://www.businessincloud.co/it/pricing (pagina prezzi ufficiale, letta il 1° novembre, il 1° dicembre 2026 e il 1° gennaio 2027; dal 1° gennaio compaiono anche pacchetti trimestrali scontati, 97/197/297 €, senza scadenza; prezzi al netto dell'IVA; la durata della prova gratuita non è più indicata in pagina)
 
 Come scegliamo e verifichiamo gli strumenti lo spieghiamo nella pagina [Trasparenza](/trasparenza/).

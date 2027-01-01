@@ -20,14 +20,14 @@ Il resto (la dashboard, il CRM fatto in casa, il tracker delle abitudini) è que
 
 ## Passo 2. Scegli uno strumento per famiglia
 
-Prezzi in dollari, tasse escluse, letti il 21 dicembre 2026 (Trello e Todoist su una copia del 20 dicembre delle pagine ufficiali).
+Prezzi in dollari, tasse escluse, letti il 21 dicembre 2026 e ricontrollati il 1° gennaio 2027 sulle pagine ufficiali, tutti invariati.
 
-| Se in Notion usavi soprattutto | Passa a | Prezzo rilevato (21 dicembre 2026) | Attenzione a |
+| Se in Notion usavi soprattutto | Passa a | Prezzo rilevato (1° gennaio 2027) | Attenzione a |
 | --- | --- | --- | --- |
 | Appunti, procedure, documenti | [Obsidian](https://obsidian.md/) | Gratis senza limiti, anche per lavoro; licenza commerciale facoltativa 50 $/utente/anno; Sync 4 $/mese annuale (5 $ mensile) | File sul tuo computer: senza Sync o un tuo cloud il telefono non li vede; niente modifica a più mani |
 | Cose da fare con una data | [Todoist](https://www.todoist.com/) | Beginner gratis: 5 progetti personali, 3 filtri; Pro 5 $/mese annuale (60 $/anno) o 7 $ mensile; Business 8 $/utente/mese annuale o 10 $ mensile | Il Pro serve per promemoria, calendario e più di 5 progetti |
 | Bacheca di progetto con altri | [Trello](https://trello.com/) | Free: 10 bacheche, 10 collaboratori, 250 automazioni/mese, file fino a 10 MB; Standard 5 $/utente/mese annuale (6 $ mensile); Premium 10 $ (12,50 $ mensile) | Una bacheca, non un wiki: i documenti lunghi vanno altrove |
-| Tutto insieme, e ti serve davvero | Resta su Notion e semplifica | Free per uso individuale; Plus 10 $/utente/mese (cifre del 1° dicembre 2026 dalla guida della sezione; pagina prezzi non raggiungibile il 21 dicembre) | Archivia i database che non apri da un mese prima di rinnovare |
+| Tutto insieme, e ti serve davvero | Resta su Notion e semplifica | Free per uso individuale; Plus 10 $/utente/mese (pagina prezzi non raggiungibile il 21 dicembre 2026; confermate il 1° gennaio 2027 su una copia del 31 dicembre) | Archivia i database che non apri da un mese prima di rinnovare |
 
 **Obsidian** è una cartella di file di testo con sopra un'ottima app: ogni nota è un file Markdown sul tuo disco, si apre con qualunque programma e resta tua anche se Obsidian sparisce domani. La pagina ufficiale dice "Free without limits" e, alla domanda sull'uso commerciale, che la licenza da 50 $ l'anno non è obbligatoria, solo incoraggiata per chi lo usa in un'organizzazione. Paghi solo se vuoi la sincronizzazione tra computer e telefono fatta da loro, 4 $ al mese con pagamento annuale; se hai già Google Drive, iCloud o Dropbox, tieni la cartella lì e spendi zero. Il limite: niente modifica in tempo reale a più mani, quindi è lo strumento di chi scrive da solo.
 
@@ -91,11 +91,11 @@ Sì. Notion importa Markdown e CSV, quindi gli appunti di Obsidian e i CSV di Tr
 
 ## Fonti e prezzi verificati
 
-Prezzi e limiti letti il 21 dicembre 2026 sulle pagine ufficiali, in dollari, tasse escluse dove indicato.
+Prezzi e limiti letti il 21 dicembre 2026 e ricontrollati il 1° gennaio 2027 sulle pagine ufficiali (prezzi rilevati il 1° gennaio 2027), in dollari, tasse escluse dove indicato. Nel controllo del 1° gennaio Trello è stato letto dal vivo, Obsidian e Todoist su copie del 1° gennaio 2027, Notion su una copia del 31 dicembre 2026: nessuna cifra è cambiata.
 
 - Obsidian → https://obsidian.md/pricing (copia della pagina del 21 dicembre 2026: "Free without limits"; licenza commerciale 50 $ per utente l'anno, non obbligatoria secondo le domande frequenti; Sync 4 $ al mese annuale o 5 $ mensile; Publish 8 $ per sito al mese annuale o 10 $ mensile; Catalyst 25 $ una tantum; sconto 40 % su Sync e Publish per studenti e non profit)
 - Todoist → https://www.todoist.com/pricing (copia del 20 dicembre 2026: Beginner gratuito con 5 progetti personali e 3 filtri; Pro 5 $ al mese annuale, 60 $ l'anno, o 7 $ mensile; Business 8 $ per utente al mese annuale, 96 $, o 10 $ mensile, più tasse locali; prova 7 giorni per il Pro e 14 per il Business)
 - Trello → https://trello.com/pricing (copia del 20 dicembre 2026: Free con 10 bacheche per workspace, 10 collaboratori, 250 esecuzioni di comandi al mese, file fino a 10 MB; Standard 5 $ per utente al mese annuale o 6 $ mensile; Premium 10 $ annuale o 12,50 $ mensile; Enterprise 17,50 $ annuale)
-- Notion → https://www.notion.com/pricing (non raggiungibile il 21 dicembre 2026; Free individuale e Plus 10 $ per utente al mese sono le cifre del 1° dicembre 2026 nella guida della sezione, non riverificate oggi)
+- Notion → https://www.notion.com/pricing (non raggiungibile il 21 dicembre 2026; il 1° gennaio 2027 letta in una copia del 31 dicembre 2026: Free individuale, Plus 10 $ per utente al mese, Business 20 $, sconto fino al 20% con pagamento annuale)
 
 Come scegliamo e verifichiamo gli strumenti lo spieghiamo nella pagina [Trasparenza](/trasparenza/).

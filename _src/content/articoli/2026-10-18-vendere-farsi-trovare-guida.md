@@ -3,7 +3,7 @@ title: Farsi trovare e vendere senza agenzia: sito, email, CRM
 slug: vendere-farsi-trovare-guida
 category: vendere-e-farsi-trovare
 date: 2026-10-18
-updated: 2026-12-01
+updated: 2027-01-01
 description: Sito, newsletter e CRM per chi lavora da solo o in piccolo: quali strumenti servono davvero, quanto costano e cosa scegliere senza agenzia.
 pillar: true
 ---
@@ -34,9 +34,9 @@ Un sito vero (più pagine, un blog, schede servizio separate) serve se vuoi esse
 | Squarespace (piano Basic) | 19 $/mese annuale, 25 $/mese mensile | Chi vuole un sito bello senza toccare nulla | Commissione 2% sulle vendite; prezzo in dollari |
 | [systeme.io](https://systeme.io/) (Free / Startup) | 0 $ / 17 $/mese | Chi vende corsi o servizi e vuole sito, email e pagamenti insieme | Meno libertà grafica; prezzo in dollari |
 
-Tutti i prezzi sono IVA esclusa e rilevati il 1° dicembre 2026 (per SiteGround le cifre in euro sono quelle del 18 ottobre 2026: vedi le fonti in fondo).
+Tutti i prezzi sono IVA esclusa e rilevati il 1° gennaio 2027 (per SiteGround le cifre in euro sono quelle del 18 ottobre 2026: vedi le fonti in fondo).
 
-**Hostinger** vende WordPress gestito a 1,99 €/mese, ma solo pagando 48 mesi anticipati (95,52 € in totale; prezzo promozionale rilevato il 1° dicembre 2026, listino barrato 12,99 €). Il piano Premium include 3 siti, 20 GB, dominio gratis il primo anno e backup settimanali. Al rinnovo si passa a 9,99 €/mese. Giusto se sai che il sito lo terrai per anni; sbagliato se stai solo provando.
+**Hostinger** vende WordPress gestito a 1,99 €/mese, ma solo pagando 48 mesi anticipati (95,52 € in totale; prezzo promozionale rilevato il 1° gennaio 2027 sulla pagina prezzi, listino barrato 12,99 €; la pagina dell'hosting WordPress, in una copia del 28 dicembre, mostrava invece 2,99 €/mese e 143,52 €: controlla il totale al checkout). Il piano Premium include 3 siti, 20 GB, dominio gratis il primo anno e backup settimanali. Al rinnovo si passa a 9,99 €/mese. Giusto se sai che il sito lo terrai per anni; sbagliato se stai solo provando.
 
 **SiteGround** costa un po' di più all'ingresso (2,99 €/mese) e con impegno di 12 mesi, e il piano StartUp copre 1 sito e 10 GB. Il rinnovo a 15,99 €/mese è salato. Quello che paghi in più è l'assistenza, tra le migliori del settore: se non sei tecnico e non vuoi un consulente a chiamata, questa differenza conta.
 
@@ -58,7 +58,7 @@ Per scegliere guarda tre numeri: quanti contatti puoi avere gratis, quante email
 | Brevo | Free: 300 email/giorno. Starter da 7 €/mese o 76 €/anno (5.000 email/mese, 500 contatti) | Chi ha già una lista grande e manda poco | Il limite giornaliero del Free è scomodo per le newsletter; il logo Brevo si toglie solo dallo Standard (15 €/mese) |
 | GetResponse | Nessun piano gratuito. Starter 19 $/mese mensile, 15,58 $/mese annuale | Chi vuole automazioni e webinar sotto lo stesso tetto | Prezzo in dollari; solo prova gratuita |
 
-Prezzi IVA esclusa, rilevati il 1° dicembre 2026.
+Prezzi IVA esclusa, rilevati il 1° gennaio 2027 (Brevo e GetResponse: cifre del 1° dicembre 2026, vedi le fonti).
 
 **[MailerLite](https://www.mailerlite.com/)** è quello che consiglio a chi comincia. Il piano gratuito dà 250 iscritti, 2.500 email al mese e 2 utenti: abbastanza per i primi mesi. L'editor è semplice, i moduli si incollano su qualsiasi sito, e il passaggio al piano Comfort (da 12 $/mese, 10% in meno con fatturazione annuale; il listino si può vedere anche in euro, ma il prezzo che ho rilevato è in dollari) è indolore. Nel Comfort invii ogni mese 10 volte il limite della tua fascia di iscritti.
 
@@ -78,7 +78,7 @@ Detto con onestà: fino a una trentina di trattative aperte, **un foglio di calc
 | HubSpot CRM Free | 0 $, fino a 2 utenti e 1.000 contatti | Chi vuole un CRM vero senza pagare | Il salto allo Starter (da 7 $/utente/mese) arriva presto se cresci |
 | Pipedrive Lite | 14 $/utente/mese, fatturazione annuale | Chi vive di trattative e vuole una pipeline chiara | Prezzo in dollari; solo prezzo annuale pubblicato |
 
-Prezzi IVA esclusa, rilevati il 1° dicembre 2026.
+Prezzi IVA esclusa, rilevati il 1° gennaio 2027 (Brevo e GetResponse: cifre del 1° dicembre 2026, vedi le fonti).
 
 **HubSpot** ha il piano gratuito più generoso della categoria: 2 utenti, 1.000 contatti, integrazione con Gmail e Outlook, nessun limite di tempo. Lo svantaggio è che HubSpot è costruito per farti salire di piano: appena vuoi più pipeline, automazioni o utenti, entri nello Starter (da 7 $/utente/mese, con sconti per i nuovi clienti) e da lì i prezzi salgono in fretta. Per un freelance che vuole provare un CRM senza spendere, il Free è però difficile da battere.
 
@@ -127,15 +127,15 @@ Non per forza. Un sito trovabile e una lista email funzionano senza. I social ai
 
 ## Fonti e prezzi verificati
 
-Prezzi rilevati il 1° dicembre 2026 sulle pagine ufficiali (prima rilevazione: 18 ottobre 2026; ricontrollo intermedio il 1° novembre 2026). Il 1° dicembre sono stati confermati i prezzi di Wix, Squarespace, systeme.io, MailerLite, HubSpot e Pipedrive. Aggiornato Hostinger: il piano Premium era esposto a 1,99 €/mese per 48 mesi (95,52 € in totale) come offerta Black Friday con countdown, listino barrato 12,99 €, rinnovo 9,99 €/mese invariato; a ottobre il promo era 2,99 €/mese (143,52 €). Brevo: la pagina HTML dei prezzi rispondeva con un errore, le cifre sono state lette sulla versione testuale ufficiale https://www.brevo.com/pricing.md (Starter 7 €/mese o 76 €/anno, Standard 15 €/mese o 162 €/anno; rimozione del logo add-on a 9 €/mese sullo Starter, inclusa dallo Standard); in quella versione il limite di 300 email al giorno del piano Free non compare, quindi la cifra resta quella del 18 ottobre, non riconfermata. GetResponse: mensili 19/59/69 $ confermati; il 1° dicembre gli annuali erano esposti a 13,24/41,12/48,09 $ per la promozione Black Friday (codice BFCM26, fino al 3 dicembre 2026): non li recepiamo e lasciamo i prezzi annuali di listino 15,58/48,38/56,58 $. MailerLite: la promozione LITEFRIDAY26 (-26% sui soli piani annuali Comfort e Power, fino al 18 dicembre 2026) non tocca i prezzi di partenza indicati. SiteGround: per il terzo mese consecutivo la pagina italiana non era apribile, quindi le cifre in euro restano quelle del 18 ottobre 2026; la pagina americana (StartUp 1,99 $/mese per 12 mesi, rinnovo 17,99 $, campagna "Cyber Monday extended") era invariata.
+Prezzi rilevati il 1° gennaio 2027 sulle pagine ufficiali (prima rilevazione: 18 ottobre 2026; controlli precedenti: 1° novembre e 1° dicembre 2026). Confermati Wix e Squarespace (copie del 1° gennaio 2027), systeme.io (copia del 31 dicembre 2026), MailerLite (copia del 31 dicembre), HubSpot (copia del 31 dicembre) e Pipedrive (dal vivo). Hostinger: la pagina prezzi (copia del 31 dicembre) espone ancora il Premium a 1,99 €/mese per 48 mesi (95,52 €, rinnovo 9,99 €/mese) sotto un banner di saldi senza countdown, mentre la pagina dell'hosting WordPress (copia del 28 dicembre) mostra 2,99 €/mese e 143,52 €: teniamo la pagina prezzi e segnaliamo la discordanza. SiteGround: per il quarto mese la pagina italiana non era apribile, quindi le cifre in euro restano quelle del 18 ottobre 2026; la pagina americana, letta dal vivo, mostra lo StartUp a 2,99 $/mese per 12 mesi (era 1,99 $ il 1° dicembre con la campagna "Cyber Monday extended", oggi sparita), rinnovo 17,99 $. Brevo: la pagina HTML si apre ma solo in dollari (Starter 9 $/mese, Standard 18 $/mese) e la versione testuale in euro non era apribile, quindi i prezzi in euro restano quelli del 1° dicembre (Starter 7 €/mese o 76 €/anno, Standard 15 €/mese o 162 €/anno; add-on logo 9 €/mese); le 300 email al giorno del Free sono confermate nelle FAQ della pagina. GetResponse: servita solo in una copia del 26 ottobre 2026, con le stesse cifre (mensili 19/59/69 $, annuali 15,58/48,38/56,58 $), non riconfermate. Le promozioni di dicembre (GetResponse BFCM26, MailerLite LITEFRIDAY26) sono scadute e non compaiono più.
 
-- Hostinger → https://www.hostinger.com/it/hosting-wordpress · https://www.hostinger.com/it/prezzi
-- SiteGround → https://it.siteground.com/hosting-wordpress (non apribile il 1° novembre e il 1° dicembre 2026) · versione americana https://www.siteground.com/wordpress-hosting.htm
+- Hostinger → https://www.hostinger.com/it/prezzi (copia del 31 dicembre 2026: Premium 1,99 €/mese per 48 mesi, 95,52 €, rinnovo 9,99 €) · https://www.hostinger.com/it/hosting-wordpress (copia del 28 dicembre 2026: Premium 2,99 €/mese, 143,52 €, listino barrato 11,99 €; le due pagine non concordano)
+- SiteGround → https://it.siteground.com/hosting-wordpress (non apribile il 1° novembre, il 1° dicembre 2026 e il 1° gennaio 2027) · versione americana https://www.siteground.com/wordpress-hosting.htm (il 1° gennaio 2027: StartUp 2,99 $/mese per 12 mesi, rinnovo 17,99 $, "fino all'83% di sconto" senza scadenza; il 1° dicembre era 1,99 $)
 - Wix → https://www.wix.com/plans (il 1° dicembre 2026 la pagina https://www.wix.com/upgrade/website non era apribile)
 - Squarespace → https://www.squarespace.com/pricing
 - systeme.io → https://systeme.io/pricing
-- MailerLite → https://www.mailerlite.com/pricing
-- Brevo → https://www.brevo.com/pricing/ (pagina HTML con errore il 1° dicembre 2026; cifre lette su https://www.brevo.com/pricing.md)
-- GetResponse → https://www.getresponse.com/pricing
+- MailerLite → https://www.mailerlite.com/pricing (copia del 31 dicembre 2026)
+- Brevo → https://www.brevo.com/pricing/ (pagina HTML con errore il 1° dicembre 2026; cifre in euro lette su https://www.brevo.com/pricing.md; il 1° gennaio 2027 la pagina HTML, copia del 31 dicembre, mostrava solo il listino in dollari, Starter 9 $/mese e Standard 18 $/mese, e confermava nelle FAQ le 300 email al giorno del Free: le cifre in euro restano quelle del 1° dicembre)
+- GetResponse → https://www.getresponse.com/pricing (il 1° gennaio 2027 servita solo in una copia del 26 ottobre 2026, con le stesse cifre: non riconfermate)
 - HubSpot → https://www.hubspot.com/pricing/crm
 - Pipedrive → https://www.pipedrive.com/en/pricing

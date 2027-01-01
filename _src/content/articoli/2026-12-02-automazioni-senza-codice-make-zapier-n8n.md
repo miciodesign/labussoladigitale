@@ -3,6 +3,7 @@ title: "Automazioni senza codice: Make, Zapier, n8n e quando bastano le app"
 slug: automazioni-senza-codice-make-zapier-n8n
 category: organizzare-il-lavoro
 date: 2026-12-02
+updated: 2027-01-01
 description: "Zapier, Make e n8n a confronto per chi lavora da solo o in pochi: prezzi verificati il 2 dicembre 2026, cosa copre il piano gratuito e quando non serve nulla."
 pillar: false
 ---
@@ -17,11 +18,11 @@ Un'automazione è una frase: "quando succede questo in un'app, fai quest'altro i
 
 ## Il confronto in una tabella
 
-| Strumento | Prezzo rilevato (2 dicembre 2026) | Per chi | Attenzione a |
+| Strumento | Prezzo rilevato (1° gennaio 2027; Zapier: 2 dicembre 2026) | Per chi | Attenzione a |
 | --- | --- | --- | --- |
 | Integrazioni native (Tally → Google Sheets, Gmail, Notion, Trello) | 0 € | Chi deve collegare due app e basta | Ogni app ha le sue; non si incastrano tra loro |
 | Zapier | Free 100 task/mese, Zap a due passaggi, controllo ogni 15 minuti; Professional da 19,99 $/mese annuale (29,99 $ mensile) per 750 task, multi-passaggio, ogni 2 minuti | Chi vuole la configurazione più semplice | Il Free non fa flussi a più passaggi; dollari, IVA non indicata |
-| Make | Free 1.000 crediti/mese; Core, Pro e Teams: prezzo non pubblicato (listino non leggibile in pagina) | Chi vuole flussi a più rami e pagare poco | Più tecnico; cifre dei piani a pagamento non verificabili |
+| Make | Free 1.000 crediti/mese; Core 12 $/mese, Pro 21 $/mese, Teams 38 $/mese per 10.000 crediti | Chi vuole flussi a più rami e pagare poco | Più tecnico; la pagina mostra un solo prezzo per piano, senza dire se è con pagamento annuale o mensile |
 | n8n Cloud | Starter 20 €/mese annuale per 2.500 esecuzioni, passaggi illimitati; Pro 50 €/mese per 10.000; mensile non pubblicato; versione da installare in proprio su GitHub | Chi ha volumi alti o vuole i dati su un server suo | Curva ripida; niente piano gratuito sul cloud, solo prova |
 
 IFTTT, il quarto nome che gira spesso, il 2 dicembre non aveva una pagina prezzi raggiungibile (il sito rimanda a un nuovo dominio che non siamo riusciti ad aprire) e la pagina di aiuto ufficiale descrive quattro piani senza cifre: prezzo non pubblicato, resta fuori dalla tabella. È comunque pensato più per la casa che per il lavoro.
@@ -42,7 +43,7 @@ Due cose da sapere: un task è una singola azione, non un flusso, quindi uno Zap
 
 [Make](https://www.make.com/en/pricing) lavora con "scenari": una tela dove metti i moduli e li colleghi con le linee, con rami, filtri e ripetizioni. È più potente di Zapier e in genere più economico, perché il piano Free dà 1.000 crediti al mese, dieci volte i task gratuiti di Zapier, senza il limite dei due passaggi. Per un freelance con tre o quattro automazioni leggere può bastare per anni.
 
-Il problema è che non sappiamo dirti quanto costa dopo. La pagina prezzi, aperta il 2 dicembre 2026, conferma i 1.000 crediti del Free e nomina i piani Core, Pro e Teams, ma le cifre si caricano in modo dinamico e non sono leggibili nel testo della pagina; la nota ufficiale sugli aggiornamenti dei piani dice che il Core arriva a 300.000 crediti al mese e che i crediti extra costano il 25% in più di quelli inclusi, ma non il canone. Quindi: prezzo non pubblicato. Se stai per pagare, leggi il numero in pagina prima di decidere. L'altro contro è la curva: la prima volta che vedi un router con tre rami ti chiedi se non era meglio farlo a mano; dopo una settimana non torni indietro.
+Quanto costa dopo, il 2 dicembre 2026 non si leggeva: le cifre di Core, Pro e Teams si caricavano in modo dinamico. Il 1° gennaio 2027 la pagina prezzi le mostra: Core 12 dollari, Pro 21 e Teams 38 al mese per 10.000 crediti (1,20, 2,10 e 3,80 dollari ogni 1.000 crediti), con uno slider che cambia il prezzo al crescere dei crediti; la pagina espone un solo prezzo per piano con la dicitura "Save 25%", senza dire se è quello con pagamento annuale o mensile, quindi controlla il selettore prima di pagare. La nota ufficiale sugli aggiornamenti dei piani aggiunge che il Core arriva a 300.000 crediti al mese e che i crediti extra costano il 25% in più di quelli inclusi. L'altro contro è la curva: la prima volta che vedi un router con tre rami ti chiedi se non era meglio farlo a mano; dopo una settimana non torni indietro.
 
 ## n8n: per chi ha volumi o vuole tenere i dati in casa
 
@@ -60,7 +61,7 @@ Regola pratica: conta i passaggi e le volte al mese. Due passaggi: integrazione 
 
 **Consulente che manda preventivi e segue trattative.** Make Free. Scenario tipo: preventivo firmato, scheda spostata nel CRM, promemoria a te tra sette giorni per la fattura. Sono quattro o cinque crediti a firma, cioè duecento firme al mese prima di toccare il limite. Gli strumenti per la firma sono nel [confronto tra PandaDoc, Yousign e alternative](/organizzare-il-lavoro/firma-digitale-contratti-pandadoc-yousign-alternative/), il CRM in quello tra [HubSpot, Pipedrive e Bigin](/vendere-e-farsi-trovare/crm-per-chi-lavora-da-solo-hubspot-pipedrive-alternative/).
 
-**Piccola società con due o tre persone e qualche centinaio di operazioni al mese.** Zapier Professional, se nessuno vuole diventare "quello delle automazioni": 19,99 dollari al mese si ripagano con un'ora risparmiata. Se una persona ha voglia di imparare, Make a pagamento costa meno a parità di volume, ma il prezzo devi leggerlo tu in pagina.
+**Piccola società con due o tre persone e qualche centinaio di operazioni al mese.** Zapier Professional, se nessuno vuole diventare "quello delle automazioni": 19,99 dollari al mese si ripagano con un'ora risparmiata. Se una persona ha voglia di imparare, Make a pagamento costa meno a parità di volume: 12 dollari per 10.000 crediti contro i 19,99 di Zapier per 750 task (i crediti e i task non si equivalgono, ma l'ordine di grandezza è quello).
 
 **Chi riceve ordini tutti i giorni.** n8n, in cloud o su un server tuo. Mille ordini al mese per cinque passaggi sono 5.000 task su Zapier (89 dollari) e 5.000 crediti su Make, ma solo 1.000 esecuzioni su n8n, dentro lo Starter da 20 euro. A questi volumi il modo di contare fa la differenza.
 
@@ -71,7 +72,7 @@ Qualunque strumento scegli, costruisci la prima automazione dopo aver fatto il p
 - **Automatizzare un processo che non esiste ancora.** Se non sai in quale colonna del foglio va il dato, non lo sa nemmeno l'automazione.
 - **Contare i flussi invece delle azioni.** Su Zapier e Make paghi ogni passaggio eseguito: un flusso lungo che parte spesso costa più di dieci flussi corti che partono raramente.
 - **Lasciare le automazioni senza nessuno che le guardi.** Una connessione scade e il flusso si ferma in silenzio. Attiva le notifiche di errore e metti in agenda un controllo al mese, magari lo stesso giorno in cui guardi la pagina [Scadenze](/scadenze/).
-- **Scegliere sul piano gratuito e scoprire il salto dopo.** Il Free di Zapier è stretto e il primo piano costa 20-30 dollari; il Free di Make è largo ma il prezzo dopo non si legge. Decidi guardando il piano che pagherai tra un anno.
+- **Scegliere sul piano gratuito e scoprire il salto dopo.** Il Free di Zapier è stretto e il primo piano costa 20-30 dollari; il Free di Make è largo e il primo piano costa 12 dollari, ma controlla se la cifra in pagina è annuale o mensile. Decidi guardando il piano che pagherai tra un anno.
 
 ## Domande frequenti
 
@@ -89,10 +90,10 @@ Un'ora con Zapier, due o tre con Make o n8n la prima volta, venti minuti le volt
 
 ## Fonti e prezzi verificati
 
-Prezzi rilevati il 2 dicembre 2026 sulle pagine ufficiali, nella valuta in cui sono pubblicati; nessuna delle tre pagine indica il trattamento dell'IVA. Zapier pubblica il listino in dollari, con addebito al cambio del giorno, e uno sconto del 33% per il pagamento annuale. Make conferma i 1.000 crediti del piano gratuito, ma le cifre di Core, Pro e Teams si caricano in modo dinamico e non erano leggibili: prezzo non pubblicato. n8n pubblica solo i prezzi con pagamento annuale, in euro. IFTTT: pagina prezzi non raggiungibile, pagina di aiuto senza cifre.
+Prezzi rilevati il 1° gennaio 2027 sulle pagine ufficiali (prima rilevazione: 2 dicembre 2026), nella valuta in cui sono pubblicati; nessuna delle tre pagine indica il trattamento dell'IVA. In questo controllo Make ha reso leggibile il listino a pagamento (Core 12 $, Pro 21 $, Teams 38 $ al mese per 10.000 crediti, periodo di fatturazione non indicato nel testo) e n8n è confermato (copia del 1° gennaio 2027: Starter 20 €, Pro 50 € al mese con pagamento annuale, in euro, più un Business a 667 €/mese solo in versione da installare). La pagina prezzi di Zapier e la sua versione testuale non erano apribili dai nostri sistemi: le cifre di Zapier restano quelle del 2 dicembre 2026 (listino in dollari, addebito al cambio del giorno, sconto del 33% per il pagamento annuale). IFTTT: pagina prezzi ancora non raggiungibile, pagina di aiuto senza cifre.
 
-- Zapier → https://zapier.com/pricing (cifre lette sulla versione testuale ufficiale della stessa pagina, https://zapier.com/pricing.md)
-- Make → https://www.make.com/en/pricing (solo piano Free; listino a pagamento non leggibile) e https://help.make.com/adjustments-to-plans-and-pricing
+- Zapier → https://zapier.com/pricing (cifre lette il 2 dicembre 2026 sulla versione testuale ufficiale della stessa pagina, https://zapier.com/pricing.md; il 1° gennaio 2027 nessuna delle due era apribile dai nostri sistemi)
+- Make → https://www.make.com/pricing (il 1° gennaio 2027 il listino a pagamento è leggibile: Core 12 $, Pro 21 $, Teams 38 $ al mese per 10.000 crediti; periodo di fatturazione non indicato nel testo della pagina; l'indirizzo https://www.make.com/en/pricing non era apribile) e https://help.make.com/adjustments-to-plans-and-pricing
 - n8n → https://n8n.io/pricing
-- IFTTT → https://ifttt.com/plans (non raggiungibile il 2 dicembre 2026); https://help.ifttt.com/hc/en-us/articles/360053706813-IFTTT-Plans-at-a-glance (senza prezzi)
+- IFTTT → https://ifttt.com/plans (non raggiungibile il 2 dicembre 2026; il 1° gennaio 2027 rimanda a ifttt.ai, non apribile); https://help.ifttt.com/hc/en-us/articles/360053706813-IFTTT-Plans-at-a-glance (senza prezzi)
 - Tally, integrazioni native → https://tally.so/

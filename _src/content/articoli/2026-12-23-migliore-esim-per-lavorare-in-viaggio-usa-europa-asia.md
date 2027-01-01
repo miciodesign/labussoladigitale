@@ -3,6 +3,7 @@ title: "Migliore eSIM per lavorare in viaggio: USA, Europa e Asia a confronto"
 slug: migliore-esim-per-lavorare-in-viaggio-usa-europa-asia
 category: organizzare-il-lavoro
 date: 2026-12-23
+updated: 2027-01-01
 description: "Saily, Airalo e Holafly confrontate per destinazione: Stati Uniti, Europa fuori UE, Asia. Prezzi verificati, hotspot, limiti dell'illimitato e una scelta netta."
 pillar: false
 ---
@@ -14,13 +15,13 @@ Due premesse. Tutti e tre i siti ci hanno mostrato i prezzi in dollari, e così 
 
 Dentro l'Unione Europea quasi mai: il tuo operatore ti fa usare i giga del piano come a casa, con un tetto scritto nel contratto. La eSIM serve dove il roaming si paga: Stati Uniti, Regno Unito con alcuni operatori, Svizzera, Balcani, Turchia, tutta l'Asia. Per questo sotto trovi tre tabelle: i prezzi cambiano per destinazione e cambia anche quale strumento conviene.
 
-Tre cose da leggere in ogni tabella. Un pacchetto da 10 GB fa quello che dice; un "illimitato" ha una soglia giornaliera a piena velocità e poi rallenta: Saily la scrive in pagina (5 GB al giorno negli Stati Uniti, 7 in Europa, poi 1 Mbps), Holafly parla di una limitazione dell'operatore "per non più di un giorno", Airalo non la dichiara. L'hotspot è il numero che decide se il computer lavora: Saily lo lascia libero, Holafly dà 1 GB per ogni giorno acquistato (7 GB su un piano da 7 giorni, da usare quando vuoi), Airalo non lo documenta. La validità parte dalla prima connessione, non dall'acquisto: installa a casa, attiva i dati all'arrivo.
+Tre cose da leggere in ogni tabella. Un pacchetto da 10 GB fa quello che dice; un "illimitato" ha una soglia giornaliera a piena velocità e poi rallenta: Saily la scrive in pagina (7 GB al giorno negli Stati Uniti e in Europa, poi 1 Mbps; negli Stati Uniti erano 5 fino a dicembre 2026), Holafly parla di una limitazione dell'operatore "per non più di un giorno", Airalo non la dichiara. L'hotspot è il numero che decide se il computer lavora: Saily lo lascia libero, Holafly dà 1 GB per ogni giorno acquistato (7 GB su un piano da 7 giorni, da usare quando vuoi), Airalo non lo documenta. La validità parte dalla prima connessione, non dall'acquisto: installa a casa, attiva i dati all'arrivo.
 
 ## Stati Uniti
 
-| Strumento | Prezzo rilevato (23 dicembre 2026) | Hotspot | Attenzione a |
+| Strumento | Prezzo rilevato (1° gennaio 2027; Airalo: 23 dicembre 2026) | Hotspot | Attenzione a |
 | --- | --- | --- | --- |
-| [Saily](https://saily.com/esim-united-states/) | 1 GB / 7 gg 3,99 $ · 5 GB / 30 gg 13,99 $ · 10 GB / 30 gg 22,99 $ · 20 GB / 30 gg 36,99 $ · illimitato 15 gg 45,99 $ | Libero | Illimitato = 5 GB al giorno a piena velocità, poi 1 Mbps |
+| [Saily](https://saily.com/esim-united-states/) | 1 GB / 7 gg 3,99 $ · 5 GB / 30 gg 13,99 $ · 10 GB / 30 gg 22,99 $ · 20 GB / 30 gg 36,99 $ · illimitato 15 gg 45,99 $ | Libero | Illimitato = 7 GB al giorno a piena velocità, poi 1 Mbps |
 | [Airalo](https://www.airalo.com/united-states-esim) | Solo illimitati: 7 gg 24 $ · 15 gg 45 $ · 30 gg 59 $ | Non indicato | I tagli a giga fissi non compaiono in pagina; il "da 4 $" del titolo non corrisponde a nessun piano visibile |
 | [Holafly](https://esim.holafly.com/esim-usa/) | Illimitato 7 gg 27,50 $ · 15 gg 50,50 $ · 30 gg 73,90 $ | 1 GB per giorno acquistato | Solo dati: niente numero, chiamate e SMS |
 
@@ -30,7 +31,7 @@ Saily (rete T-Mobile e Verizon) è l'unica che vende giga a pacchetto con hotspo
 
 Le tre offerte "Europa" coprono anche l'Italia, ma per te contano i paesi dove il roaming non è incluso. Holafly ne dichiara 33, con Regno Unito, Svizzera, Norvegia e Islanda ma senza i Balcani; Saily 41, tra cui Albania, Serbia, Montenegro, Moldavia e Ucraina; Airalo 41, senza elenco nella pagina che abbiamo letto.
 
-| Strumento | Prezzo rilevato (23 dicembre 2026) | Hotspot | Attenzione a |
+| Strumento | Prezzo rilevato (1° gennaio 2027; Airalo e Saily Europa: 23 dicembre 2026) | Hotspot | Attenzione a |
 | --- | --- | --- | --- |
 | [Saily](https://saily.com/esim-europe/) | 1 GB / 7 gg 4,99 $ · 3 GB / 30 gg 12,49 $ · 5 GB / 30 gg 19,49 $ · 10 GB / 30 gg 35,99 $ · 50 GB / 90 gg 95,99 $ · illimitato 15 gg 49,99 $ | Libero | Illimitato = 7 GB al giorno a piena velocità, poi 1 Mbps |
 | [Airalo](https://www.airalo.com/europe-esim) | 1 GB / 3 gg 4 $ · 3 GB / 7 gg 9 $ · 5 GB / 15 gg 15 $ · 10 GB / 30 gg 20 $ · 20 GB / 30 gg 30 $ · 20 GB / 90 gg 35 $ | Non indicato | Gli illimitati esistono ma la pagina ce li ha mostrati solo in sterline: verificali in app |
@@ -40,7 +41,7 @@ Qui la classifica si rovescia. Airalo costa quasi la metà di Saily a parità di
 
 ## Asia
 
-| Strumento | Prezzo rilevato (23 dicembre 2026) | Hotspot | Attenzione a |
+| Strumento | Prezzo rilevato (1° gennaio 2027; Airalo e Saily Europa: 23 dicembre 2026) | Hotspot | Attenzione a |
 | --- | --- | --- | --- |
 | [Saily](https://saily.com/esim-asia-and-oceania/) (Asia e Oceania, 22 paesi) | 1 GB / 7 gg 4,99 $ · 3 GB / 30 gg 12,49 $ · 5 GB / 30 gg 19,49 $ · 10 GB / 30 gg 35,99 $ · 25 GB / 60 gg 48,99 $ · illimitato 54,99 $ (durata non leggibile) | Libero | Il piano regionale include Giappone, Corea, Singapore, Thailandia, Vietnam, India, Australia |
 | [Airalo](https://www.airalo.com/asia-esim) (18 paesi) | 5 GB / 30 gg 15 $ · 10 GB / 30 gg 20 $ · 20 GB / 30 gg 32 $ · 50 GB / 30 gg 50 $ · 20 GB / 90 gg 36 $ | Non indicato | Prezzi letti su una copia del 21 dicembre; alcune righe senza durata leggibile |
@@ -63,7 +64,7 @@ In tutti i casi, se la trasferta cade a metà mese, controlla la pagina [Scadenz
 ## Errori da evitare
 
 - **Comprare il regionale quando vai in un paese solo.** Costa di più del piano nazionale e non ti dà niente in cambio se non cambi paese.
-- **Credere che "illimitato" valga per il computer.** Con Holafly il computer ha 1 GB per giorno acquistato; con Saily 5 o 7 GB al giorno a piena velocità, poi 1 Mbps. Una videochiamata di un'ora consuma intorno a 1 GB: fai i conti prima.
+- **Credere che "illimitato" valga per il computer.** Con Holafly il computer ha 1 GB per giorno acquistato; con Saily 7 GB al giorno a piena velocità, poi 1 Mbps. Una videochiamata di un'ora consuma intorno a 1 GB: fai i conti prima.
 - **Non controllare l'elenco paesi.** "Europa" non vuol dire la stessa cosa per i tre: Holafly esclude i Balcani, Saily include Ucraina e Moldavia, Airalo non pubblica l'elenco nella pagina prodotto.
 - **Dare per scontato il telefono.** La eSIM funziona sugli iPhone dall'XS in poi e sulla maggior parte degli Android recenti di fascia media e alta, ma un telefono comprato fuori dall'Europa può essere bloccato dall'operatore: verifica nelle impostazioni prima di pagare.
 
@@ -83,14 +84,14 @@ Dipende dal regime e dall'uso che ne fai. Conserva la ricevuta che arriva via ma
 
 ## Fonti e prezzi verificati
 
-Prezzi rilevati il 23 dicembre 2026 sulle pagine ufficiali, in dollari come apparivano al momento della lettura; al checkout dall'Italia l'importo viene mostrato in euro. Saily: pagina Stati Uniti letta su una copia del 20 dicembre 2026, pagine Europa e Asia e Oceania su copie del 22 dicembre; la durata dell'illimitato Asia non era leggibile e le risposte alle domande frequenti riportavano prezzi diversi da quelli delle schede (26,99 $ per 7 giorni in Europa, "da 21,99 $" in Asia), che non abbiamo usato. Airalo: pagine Stati Uniti ed Europa lette dal vivo in dollari, pagina Asia su una copia del 21 dicembre; le pagine dei singoli pacchetti rimandano alla scheda della destinazione, i piani illimitati Europa erano visibili solo in sterline e l'hotspot non è documentato. Holafly: pagina Stati Uniti letta dal vivo, pagina Europa su una copia del 22 dicembre, pagina Asia dal vivo; Europa e Asia mostravano la stessa tabella prezzi. Nessuna delle tre pagine mostrava un codice sconto o una promozione con scadenza.
+Prezzi rilevati il 23 dicembre 2026 e ricontrollati il 1° gennaio 2027 sulle pagine ufficiali (prezzi rilevati il 1° gennaio 2027 dove indicato), in dollari come apparivano al momento della lettura; al checkout dall'Italia l'importo viene mostrato in euro. Nel controllo del 1° gennaio 2027 Holafly (tre pagine, copie del 31 dicembre 2026 e del 1° gennaio 2027) e Saily Stati Uniti e Asia e Oceania (copie del 31 dicembre 2026 e del 1° gennaio 2027) hanno gli stessi prezzi; Saily ha alzato da 5 a 7 GB al giorno la soglia a piena velocità dell'illimitato Stati Uniti. La pagina Saily Europa e le tre pagine di Airalo non erano apribili dai nostri sistemi: per queste le cifre restano quelle del 23 dicembre 2026. Note della prima rilevazione: Saily: pagina Stati Uniti letta su una copia del 20 dicembre 2026, pagine Europa e Asia e Oceania su copie del 22 dicembre; la durata dell'illimitato Asia non era leggibile e le risposte alle domande frequenti riportavano prezzi diversi da quelli delle schede (26,99 $ per 7 giorni in Europa, "da 21,99 $" in Asia), che non abbiamo usato. Airalo: pagine Stati Uniti ed Europa lette dal vivo in dollari, pagina Asia su una copia del 21 dicembre; le pagine dei singoli pacchetti rimandano alla scheda della destinazione, i piani illimitati Europa erano visibili solo in sterline e l'hotspot non è documentato. Holafly: pagina Stati Uniti letta dal vivo, pagina Europa su una copia del 22 dicembre, pagina Asia dal vivo; Europa e Asia mostravano la stessa tabella prezzi. Nessuna delle tre pagine mostrava un codice sconto o una promozione con scadenza.
 
 - Saily (Stati Uniti) → https://saily.com/esim-united-states/
-- Saily (Europa) → https://saily.com/esim-europe/
+- Saily (Europa) → https://saily.com/esim-europe/ (non apribile il 1° gennaio 2027: cifre del 22 dicembre 2026)
 - Saily (Asia e Oceania) → https://saily.com/esim-asia-and-oceania/
-- Airalo (Stati Uniti) → https://www.airalo.com/united-states-esim
-- Airalo (Europa) → https://www.airalo.com/europe-esim
-- Airalo (Asia) → https://www.airalo.com/asia-esim
+- Airalo (Stati Uniti) → https://www.airalo.com/united-states-esim (non apribile il 1° gennaio 2027)
+- Airalo (Europa) → https://www.airalo.com/europe-esim (non apribile il 1° gennaio 2027)
+- Airalo (Asia) → https://www.airalo.com/asia-esim (non apribile il 1° gennaio 2027)
 - Holafly (Stati Uniti) → https://esim.holafly.com/esim-usa/
 - Holafly (Europa) → https://esim.holafly.com/esim-europe/
 - Holafly (Asia) → https://esim.holafly.com/esim-asia/

@@ -38,7 +38,7 @@ Tutti i prezzi qui sotto sono in dollari, perché i produttori li pubblicano cos
 
 ## Piattaforme per corsi registrati
 
-| Strumento | Prezzo rilevato | Per chi | Attenzione a |
+| Strumento | Prezzo rilevato (1° gennaio 2027) | Per chi | Attenzione a |
 | --- | --- | --- | --- |
 | **[systeme.io](https://systeme.io/)** | Piano Free (1 corso, 2.000 contatti); Startup 17 $/mese; 0% commissioni | Chi parte da zero | Interfaccia meno curata, player video basilare |
 | **Teachable** | Starter 29 $/mese (annuale) o 39 $/mese; 7,5% di commissione sul piano Starter; Builder 69 $/mese (annuale) con 0% | Chi vuole lo standard del settore | La commissione del 7,5% sul piano base |
@@ -46,7 +46,7 @@ Tutti i prezzi qui sotto sono in dollari, perché i produttori li pubblicano cos
 | **Podia** | Mover 42 $/mese (solo fatturazione annuale pubblicata), 5% di commissione; Shaker 84 $/mese con 0% | Chi vende anche ebook, download, coaching | Niente piano mensile pubblicato |
 | **LearnWorlds** | Starter 44 $/mese (annuale) o 49 $/mese, 5 $ fissi per ogni iscrizione a pagamento; Pro Trainer 79 $/mese (annuale) con 0% | Chi vuole video interattivi e quiz avanzati | Il costo fisso per iscrizione pesa sui corsi economici |
 
-Prezzi rilevati il 1° dicembre 2026 sulle pagine ufficiali.
+Prezzi rilevati il 1° gennaio 2027 sulle pagine ufficiali (Mighty Networks: 1° dicembre 2026, pagina non apribile il 1° gennaio).
 
 **systeme.io** è l'unica con un piano gratuito vero, senza scadenza e senza carta. Ci metti un corso, costruisci la pagina di vendita, mandi email ai contatti, incassi con Stripe senza commissioni della piattaforma. Startup a 17 $ al mese porta a 5 corsi e 5.000 contatti. I contro: pagine dall'aspetto datato, player video basilare, supporto in inglese o francese. Per chi deve dimostrare a sé stesso che il corso vende, è il punto di partenza.
 
@@ -60,13 +60,13 @@ Prezzi rilevati il 1° dicembre 2026 sulle pagine ufficiali.
 
 ## Piattaforme per community
 
-| Strumento | Prezzo rilevato | Per chi | Attenzione a |
+| Strumento | Prezzo rilevato (1° gennaio 2027) | Per chi | Attenzione a |
 | --- | --- | --- | --- |
 | **Skool** | Hobby 9 $/mese con 10% di commissione; Pro 99 $/mese con 2,9% | Chi vuole partire con una community semplice e un corso dentro | Il 10% dell'Hobby diventa caro in fretta |
 | **Circle** | Professional 89 $/mese (fatturazione annuale) con 2% di commissione; Business 199 $/mese con 1% | Chi ha già un pubblico e vuole un'esperienza curata | Costo di ingresso alto, prezzi solo annuali |
 | **Mighty Networks** | Starter 79 $/mese (solo fatturazione annuale) con 2%; Momentum 209 $/mese (annuale) con 1% | Chi vuole community, corsi ed eventi in un unico posto | Il piano di ingresso è comunque 79 $, e solo con pagamento annuale |
 
-Prezzi rilevati il 1° dicembre 2026. Tutte offrono 14 giorni di prova.
+Prezzi rilevati il 1° gennaio 2027 (Livestorm: 1° dicembre 2026, pagina non apribile il 1° gennaio). Tutte offrono 14 giorni di prova.
 
 **Skool** ha un solo formato: feed, aule, classifica. Semplice per i membri e per te. L'Hobby a 9 $ con il 10% di commissione è pensato per chi incassa poco; superati i 1.000 $ al mese di abbonamenti, il Pro a 99 $ con il 2,9% costa meno.
 
@@ -145,18 +145,18 @@ Dipende dal risultato che prometti, non dalle ore di video. Un corso da 29 € r
 
 ## Fonti e prezzi verificati
 
-Tutte le pagine sono state aperte il 18 ottobre 2026 e riaperte il 1° novembre e il 1° dicembre 2026 (prezzi rilevati il 1° dicembre 2026). I prezzi sono in dollari dove indicato dal produttore. Il 1° dicembre, il giorno dopo il Cyber Monday, alcune pagine mostravano promozioni a tempo che non abbiamo recepito perché il listino è rimasto invariato: le segnaliamo accanto allo strumento.
+Tutte le pagine sono state aperte il 18 ottobre 2026 e riaperte il 1° novembre, il 1° dicembre 2026 e il 1° gennaio 2027 (prezzi rilevati il 1° gennaio 2027). I prezzi sono in dollari dove indicato dal produttore. Nel controllo del 1° gennaio nessun prezzo è cambiato: Thinkific, Teachable, systeme.io, Podia, LearnWorlds, Circle e Zoom letti dal vivo o su copie del 31 dicembre 2026 e del 1° gennaio 2027; Skool solo su una copia del 27 ottobre 2026; le pagine di Mighty Networks e Livestorm non erano apribili, quindi le loro cifre restano quelle del 1° dicembre 2026. Le promozioni di Black Friday e Cyber Monday sono sparite; ne sono comparse altre, segnalate accanto allo strumento.
 
 - Thinkific → https://www.thinkific.com/pricing/
-- Teachable → https://teachable.com/pricing (il 1° dicembre 2026 la pagina mostrava una promozione Black Friday a −40% per 6 mesi su Builder e Growth, senza scadenza indicata; i prezzi di listino restano quelli riportati)
+- Teachable → https://teachable.com/pricing (il 1° dicembre 2026 la pagina mostrava una promozione Black Friday a −40% per 6 mesi su Builder e Growth; il 1° gennaio 2027, copia del 31 dicembre, al suo posto c'è "3 mesi al prezzo di 1" sulla prova mensile, senza scadenza; i prezzi di listino restano quelli riportati)
 - systeme.io → https://systeme.io/pricing
 - Podia → https://www.podia.com/pricing
-- LearnWorlds → https://www.learnworlds.com/pricing/ (il 1° dicembre 2026 era in corso una promozione Cyber Monday a −30% per 6 mesi su Pro Trainer e Learning Center, in scadenza lo stesso giorno; listino invariato)
-- Skool → https://www.skool.com/pricing
-- Circle → https://circle.so/pricing (il 1° dicembre 2026 un banner annunciava uno sconto Black Friday "fino al 30%" senza cifre né scadenza; i prezzi in pagina restano quelli di listino)
-- Mighty Networks → https://www.onmighty.com/pricing (l'indirizzo precedente, https://www.mightynetworks.com/pricing, reindirizza qui; il 1° dicembre 2026 il listino era cambiato: Starter 79 $/mese, Momentum 209 $/mese e Path to Pro 419 $/mese, tutti solo con fatturazione annuale, con commissioni 2%, 1% e 1%; i piani Launch e Scale e il totale di 950 $/anno non sono più in pagina)
-- Livestorm → https://livestorm.co/pricing (la pagina mostra il prezzo unitario di 2,50 € e il selettore dei crediti, non il totale del pacchetto: 1.000 € per 400 crediti è un calcolo nostro)
-- WebinarJam → https://home.webinarjam.com/pricing (il 1° dicembre 2026 era in corso una promozione Cyber Monday su pacchetti con EverWebinar, in scadenza il 3 dicembre; i prezzi dei piani singoli restano quelli riportati)
+- LearnWorlds → https://www.learnworlds.com/pricing/ (il 1° dicembre 2026 era in corso una promozione Cyber Monday a −30%; il 1° gennaio 2027, copia di quel giorno, −15% sui soli piani mensili per 12 mesi, per nuovi clienti, fino al 10 gennaio 2027; listino annuale invariato)
+- Skool → https://www.skool.com/pricing (il 1° gennaio 2027 servita solo in una copia del 27 ottobre 2026, con le stesse cifre)
+- Circle → https://circle.so/pricing (il 1° dicembre 2026 un banner annunciava uno sconto Black Friday "fino al 30%" senza cifre né scadenza, sparito il 1° gennaio 2027; prezzi di listino invariati, copia del 31 dicembre 2026)
+- Mighty Networks → https://www.onmighty.com/pricing (non apribile il 1° gennaio 2027: cifre del 1° dicembre 2026; l'indirizzo precedente, https://www.mightynetworks.com/pricing, reindirizza qui; il 1° dicembre 2026 il listino era cambiato: Starter 79 $/mese, Momentum 209 $/mese e Path to Pro 419 $/mese, tutti solo con fatturazione annuale, con commissioni 2%, 1% e 1%; i piani Launch e Scale e il totale di 950 $/anno non sono più in pagina)
+- Livestorm → https://livestorm.co/pricing (non apribile il 1° gennaio 2027: cifre del 1° dicembre 2026; la pagina mostra il prezzo unitario di 2,50 € e il selettore dei crediti, non il totale del pacchetto: 1.000 € per 400 crediti è un calcolo nostro)
+- WebinarJam → https://webinarjam.com/pricing/ (il 1° gennaio 2027 letta su questo indirizzo perché https://home.webinarjam.com/pricing non era apribile; cifre invariate, promozione Cyber Monday del 1° dicembre 2026 sparita)
 - Zoom → https://zoom.us/pricing
 
 Come scegliamo e verifichiamo gli strumenti lo spieghiamo nella pagina [Trasparenza](/trasparenza/).

@@ -18,7 +18,7 @@ Una newsletter non serve a "fare marketing": serve ad avere una lista di persone
 
 ## Il confronto in una tabella
 
-| Strumento | Prezzo rilevato (1° dicembre 2026) | Piano gratuito | Attenzione a |
+| Strumento | Prezzo rilevato (1° gennaio 2027; Brevo e GetResponse: 1° dicembre 2026) | Piano gratuito | Attenzione a |
 | --- | --- | --- | --- |
 | MailerLite | Comfort da 12 $/mese, Power da 25 $/mese (sconto 10% con pagamento annuale) | Sì: 250 iscritti, 2.500 email al mese | I prezzi salgono con il numero di iscritti; sulla pagina non compare la tabella per fascia |
 | Brevo | Starter 7 €/mese o 76 €/anno (5.000 email al mese); Standard 15 €/mese o 162 €/anno; l'annuale costa il 10% in meno | Sì: fino a 300 email al giorno | Il logo Brevo si toglie solo dal piano Standard (sullo Starter è un add-on da 9 €/mese) |
@@ -93,8 +93,8 @@ MailerLite permette di scegliere tra dollari ed euro; per GetResponse il numero 
 
 ## Fonti e prezzi verificati
 
-Prezzi e limiti rilevati il 1° dicembre 2026 sulle pagine ufficiali (prima rilevazione: 23 ottobre 2026; ricontrollo intermedio il 1° novembre 2026, quando le pagine di MailerLite e Brevo non erano apribili). Il 1° dicembre: MailerLite confermato in prezzi di partenza e limiti del Free; la promozione LITEFRIDAY26 (-26% sui soli piani annuali Comfort e Power, valida fino al 18 dicembre 2026) non tocca i prezzi di partenza indicati. Brevo: la pagina HTML dei prezzi rispondeva con un errore, le cifre di Starter, Standard e Professional sono state lette sulla versione testuale ufficiale https://www.brevo.com/pricing.md; in quella versione il limite di 300 email al giorno del piano Free non compare, quindi quel dato resta quello letto il 23 ottobre 2026, non riconfermato. GetResponse: mensili 19/59/69 $ confermati; gli annuali erano esposti a 13,24/41,12/48,09 $ per la promozione Black Friday (codice BFCM26, fino al 3 dicembre 2026): non li recepiamo e lasciamo i prezzi annuali di listino 15,58/48,38/56,58 $.
+Prezzi e limiti rilevati il 1° gennaio 2027 sulle pagine ufficiali (prima rilevazione: 23 ottobre 2026; controlli precedenti: 1° novembre e 1° dicembre 2026). MailerLite (copia del 31 dicembre 2026): prezzi di partenza e limiti del Free confermati; nella copia letta il Free indica 2 landing page, dove noi scriviamo una: da verificare dal vivo. Brevo: la pagina HTML si apre ma solo con il listino in dollari (Starter 9 $/mese o 97 $/anno, Standard 18 $/mese o 194 $/anno, Professional 499 $/mese) e la versione testuale in euro non era apribile, quindi le cifre in euro restano quelle lette il 1° dicembre 2026 (Starter 7 €/mese o 76 €/anno, Standard 15 €/mese o 162 €/anno, Professional 499 €/mese; add-on logo 9 €/mese); le 300 email al giorno del Free, non riconfermate dal 23 ottobre, sono ora confermate nelle domande frequenti della pagina. GetResponse: servita solo in una copia del 26 ottobre 2026, con gli stessi prezzi (mensili 19/59/69 $, annuali 15,58/48,38/56,58 $): non riconfermati al 1° gennaio. Le promozioni di dicembre (LITEFRIDAY26 di MailerLite fino al 18 dicembre, BFCM26 di GetResponse fino al 3 dicembre) sono scadute e non compaiono più.
 
-- MailerLite → https://www.mailerlite.com/pricing
-- Brevo → https://www.brevo.com/pricing/ (pagina HTML con errore il 1° dicembre 2026; cifre lette su https://www.brevo.com/pricing.md)
-- GetResponse → https://www.getresponse.com/pricing
+- MailerLite → https://www.mailerlite.com/pricing (copia del 31 dicembre 2026)
+- Brevo → https://www.brevo.com/pricing/ (pagina HTML con errore il 1° dicembre 2026, cifre in euro lette su https://www.brevo.com/pricing.md; il 1° gennaio 2027 la pagina HTML, copia del 31 dicembre, mostrava solo il listino in dollari e la versione testuale non era apribile)
+- GetResponse → https://www.getresponse.com/pricing (il 1° gennaio 2027 servita solo in una copia del 26 ottobre 2026, con le stesse cifre)

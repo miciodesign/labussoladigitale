@@ -3,7 +3,7 @@ title: Fatturare e incassare da partita IVA: software, conto, pagamenti
 slug: fatturare-incassare-guida
 category: fatturare-e-incassare
 date: 2026-10-18
-updated: 2026-12-01
+updated: 2027-01-01
 description: Software di fatturazione elettronica, conto business e strumenti per incassare a confronto, con prezzi verificati e una scelta netta per ogni partita IVA.
 pillar: false
 ---
@@ -20,13 +20,13 @@ Hai aperto la partita IVA e ti servono tre cose: un modo per emettere fatture el
 
 | Strumento | Prezzo rilevato | Per chi | Attenzione a |
 | --- | --- | --- | --- |
-| Fatture in Cloud | Forfettari 48 € + IVA il primo anno (poi 96 €); Standard 144 € + IVA/anno | Chi vuole lo standard di mercato con app e commercialista collegato | 100 documenti/anno nei piani base |
+| Fatture in Cloud | Forfettari 48 € + IVA il primo anno (poi 96 €); Standard 168 € + IVA/anno | Chi vuole lo standard di mercato con app e commercialista collegato | 100 documenti/anno nei piani base |
 | Aruba Fatturazione Elettronica | 1 € + IVA per 3 mesi, poi 29,90 € + IVA/anno | Chi vuole spendere il minimo e fa poche fatture | Interfaccia essenziale, moduli extra a pagamento |
 | Fattura24 | Professional 48 € + IVA il primo anno, poi 120 € + IVA/anno | Chi vuole 3.000 documenti e 2 utenti già nel piano base | Prezzo di rinnovo più del doppio del primo anno |
 | Fatturazione Italia (BeSmart) | Start 49 € + IVA/anno (150 fatture); Pro 89 € + IVA/anno (500 fatture) | Forfettari e professionisti sanitari | Tetto di fatture per piano, pacchetti extra a 12 € |
 | Fatture e Corrispettivi (Agenzia delle Entrate) | Gratuito | Chi fa pochissime fatture e non ha fretta | Nessuna automazione, nessun promemoria |
 
-**Fatture in Cloud** è il software più diffuso in Italia ed è quello che quasi ogni commercialista sa usare. Il piano Forfettari costa 4 euro al mese il primo anno (48 euro + IVA), poi passa a 8 euro al mese; compila da solo regime, IVA a zero e bollo, e ti mostra quanto manca al tetto di fatturato. Il piano Standard, per chi è in ordinario, costa 144 euro + IVA all'anno. Entrambi si fermano a 100 documenti l'anno: oltre, serve Premium a 252 euro + IVA (400 documenti, con magazzino e Tessera Sanitaria). Ogni pagamento annuale aggiunge 1 euro + IVA di spese amministrative. Contro: tra i confrontati è il più caro a parità di documenti.
+**Fatture in Cloud** è il software più diffuso in Italia ed è quello che quasi ogni commercialista sa usare. Il piano Forfettari costa 4 euro al mese il primo anno (48 euro + IVA), poi passa a 8 euro al mese; compila da solo regime, IVA a zero e bollo, e ti mostra quanto manca al tetto di fatturato. Il piano Standard, per chi è in ordinario, costa 14 euro al mese, cioè 168 euro + IVA all'anno (fino a novembre 2026 erano 144). Entrambi si fermano a 100 documenti l'anno: oltre, serve Premium a 300 euro + IVA (400 documenti, con magazzino e Tessera Sanitaria). Ogni pagamento annuale aggiunge 1 euro + IVA di spese amministrative. Contro: tra i confrontati è il più caro a parità di documenti.
 
 **Aruba Fatturazione Elettronica** è il prezzo più basso tra i software commerciali: 1 euro + IVA per i primi tre mesi, poi 29,90 euro + IVA all'anno, conservazione inclusa. Fa quello che deve: crea, invia, riceve e conserva. Esiste una versione per forfettari allo stesso prezzo: 1 euro + IVA per i primi tre mesi, poi 29,90 euro + IVA all'anno. Contro: l'interfaccia è spartana e funzioni come incassi, ordini e multiutente sono moduli a parte, a pagamento.
 
@@ -53,7 +53,7 @@ Per una ditta individuale il conto business non è obbligatorio, ma separa i sol
 
 **Revolut Business** parte da Basic a 10 euro al mese: membri del team illimitati, fino a 3 carte fisiche e 50 virtuali per dipendente, 10 bonifici nazionali inclusi (poi 0,20 euro) e 1.000 euro al mese di cambio al tasso interbancario. Grow, a 35 euro, sale a 100 bonifici, 5 esteri gratuiti e 15.000 euro di cambio. Contro: solo abbonamento mensile, e i 10 bonifici di Basic finiscono presto se paghi fornitori e collaboratori.
 
-**Finom** ha il piano Solo gratuito con un utente e una carta virtuale, e Basic a 17 euro al mese con pagamento annuale (21 con pagamento mensile) con una carta fisica, tre virtuali, due utenti e cashback dell'1 per cento sulle spese con carta. Anche Finom integra la fatturazione elettronica. Contro: la pagina prezzi non chiarisce il numero di bonifici inclusi né l'IVA sui piani base, e sopra Solo costa più di Qonto a parità di cose incluse.
+**Finom** ha il piano Solo gratuito con un utente e una carta virtuale, e Basic a 17 euro al mese con pagamento annuale (21 con pagamento mensile) con una carta fisica, tre virtuali, due utenti e cashback dell'1 per cento sulle spese con carta. Anche Finom integra la fatturazione elettronica. Contro: i bonifici SEPA gratuiti sono espressi come volume mensile (2.500 euro su Solo, 25.000 su Basic), la pagina prezzi non chiarisce l'IVA sui piani base, e sopra Solo costa più di Qonto a parità di cose incluse.
 
 <div class="box" markdown="1">
 Consiglio pratico: il conto gratuito di Qonto o Finom ti basta finché i bonifici in uscita sono pochi. Passa a un piano a pagamento solo quando ti ritrovi a pagare commissioni extra ogni mese: a quel punto il canone costa meno.
@@ -77,7 +77,7 @@ Consiglio pratico: il conto gratuito di Qonto o Finom ti basta finché i bonific
 
 **Forfettario che fattura ad aziende.** Fatture in Cloud piano Forfettari (48 euro il primo anno) se vuoi il software che conosce ogni commercialista, oppure Fatturazione Italia Start (49 euro) se fai meno di 150 fatture e vuoi un prezzo che non raddoppia. Conto Qonto Starter gratuito. Niente POS: incassi con bonifico, e tieni un account PayPal per il privato occasionale.
 
-**Professionista in regime ordinario.** Fatturazione Italia Pro (89 euro) se hai cassa previdenziale, ritenute o Sistema TS e meno di 500 fatture; Fatture in Cloud Standard (144 euro) se vuoi più integrazioni e l'app. Qonto Basic a 9 euro al mese per avere la carta fisica e 30 bonifici. Stripe se emetti fatture con pagamento online, SumUp se ricevi clienti in studio.
+**Professionista in regime ordinario.** Fatturazione Italia Pro (89 euro) se hai cassa previdenziale, ritenute o Sistema TS e meno di 500 fatture; Fatture in Cloud Standard (168 euro) se vuoi più integrazioni e l'app. Qonto Basic a 9 euro al mese per avere la carta fisica e 30 bonifici. Stripe se emetti fatture con pagamento online, SumUp se ricevi clienti in studio.
 
 **Piccola società con 2-5 persone.** Fattura24 Business se vi servono magazzino e API, Fatture in Cloud Premium Plus se volete più utenti con permessi limitati. Qonto Essential a 49 euro al mese per carte a tutti e membri illimitati; Revolut Business Grow a 35 euro se cambiate valuta spesso. Stripe per l'online, SumUp con Pagamenti Plus se avete un punto vendita.
 
@@ -110,7 +110,7 @@ Se mandi link a privati e non vuoi configurare nulla, SumUp al 2,50 per cento. S
 
 ## Fonti e prezzi verificati
 
-Prezzi rilevati il 1° dicembre 2026 sulle pagine ufficiali (prima rilevazione: 18 ottobre 2026). In questo controllo non siamo riusciti ad aprire la pagina dei piani di Revolut Business, come già il 1° novembre, né la pagina prezzi italiana di Finom: per questi due strumenti le cifre restano quelle del 18 ottobre. La versione per l'Italia in inglese della pagina prezzi di Finom si apre ma non espone i canoni, elenca piani chiamati Basic, Smart e Pro e non mostra un piano "Solo": da ricontrollare sul sito prima di aprire il conto. La pagina prezzi di Fatturazione Italia e la pagina tariffe di Wise, non apribili il 1° novembre, questa volta si sono aperte e confermano le cifre. Le commissioni di Stripe sono state lette sul listino Italia in inglese (https://stripe.com/en-it/pricing), identico a quello italiano; quelle di PayPal sulla tabella tariffaria ufficiale https://www.paypal.com/it/business/fees, perché la pagina merchant-fees mostrava solo un controllo di sicurezza.
+Prezzi rilevati il 1° gennaio 2027 sulle pagine ufficiali (prima rilevazione: 18 ottobre 2026; controlli precedenti: 1° novembre e 1° dicembre 2026). In questo controllo Fatture in Cloud ha alzato lo Standard da 144 a 168 € + IVA l'anno e il Premium da 252 a 300 €. Le pagine dei piani di Revolut Business e di Finom, non apribili nei due controlli precedenti, questa volta si sono aperte (copie del 31 dicembre 2026) e confermano le cifre: Finom espone di nuovo il piano Solo e i canoni di Basic (17 €/mese annuale, 21 € mensile), con i bonifici SEPA gratuiti indicati come volume mensile e non come numero. Le pagine di Fatture in Cloud, Fattura24 e Qonto ci sono state servite in copie del 31 dicembre 2026; quella di Wise Business in una copia del 23 ottobre 2026, quindi le sue cifre non sono riconfermate al 1° gennaio. Le commissioni di Stripe sono state lette sul listino Italia in inglese (https://stripe.com/en-it/pricing), dove però le voci sulle carte internazionali (3,15% + 0,25 €, più 2% di conversione) e sul costo delle contestazioni (20 €) non comparivano nel testo letto: le lasciamo come al 1° dicembre, non riconfermate. Quelle di PayPal sono state lette sulla pagina di sintesi https://www.paypal.com/it/business/fees (dal vivo) e sulla tabella completa (copia del 27 ottobre 2026).
 
 - Fatture in Cloud → https://www.fattureincloud.it/costo/
 - Aruba Fatturazione Elettronica → https://www.pec.it/fatturazione-elettronica.aspx e https://www.pec.it/fatturazione-elettronica-regime-forfettario.aspx
@@ -118,8 +118,8 @@ Prezzi rilevati il 1° dicembre 2026 sulle pagine ufficiali (prima rilevazione: 
 - Fatturazione Italia (BeSmart) → https://fatturazioneitalia.it/prezzi
 - Qonto → https://qonto.com/it/pricing
 - Wise Business → https://wise.com/it/pricing/business
-- Revolut Business → https://www.revolut.com/it-IT/business/business-account-plans/
-- Finom → https://finom.co/it-it/pricing/
+- Revolut Business → https://www.revolut.com/it-IT/business/business-account-plans/ (copia del 31 dicembre 2026)
+- Finom → https://finom.co/it-it/pricing/ (cifre lette su https://finom.co/it-it/pricing/pricing-compare/ e https://finom.co/en-it/pricing/, copie del 31 e 25 dicembre 2026)
 - SumUp → https://www.sumup.com/it-it/tariffe/ e https://www.sumup.com/it-it/panoramica-lettori/ e https://www.sumup.com/it-it/pagamenti-via-link/
 - Stripe → https://stripe.com/it/pricing
 - PayPal → https://www.paypal.com/it/webapps/mpp/merchant-fees

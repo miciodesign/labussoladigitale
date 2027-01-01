@@ -20,7 +20,7 @@ Sulla valuta: tutti mostrano i prezzi in dollari, per posto o per utente. Al pag
 
 ## Il confronto in una tabella
 
-| Strumento | Prezzo rilevato (30 ottobre 2026) | Piano gratuito | Italiano | Attenzione a |
+| Strumento | Prezzo rilevato (1° gennaio 2027; Fireflies e tl;dv: 1° novembre 2026) | Piano gratuito | Italiano | Attenzione a |
 | --- | --- | --- | --- | --- |
 | Fireflies | Free 0 $; Pro 10 $/posto/mese con pagamento annuale; Business 19 $/posto/mese annuale; Enterprise 39 $ solo annuale | 400 minuti di archivio per team, 20 crediti AI, riepiloghi limitati, registrazioni fino a 2 ore | "100+ lingue", italiano non nominato in modo esplicito | Il prezzo con pagamento mensile non compare nel testo della pagina |
 | tl;dv | Piano "Free Forever"; prezzi dei piani a pagamento non pubblicati in modo leggibile | Dichiarato gratuito, limiti non verificabili dalla pagina | Dichiarato: "trascrivi, traduci e riassumi in 30+ lingue", italiano incluso | Pagina prezzi caricata in modo dinamico: leggi il listino nel carrello |
@@ -94,11 +94,11 @@ Otter.ai lo dichiara in chiaro: 3 caricamenti in tutto nel Basic, 10 al mese nel
 
 ## Fonti e prezzi verificati
 
-Prezzi, limiti e funzioni letti il 30 ottobre 2026 e ricontrollati il 1° novembre e il 1° dicembre 2026 sulle pagine ufficiali (prezzi rilevati il 1° dicembre 2026 per Otter.ai e Fathom; il 1° dicembre le pagine di Fireflies e tl;dv non erano apribili: per questi due le cifre restano quelle del 1° novembre 2026).
+Prezzi, limiti e funzioni letti il 30 ottobre 2026 e ricontrollati il 1° novembre, il 1° dicembre 2026 e il 1° gennaio 2027 sulle pagine ufficiali (prezzi rilevati il 1° gennaio 2027 per Otter.ai e Fathom, invariati; il 1° dicembre 2026 e il 1° gennaio 2027 le pagine di Fireflies e tl;dv non erano apribili: per questi due le cifre restano quelle del 1° novembre 2026; il centro assistenza di Fireflies, letto il 1° gennaio, indica ancora 10/19/39 $ annuali e 18/29 $ mensili).
 
 - Fireflies → https://fireflies.ai/pricing (prezzi mostrati con pagamento annuale; cifre mensili non visibili nel testo della pagina; pagina non apribile il 1° dicembre 2026: secondo il centro assistenza del produttore, letto il 1° dicembre 2026, i canoni con pagamento mensile sono 18 $ a posto per il Pro e 29 $ per il Business, cifre che non abbiamo letto sulla pagina prezzi e che non inseriamo in tabella) e https://fireflies.ai/ (lingue: "100+", italiano non nominato)
 - tl;dv → https://tldv.io/pricing (pagina caricata in modo dinamico: prezzi e limiti dei piani a pagamento non leggibili, prezzo non pubblicato; non apribile neanche il 1° dicembre 2026) e https://tldv.io/ (piano "Free Forever", "30+ lingue" con italiano, Meet, Zoom e Teams)
-- Otter.ai → https://otter.ai/pricing (lingue della trascrizione AI elencate: inglese, spagnolo, francese, tedesco, giapponese, cinese)
-- Fathom → https://www.fathom.ai/pricing (lingue non elencate nella pagina)
+- Otter.ai → https://otter.ai/pricing (lingue della trascrizione AI elencate il 1° dicembre 2026: inglese, spagnolo, francese, tedesco, giapponese, cinese; il 1° gennaio 2027 letta la versione testuale ufficiale https://otter.ai/pricing.md, copia del 31 dicembre 2026, con le stesse cifre ma senza l'elenco delle lingue)
+- Fathom → https://www.fathom.ai/pricing (lingue non elencate nella pagina; copia del 31 dicembre 2026, cifre invariate)
 
 Come scegliamo e verifichiamo gli strumenti lo spieghiamo nella pagina [Trasparenza](/trasparenza/).

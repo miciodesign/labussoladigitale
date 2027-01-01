@@ -3,7 +3,7 @@ title: Imparare online nel 2026: piattaforme, lingue, certificazioni
 slug: imparare-online-guida
 category: imparare
 date: 2026-10-18
-updated: 2026-12-01
+updated: 2027-01-01
 description: Come capire se un corso online vale, quanto costano davvero Coursera, edX, Udemy, Babbel, Codecademy e simili, e cosa scegliere in base a chi sei.
 pillar: true
 ---
@@ -25,21 +25,21 @@ Prima di guardare il prezzo, controlla queste cinque cose. Bastano dieci minuti 
 
 ## Piattaforme generaliste
 
-| Strumento | Prezzo rilevato (1° dicembre 2026) | Per chi | Attenzione a |
+| Strumento | Prezzo rilevato (1° gennaio 2027) | Per chi | Attenzione a |
 | --- | --- | --- | --- |
-| Coursera | Coursera Plus 59 $/mese o 399 $/anno; prova 7 giorni sul mensile | Chi vuole certificati di università e aziende | Prezzi in dollari; il mensile a 59 $ conviene solo se studi tanto |
+| Coursera | Coursera Plus 59 $/mese o 399 $/anno (annuale in promozione a 199 $ il primo anno fino al 2 febbraio 2027, rinnovo 399 $); prova 7 giorni sul mensile | Chi vuole certificati di università e aziende | Prezzi in dollari; il mensile a 59 $ conviene solo se studi tanto |
 | edX | Audit gratuito; certificato verificato da circa 50 $ a corso, professional certificate da circa 500 $ | Chi vuole corsi universitari e può fare senza certificato | Il gratis non include esercizi valutati né accesso illimitato |
 | Udemy | Prezzo non pubblicato in una pagina stabile: varia per corso e per promozione | Chi cerca un corso pratico su un tema molto specifico | Gli sconti sono quasi permanenti: il prezzo "pieno" non lo paga nessuno |
-| Domestika | Plus 33,90 $/mese, oppure 164,50 $ il primo anno (rinnovo 329 $) | Creativi: illustrazione, foto, design, artigianato | Il prezzo del rinnovo è il doppio di quello del primo anno |
+| Domestika | Plus 33,90 $/mese, oppure 59,88 $ il primo anno (4,99 $/mese, rinnovo 329 $) | Creativi: illustrazione, foto, design, artigianato | Il prezzo del rinnovo è più di cinque volte quello del primo anno |
 | Skillshare | 13,99 $/mese fatturato annualmente (167,88 $/anno); prova gratuita, durata non più indicata in pagina | Chi vuole provare molti corsi brevi creativi | A fine prova parte l'addebito annuale intero |
 
-**Coursera** è la piattaforma che consiglio più spesso a chi vuole un pezzo di carta che significhi qualcosa. I corsi sono di università (Stanford, Michigan, Bocconi) e aziende (Google, IBM, Meta). Puoi comprare un singolo corso o un percorso, oppure prendere Coursera Plus: 59 dollari al mese o 399 all'anno, con 7 giorni di prova gratuita solo sul mensile e rimborso entro 14 giorni sull'annuale. Attenzione: se chiedi il rimborso, i certificati ottenuti in quei giorni vengono revocati. Molti corsi si possono seguire gratis in modalità "audit", senza certificato.
+**Coursera** è la piattaforma che consiglio più spesso a chi vuole un pezzo di carta che significhi qualcosa. I corsi sono di università (Stanford, Michigan, Bocconi) e aziende (Google, IBM, Meta). Puoi comprare un singolo corso o un percorso, oppure prendere Coursera Plus: 59 dollari al mese o 399 all'anno (al 1° gennaio 2027 l'annuale è in promozione a 199 dollari il primo anno fino al 2 febbraio 2027, con rinnovo a 399), con 7 giorni di prova gratuita solo sul mensile e rimborso entro 14 giorni sull'annuale. Attenzione: se chiedi il rimborso, i certificati ottenuti in quei giorni vengono revocati. Molti corsi si possono seguire gratis in modalità "audit", senza certificato.
 
 **edX** è l'equivalente nato da MIT e Harvard. La modalità audit è gratuita e dà accesso ai materiali per un tempo limitato; per esercizi valutati, certificato e accesso illimitato paghi il certificato verificato, da circa 50 dollari per un singolo corso e da circa 500 per un professional certificate. Qui c'è il famoso CS50 di Harvard, che resta il miglior punto di partenza gratuito per chi vuole capire se la programmazione fa per sé.
 
 **Udemy** è un mercato: chiunque può pubblicare un corso. Questo significa qualità molto variabile e prezzi che non esistono davvero. Sulla pagina principale e sulla pagina del Personal Plan, al 18 ottobre 2026, non compare nessun prezzo fisso: ogni corso ha un prezzo di listino, quasi sempre barrato da una promozione. Il modo onesto di usare Udemy è questo: non comprare mai a prezzo pieno, aspetta lo sconto (arriva entro pochi giorni), leggi le recensioni recenti e non quelle di tre anni fa, e usa la garanzia di rimborso di 30 giorni che le pagine corso dichiarano. Per temi molto pratici e specifici (un software, un framework, un tool) spesso su Udemy trovi il corso più aggiornato in assoluto.
 
-**Domestika** è la scelta per il creativo. Corsi ben girati, in spagnolo e inglese con sottotitoli in italiano, fatti da professionisti del settore. L'abbonamento Plus costa 33,90 dollari al mese, oppure 164,50 dollari il primo anno con rinnovo a 329: segna la data di rinnovo sul calendario. I singoli corsi si comprano anche senza abbonamento, ma il prezzo non è esposto in una pagina pubblica stabile.
+**Domestika** è la scelta per il creativo. Corsi ben girati, in spagnolo e inglese con sottotitoli in italiano, fatti da professionisti del settore. L'abbonamento Plus costa 33,90 dollari al mese, oppure 59,88 dollari il primo anno (4,99 al mese, prezzo letto il 1° gennaio 2027; il 1° dicembre 2026 il primo anno costava 164,50 dollari) con rinnovo a 329: segna la data di rinnovo sul calendario. I singoli corsi si comprano anche senza abbonamento, ma il prezzo non è esposto in una pagina pubblica stabile.
 
 **Skillshare** somiglia a Domestika ma con corsi più brevi e un catalogo più ampio e meno curato. 13,99 dollari al mese fatturati in un'unica rata annuale di 167,88 dollari, con una prova gratuita di cui la pagina prezzi, al 1° dicembre 2026, non indica più la durata (erano 7 giorni nelle rilevazioni precedenti): alla fine della prova parte l'addebito annuale per intero, quindi disdici prima se non sei convinto.
 
@@ -47,7 +47,7 @@ Prima di guardare il prezzo, controlla queste cinque cose. Bastano dieci minuti 
 
 La regola è semplice. Un'app ti porta da zero a un A2 solido (capire frasi, ordinare al ristorante, leggere un'email semplice). Da lì in su, per parlare e scrivere davvero, serve una persona che ti corregga. Nessuna app, per quanto buona, sostituisce venti ore di conversazione con un insegnante.
 
-| Strumento | Prezzo rilevato (1° dicembre 2026) | Per chi | Attenzione a |
+| Strumento | Prezzo rilevato (1° gennaio 2027) | Per chi | Attenzione a |
 | --- | --- | --- | --- |
 | Duolingo | Versione base gratuita; prezzo di Super non verificabile dalla pagina pubblica | Chi parte da zero e vuole un'abitudine quotidiana | È un gioco: ottimo per la costanza, debole sulla conversazione |
 | Babbel | Prezzo non pubblicato in una pagina accessibile senza accesso | Chi vuole lezioni strutturate con grammatica spiegata | Promozioni continue sul "lifetime": controlla il prezzo nell'app prima di pagare |
@@ -66,15 +66,15 @@ La regola è semplice. Un'app ti porta da zero a un A2 solido (capire frasi, ord
 
 ## Competenze digitali e programmazione
 
-| Strumento | Prezzo rilevato (1° dicembre 2026) | Per chi | Attenzione a |
+| Strumento | Prezzo rilevato (1° gennaio 2027) | Per chi | Attenzione a |
 | --- | --- | --- | --- |
 | Codecademy | Basic gratis; Plus 14,99 $/mese annuale (29,99 mensile); Pro 19,99 $/mese annuale (39,99 mensile) | Chi vuole imparare a programmare scrivendo codice dal primo minuto | Il mensile costa il doppio dell'annuale |
-| DataCamp | Basic gratis (primo capitolo di ogni corso); Premium 11 $/mese fatturato annualmente (132 $/anno), "Special Price" senza scadenza indicata, listino di riferimento 28 $ | Chi vuole dati, SQL, Python, Excel, Power BI | Il gratis è solo un assaggio |
+| DataCamp | Basic gratis (primo capitolo di ogni corso); Premium 28 $/mese fatturato annualmente (totale annuo non stampato; lo "Special Price" a 11-14 $ dei mesi scorsi non è più in pagina) | Chi vuole dati, SQL, Python, Excel, Power BI | Il gratis è solo un assaggio |
 | Certificati professionali Google (Coursera) | 49 $/mese dopo 7 giorni di prova (prezzo USA/Canada; altrove può essere più basso); inclusi in Coursera Plus | Chi cambia mestiere verso IT, dati, UX, project management | Il costo dipende da quanto ci metti: la stessa pagina stima meno di 300 $ in circa sei mesi |
 
 **Codecademy** ti fa scrivere codice nel browser dalla prima lezione, con correzione immediata. È il modo più rapido per capire se programmare ti piace. Il piano gratuito basta per le basi; Plus e Pro aggiungono percorsi completi, progetti e certificati. Paga l'annuale o non pagare: il mensile a 29,99 o 39,99 dollari non ha senso.
 
-**DataCamp** fa la stessa cosa per il mondo dei dati: SQL, Python, R, ma anche Excel e Power BI, che per un impiegato o un freelance valgono spesso di più. Premium costa 11 dollari al mese fatturati in una rata annuale di 132 dollari: al 1° dicembre 2026 la pagina lo presenta come "Special Price" senza scadenza indicata, accanto al listino di riferimento di 28 dollari (era 14 dollari al 18 ottobre 2026 e 28 al 1° novembre: il prezzo cambia spesso, controlla la pagina prima di pagare). Il piano gratuito apre solo il primo capitolo di ogni corso: serve per provare, non per imparare.
+**DataCamp** fa la stessa cosa per il mondo dei dati: SQL, Python, R, ma anche Excel e Power BI, che per un impiegato o un freelance valgono spesso di più. Premium costa, al 1° gennaio 2027, 28 dollari al mese fatturati annualmente, senza sconti né etichette: è il listino pieno, dopo mesi di "Special Price" (14 dollari al 18 ottobre 2026, 28 al 1° novembre, 11 al 1° dicembre, 14 al 14 dicembre). Il prezzo cambia quasi ogni mese: controlla la pagina prima di pagare. Il piano gratuito apre solo il primo capitolo di ogni corso: serve per provare, non per imparare.
 
 I **certificati professionali Google** su Coursera (Data Analytics, IT Support, UX Design, Project Management, Cybersecurity, Digital Marketing) sono il miglior compromesso tra riconoscibilità e costo per chi cambia settore. Sono pensati per chi parte da zero, durano circa sei mesi a dieci ore a settimana e si pagano in abbonamento: più sei veloce, meno spendi. Il nome Google sul curriculum non ti assume da solo, ma il percorso ti lascia progetti concreti da mostrare. Se pensi di farne più di uno, Coursera Plus annuale costa meno. Per le competenze legate all'intelligenza artificiale trovi un approfondimento nella sezione [Lavorare con l'AI](/lavorare-con-l-ai/).
 
@@ -84,7 +84,7 @@ In Italia esistono corsi "con attestato" di ogni tipo: regionali, privati, onlin
 
 ## Cosa sceglierei al tuo posto
 
-**Studente.** Prima il gratuito: audit su edX (CS50 se vuoi capire la programmazione), audit su Coursera, Duolingo per la lingua. Compri un certificato solo quando il corso è finito e sai che lo userai. Se i soldi sono pochi e il tempo è tanto, Coursera Plus annuale a 399 dollari batte qualsiasi corso singolo: in dodici mesi ci fai dentro tre o quattro percorsi.
+**Studente.** Prima il gratuito: audit su edX (CS50 se vuoi capire la programmazione), audit su Coursera, Duolingo per la lingua. Compri un certificato solo quando il corso è finito e sai che lo userai. Se i soldi sono pochi e il tempo è tanto, Coursera Plus annuale a 399 dollari (199 in promozione fino al 2 febbraio 2027) batte qualsiasi corso singolo: in dodici mesi ci fai dentro tre o quattro percorsi.
 
 **Lavoratore che si aggiorna.** Hai poco tempo e un obiettivo preciso. Un corso singolo su Udemy comprato in promozione per lo strumento che ti serve domani, DataCamp Premium se il tuo lavoro gira intorno a Excel, dati e report, un insegnante su italki una volta a settimana se la lingua ti blocca sul lavoro. Niente abbonamenti "per tenersi aggiornati in generale": non li userai.
 
@@ -117,17 +117,17 @@ Fino al livello base sì, e costa molto meno. Oltre, no: la conversazione con un
 
 ## Fonti e prezzi verificati
 
-Tutti i prezzi sono stati rilevati il 1° dicembre 2026 aprendo le pagine seguenti (prima rilevazione: 18 ottobre 2026; controllo precedente: 1° novembre 2026). Dove la pagina non espone un prezzo, lo abbiamo scritto. In questo controllo non siamo riusciti ad aprire le pagine di Udemy e la home di Duolingo: per Udemy le indicazioni restano quelle del 18 ottobre, per Duolingo quelle del 1° novembre (le pagine duolingo.com/super e di assistenza, aperte, non espongono comunque cifre). italki, non apribile il 1° novembre, oggi è stata letta.
+Tutti i prezzi sono stati rilevati il 1° gennaio 2027 aprendo le pagine seguenti (prima rilevazione: 18 ottobre 2026; controlli precedenti: 1° novembre e 1° dicembre 2026). Dove la pagina non espone un prezzo, lo abbiamo scritto. In questo controllo sono cambiati Coursera Plus (annuale in promozione a 199 $ il primo anno fino al 2 febbraio 2027, listino 399 $), Domestika (primo anno dell'annuale da 164,50 a 59,88 $) e DataCamp (Premium da 11 a 28 $ al mese annuale, senza più lo "Special Price"). Udemy (copie del 30 e 31 dicembre 2026) e Duolingo (pagina Super) continuano a non esporre cifre; la home di Duolingo, la pagina di Preply che usiamo per gli esempi e la home di italki non erano apribili: gli esempi di tariffa restano quelli del 1° dicembre, con in nota quanto letto sulle pagine degli insegnanti di inglese. Skillshare e Codecademy invariati (Codecademy su una copia senza data); edX invariato (copia del 31 dicembre 2026).
 
-- Coursera → https://www.coursera.org/courseraplus (Coursera Plus 59 $/mese, 399 $/anno)
+- Coursera → https://www.coursera.org/courseraplus (Coursera Plus 59 $/mese, 399 $/anno; il 1° gennaio 2027 l'annuale è esposto a 199 $ per i primi 12 mesi, "regularly $399", con rinnovo a 399 $ e scadenza dell'offerta 2 febbraio 2027)
 - Coursera, certificati Google → https://www.coursera.org/professional-certificates/google-data-analytics (49 $/mese dopo 7 giorni di prova, USA/Canada)
 - edX → https://www.edx.org/verified-certificate (audit gratuito; certificati da circa 50 $, professional certificate da circa 500 $)
 - Udemy → https://www.udemy.com/personal-plan/ e https://www.udemy.com/ (nessun prezzo fisso esposto); garanzia 30 giorni dichiarata nelle pagine corso
-- Domestika → https://www.domestika.org/en/plus (Plus 33,90 $/mese; 164,50 $ primo anno, rinnovo 329 $). Il 1° dicembre 2026 la pagina mostrava una promozione Cyber Monday con countdown di poche ore: primo anno a 49,99 $ (4,19 $/mese), mensile 33,90 $ e rinnovo 329 $ invariati; non la riportiamo in tabella perché in scadenza immediata, e il prezzo ordinario del primo anno non era visibile in pagina: da ricontrollare.
+- Domestika → https://www.domestika.org/en/plus (copia del 31 dicembre 2026: Plus 33,90 $/mese; annuale 4,99 $/mese, 59,88 $ il primo anno con "SAVE 85%" e un countdown senza scadenza leggibile, rinnovo "al prezzo pieno di 329 $"; il prezzo ordinario del primo anno, 164,50 $ al 1° dicembre 2026, non è più in pagina)
 - Skillshare → https://www.skillshare.com/en/pricing (13,99 $/mese, 167,88 $/anno; prova gratuita citata senza durata: i 7 giorni delle rilevazioni precedenti non compaiono più in pagina)
 - Duolingo → https://www.duolingo.com/ (app base gratuita; prezzo di Super non esposto nella pagina pubblica)
 - Babbel → https://www.babbel.com/ (prezzi non esposti nella pagina pubblica accessibile)
-- Preply → https://preply.com/en/how-it-works (prova 25/50 minuti; cambio tutor gratis o rimborso; esempi 37-96 $ a lezione per i sei tutor in evidenza il 1° dicembre 2026)
-- italki → https://www.italki.com/ (esempi di tariffe da 7 a 14 $ a lezione nelle schede in home il 1° dicembre 2026)
+- Preply → https://preply.com/en/how-it-works (prova 25/50 minuti; cambio tutor gratis o rimborso; esempi 37-96 $ a lezione per i sei tutor in evidenza il 1° dicembre 2026; pagina non apribile il 1° gennaio 2027: sulla pagina dei tutor di inglese, letta quel giorno, i tutor mostrati chiedevano 25-56 $ per 50 minuti)
+- italki → https://www.italki.com/ (esempi di tariffe da 7 a 14 $ a lezione nelle schede in home il 1° dicembre 2026; home non apribile il 1° gennaio 2027: sulla pagina degli insegnanti di inglese, letta quel giorno, le lezioni di prova andavano da 5 a 18 $)
 - Codecademy → https://www.codecademy.com/pricing (Plus 14,99 $/mese annuale, 29,99 mensile; Pro 19,99 $/mese annuale, 39,99 mensile)
-- DataCamp → https://www.datacamp.com/pricing (Premium 11 $/mese fatturato annualmente, 132 $/anno, etichettato "Special Price" senza scadenza indicata, con 28 $ come listino di riferimento; prezzo mensile non esposto; Basic gratuito)
+- DataCamp → https://www.datacamp.com/pricing (il 1° gennaio 2027 Premium "28 $ al mese, fatturato annualmente", senza etichetta né prezzo barrato, totale annuo non stampato; prezzo mensile non esposto; Basic gratuito)

@@ -1,9 +1,9 @@
 /* Calcolatore margine corso online - La Bussola Digitale.
-   PREZZI: letti sulle pagine ufficiali il 1 novembre 2026. Aggiornare questa tabella
+   PREZZI: letti sulle pagine ufficiali il 1 novembre 2026 e riconfermati il 1 gennaio 2027. Aggiornare questa tabella
    quando cambia un listino (vedi controllo prezzi mensile) e la data in PREZZI_DATA.
    Importi in dollari trattati come euro (approssimazione per eccesso, come nelle guide). */
 (function () {
-  var PREZZI_DATA = "1 novembre 2026";
+  var PREZZI_DATA = "1 gennaio 2027";
   var PIATTAFORME = [
     { nome: "systeme.io Free", annuale: 0, mensile: 0, pct: 0, fisso: 0, note: "1 corso, 2.000 contatti" },
     { nome: "systeme.io Startup", annuale: 17, mensile: 17, pct: 0, fisso: 0, note: "5 corsi, 5.000 contatti" },

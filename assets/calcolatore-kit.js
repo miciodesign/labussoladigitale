@@ -1,5 +1,6 @@
 /* Quanto costa il tuo kit di strumenti - La Bussola Digitale.
-   PREZZI: letti sulle pagine ufficiali tra il 19 ottobre e il 9 novembre 2026 (vedi "fonte" di ogni gruppo).
+   PREZZI: letti sulle pagine ufficiali tra il 19 ottobre e il 9 novembre 2026 (vedi "fonte" di ogni gruppo);
+   VPN aggiornate al controllo prezzi del 1° gennaio 2027.
    "annuo" = costo in un anno. Dollari trattati come euro (approssimazione per eccesso). IVA esclusa dove indicato.
    Aggiornare quando il controllo mensile dei prezzi trova una variazione. */
 (function () {
@@ -44,8 +45,8 @@
       ["Bitwarden Premium", 19.8, "19,80 $/anno"],
       ["1Password Individual", 35.88, "2,99 $/mese annuale (listino 3,99 $, sconto del primo anno)"] ] },
     { id: "vpn", nome: "VPN", guida: "/organizzare-il-lavoro/vpn-esim-lavorare-in-viaggio/", opz: [
-      ["Surfshark Starter", 29.88, "2,49 $/mese su 27 mesi, pagati in una volta (67,23 $); rinnovo non indicato"],
-      ["NordVPN Basic", 41.88, "3,49 $/mese su 27 mesi, pagati in una volta (94,23 $); rinnovo 139,08 $/anno"],
+      ["Surfshark Starter", 25.08, "2,09 $/mese su 27 mesi, pagati in una volta (56,43 $); rinnovo non indicato"],
+      ["NordVPN Basic", 35.88, "2,99 $/mese su 27 mesi, pagati in una volta (80,73 $); rinnovo 139,08 $/anno"],
       ["Proton VPN Plus", 83.88, "3,49 $/mese su 24 mesi, pagati in una volta (83,76 $); rinnovo 83,88 $/anno"] ] },
     { id: "bk", nome: "Backup e spazio cloud", guida: "/sicurezza-digitale/", opz: [
       ["iCloud+ 200 GB", 35.88, "2,99 €/mese; sincronizza, non è un vero backup"],

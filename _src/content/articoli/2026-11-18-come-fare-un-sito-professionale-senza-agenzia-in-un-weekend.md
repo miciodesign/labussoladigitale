@@ -3,6 +3,7 @@ title: "Come fare un sito professionale senza agenzia in un weekend"
 slug: come-fare-un-sito-professionale-senza-agenzia-in-un-weekend
 category: vendere-e-farsi-trovare
 date: 2026-11-18
+updated: 2027-01-01
 description: Un sito professionale in due giorni, senza agenzia: testi il venerdì, strumento il sabato (Hostinger, Wix, Squarespace, Carrd, systeme.io), online domenica.
 pillar: false
 ---
@@ -24,7 +25,7 @@ Due ore, non di più. Il sabato i testi vanno copiati e incollati, non scritti.
 
 Cinque strade coprono tutti i casi di chi parte. Prezzi letti il 18 novembre 2026 e ricontrollati il 1° dicembre 2026; Hostinger pubblica il listino italiano in euro, gli altri in dollari.
 
-| Strumento | Prezzo rilevato | Cosa ottieni | Per chi |
+| Strumento | Prezzo rilevato (1° gennaio 2027) | Cosa ottieni | Per chi |
 | --- | --- | --- | --- |
 | **Hostinger Premium** (hosting con WordPress o builder) | 1,99 €/mese pagando 48 mesi (95,52 €), rinnovo 9,99 €/mese; prezzo barrato 12,99 € | 3 siti, 20 GB, dominio gratis il primo anno, builder con AI incluso, 30 giorni di rimborso | Chi vuole un sito che cresce con pagine e articoli, e sa che lo terrà anni |
 | **Wix Light** | 17,77 $/mese con pagamento annuale (prezzo di riferimento, varia per paese) | 2 GB, dominio gratis un anno; per vendere serve Core a 29,77 $/mese | Chi vuole trascinare blocchi e non vedere mai un pannello tecnico |
@@ -32,7 +33,7 @@ Cinque strade coprono tutti i casi di chi parte. Prezzi letti il 18 novembre 202
 | **Carrd Pro Standard** | 19 $/anno (sì, all'anno); piano Free fino a 3 siti senza dominio proprio | 10 siti di una pagina, dominio personalizzato, moduli | Chi ha bisogno di una pagina sola, pronta in un'ora |
 | **[systeme.io](https://systeme.io/) Free** | 0 $; Startup 17 $/mese | 1 dominio personalizzato, 2.000 contatti, 3 funnel, 1 blog, 1 corso, email illimitate | Chi deve anche raccogliere email e vendere un corso o un servizio dalla stessa pagina |
 
-Prezzi IVA esclusa. Il dominio: con Hostinger, Wix e Squarespace il primo anno è incluso; comprato da solo, un .it su Hostinger costa 4,79 $ il primo anno e 16,99 $ al rinnovo (listino in dollari). SiteGround, l'altro hosting della guida, oggi era raggiungibile solo nella versione americana: StartUp a 1,99 $/mese per 12 mesi, rinnovo 17,99 $; il listino italiano in euro non l'ho potuto verificare.
+Prezzi IVA esclusa. Il dominio: con Hostinger, Wix e Squarespace il primo anno è incluso; comprato da solo, un .it su Hostinger costa 4,79 $ il primo anno e 16,99 $ al rinnovo (listino in dollari). SiteGround, l'altro hosting della guida, oggi era raggiungibile solo nella versione americana: StartUp a 2,99 $/mese per 12 mesi (al 1° gennaio 2027; era 1,99 $ con la promozione di dicembre), rinnovo 17,99 $; il listino italiano in euro non l'ho potuto verificare.
 
 Come decidere in cinque minuti. Se ti basta una pagina (attività locale, consulenza, un servizio chiaro), **Carrd** o **systeme.io**: costano zero o quasi e sei online a pranzo. Se vuoi più pagine e un blog per farti trovare su Google, **Hostinger con WordPress**: è il più economico sui quattro anni e l'unico dei cinque da cui puoi andartene portando via tutto. Se la sola idea di aggiornare un plugin ti fa chiudere il browser, **Squarespace** o **Wix**, sapendo che paghi 210-230 $ l'anno per non pensarci. Il builder con AI di Hostinger sta in mezzo: più facile di WordPress, meno elegante di Squarespace, incluso nello stesso 1,99 €.
 
@@ -95,15 +96,15 @@ Wix, Squarespace, Carrd e systeme.io pubblicano i listini in dollari e in alcuni
 
 ## Fonti e prezzi verificati
 
-Tutte le pagine sono state aperte il 18 novembre 2026 e ricontrollate il 1° dicembre 2026: prezzi confermati per Hostinger, Wix, Squarespace, Carrd e systeme.io. Hostinger pubblica il listino italiano in euro; Wix, Squarespace, Carrd, systeme.io e SiteGround (versione americana) in dollari. Il 1° dicembre il 1,99 €/mese di Hostinger era esposto come offerta Black Friday con countdown (listino barrato 12,99 €, rinnovo 9,99 €/mese): se la promozione finisce, il prezzo d'ingresso può cambiare. SiteGround: la pagina italiana in euro non era apribile neanche il 1° dicembre; la pagina americana mostrava le stesse cifre (campagna "Cyber Monday extended", senza scadenza indicata).
+Tutte le pagine sono state aperte il 18 novembre 2026 e ricontrollate il 1° dicembre 2026 e il 1° gennaio 2027 (prezzi rilevati il 1° gennaio 2027): prezzi confermati per Wix e Squarespace (copie del 1° gennaio 2027), Carrd Pro (copia del 31 dicembre 2026) e systeme.io (copia del 31 dicembre 2026). Hostinger pubblica il listino italiano in euro; Wix, Squarespace, Carrd, systeme.io e SiteGround (versione americana) in dollari. Hostinger: la pagina prezzi (copia del 31 dicembre 2026) espone ancora il Premium a 1,99 €/mese per 48 mesi (95,52 €, listino barrato 12,99 €, rinnovo 9,99 €/mese) sotto un banner di saldi senza countdown, mentre la pagina dell'hosting WordPress (copia del 28 dicembre) mostra 2,99 €/mese e 143,52 €: teniamo la pagina prezzi, ma controlla il totale al checkout. La pagina del dominio .it e la home di Carrd non erano apribili. SiteGround: la pagina italiana in euro non era apribile neanche il 1° gennaio 2027; la pagina americana, letta dal vivo, mostra lo StartUp a 2,99 $/mese per 12 mesi con rinnovo a 17,99 $ (il 1° dicembre era 1,99 $ con la campagna "Cyber Monday extended", oggi sostituita da "fino all'83% di sconto" senza scadenza).
 
 - Hostinger (piani Premium, Unlimited, Cloud Startup) → https://www.hostinger.com/it/prezzi
-- Hostinger (dominio .it, listino in dollari) → https://www.hostinger.com/tld/it-domain
+- Hostinger (dominio .it, listino in dollari) → https://www.hostinger.com/tld/it-domain (non apribile il 1° gennaio 2027: cifre del 1° dicembre 2026)
 - Wix (piani Light, Core, Business, Business Elite; prezzi di riferimento in dollari, variabili per paese) → https://www.wix.com/plans
 - Squarespace (piani Basic, Core, Plus, Advanced) → https://www.squarespace.com/pricing
-- Carrd (piani Pro) → https://carrd.com/pro · piano Free, fino a 3 siti → https://carrd.com/
+- Carrd (piani Pro) → https://carrd.com/pro (copia del 31 dicembre 2026, Pro Standard 19 $/anno confermato) · piano Free, fino a 3 siti → https://carrd.com/ (non apribile il 1° gennaio 2027)
 - systeme.io (limiti dei piani letti nelle domande frequenti della pagina; i prezzi annuali non sono indicati in cifre) → https://systeme.io/pricing
-- SiteGround (pagina americana in dollari; il listino italiano in euro non era raggiungibile né il 18 novembre né il 1° dicembre 2026) → https://www.siteground.com/wordpress-hosting.htm
+- SiteGround (pagina americana in dollari, letta dal vivo il 1° gennaio 2027; il listino italiano in euro non era raggiungibile il 18 novembre, il 1° dicembre 2026 e il 1° gennaio 2027) → https://www.siteground.com/wordpress-hosting.htm
 - MailerLite (piano Free) → limiti verificati il 13 novembre 2026 e riconfermati il 1° dicembre 2026, vedi l'articolo sull'email marketing
 
 Come scegliamo e verifichiamo gli strumenti lo spieghiamo nella pagina [Trasparenza](/trasparenza/).
